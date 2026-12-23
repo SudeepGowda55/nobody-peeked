@@ -1,6 +1,6 @@
 import './style.css'
-import Lenis from 'lenis'
 import { calm, crumbs, Foil, start } from './foil.ts'
+import './scroll.ts'
 
 const root = document.documentElement
 root.classList.add('js')
@@ -27,10 +27,6 @@ addEventListener('click', e => {
   go()
 })
 addEventListener('pageshow', e => { if (e.persisted) { document.querySelectorAll('.sweep').forEach(x => x.remove()); root.classList.remove('covered'); try { sessionStorage.removeItem('np') } catch { /* private window */ } } })
-
-if (!calm) {
-  const lenis = new Lenis({ lerp: .13 }), raf = (t: number) => { lenis.raf(t); requestAnimationFrame(raf) }; requestAnimationFrame(raf)
-}
 
 // Headings are scratched out of the foil when they come into view.
 const heads = new IntersectionObserver(all => { for (const x of all) if (x.isIntersecting) { heads.unobserve(x.target); const f = (x.target as unknown as { foil?: Foil }).foil; f?.auto(x.target.tagName === 'H1' ? 760 : 520, arriving && x.target.tagName === 'H1' ? 380 : 60) } }, { threshold: .35 })
