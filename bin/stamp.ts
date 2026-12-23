@@ -18,6 +18,7 @@ const registrar = () => new Registrar(meko, () => true, async () => 'not asked')
 let claim: Note | null = null, datapack = ''
 for (const p of packs.body.data) if (claim = await registrar().lookup(id, p.datapack_id)) { datapack = p.datapack_id; break }
 if (!claim) stop(`No note ${id} in this Meko.`)
+if (Date.now() - Date.parse(claim!.updatedAt) > 90 * 864e5) stop('This claim is older than 90 days. Meko deletes its call log after that, so no stamp can be worked out.')
 
 const c = await registrar().stamp(id, datapack)
 if (process.argv.includes('--json')) console.log(JSON.stringify(c, null, 1))
@@ -25,9 +26,10 @@ else {
   const quote = (s: string) => JSON.stringify(s), time = (t: string) => t.slice(0, 19).replace('T', ' ') + ' UTC'
   console.log(`\n${c.stamp}\n${c.rule}\n`)
   console.log(`The claim: ${quote(c.claim.text)}\n  saved by ${c.claim.agent || 'no name'}, ${time(c.claim.savedAt)}, about test ${c.test || '(no tag)'}\n`)
-  for (const b of c.because) console.log(`${b.who} ${b.how}, ${time(b.at)} (Meko call ${b.call}):\n  ${quote(b.words)}`)
-  if (c.stamp === 'NOT COVERED') for (const g of c.gaps) console.log(`Gap, ${g.who}${g.call ? ` (Meko call ${g.call})` : ''}: ${g.why}`)
+  for (const b of c.because) console.log(`${b.who} ${b.how}, ${time(b.at)} (Meko call ${b.call}):\n  ${b.words ? quote(b.words) : '(the original words are gone from this note, which was changed later)'}`)
+  for (const g of c.gaps) console.log(`Gap, ${g.who}${g.call ? ` (Meko call ${g.call})` : ''}: ${g.why}`)
   if (c.stamp === 'CALLED') console.log(`Shown ${new Set(c.shown.map(n => n.note)).size} notes before this. No result on test ${c.test} reached them, first hand or one step back.`)
   if (c.reader.length) console.log('\nNo model read the tips here, so every tagged tip on this test counts, even one that favours neither side.')
+  console.log('\nEach person needs a name of their own, sent as agent_id in every call. Only a list of common shared names is caught (meko_agent, claude_code:myrepo, cursor and the like). Two people sharing any other name count as one person.')
   console.log('\n' + c.limits)
 }
