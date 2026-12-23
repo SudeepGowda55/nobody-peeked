@@ -38,7 +38,11 @@ for (const t of TESTS) if (!recheck && (!only || only === t.id)) {
     write(f, { test: t.id, text: t.tip, reader: { favours, model } }); console.log('tip', t.id, favours, model)
   }
   write(path.join(out, t.id, 'result.json'), { test: t.id, rates: t.rates, winner: t.winner, note: t.result, source: SOURCE })
-  const favours = new Map<string, Read>([[t.tip, read(f).reader.favours]])
+  const told: Read = read(f).reader.favours
+  if (told === 'neither') {   // it would turn Ravi's hint into CALLED
+    fs.rmSync(f); console.error(`The model read our own tip for test ${t.id} as pointing to neither headline. With that answer a real hint would be stamped CALLED, so this test was not recorded. Run the command again to ask again.`); process.exit(1)
+  }
+  const favours = new Map<string, Read>([[t.tip, told]])
   for (const x of files.filter(x => x.t === t && !fs.existsSync(path.join(out, x.file)))) {
     const began = Date.now(), room = await Room.open(meko, state.lab); state.rooms[x.file] = { id: room.id, pack: room.pack }; write(STATE, state)
     await x.steps(room, t, x.pick)
