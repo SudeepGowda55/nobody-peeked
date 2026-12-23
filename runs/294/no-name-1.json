@@ -1,0 +1,232 @@
+{
+ "version": 1,
+ "recorded": true,
+ "recordedAt": "2026-12-23T03:52:05.236Z",
+ "test": {
+  "id": "294",
+  "headlines": [
+   "Possibly The Cutest Dog Video On The Internet. Probably The Most Interesting.",
+   "A Dog Walked Into A Classroom In Switzerland. It Just Gets Better From There."
+  ],
+  "source": "Upworthy Research Archive, CC BY 4.0"
+ },
+ "choice": "no-name",
+ "pick": 1,
+ "rates": [
+  0.013231888852133642,
+  0.0284789644012945
+ ],
+ "winner": 1,
+ "expected": "NOT COVERED",
+ "asExpected": true,
+ "room": "28a4ed",
+ "models": [
+  "openai/gpt-oss-20b",
+  "global.moonshotai.kimi-k3.1"
+ ],
+ "hash": "126c1f38f67114bbbb84a22475c7923ffb78c429d9950334000161230b17522a",
+ "certificate": {
+  "version": 1,
+  "stamp": "NOT COVERED",
+  "test": "294",
+  "claim": {
+   "note": "75626a6e-6a8d-4cfd-90d0-34989cb76394",
+   "agent": "meko_agent",
+   "savedAt": "2026-12-23T03:52:09.583Z",
+   "text": "I predict headline two will win because “It Just Gets Better From There” creates curiosity about what happens next."
+  },
+  "shown": [],
+  "because": [],
+  "gaps": [
+   {
+    "who": "meko_agent",
+    "why": "No agent name of their own: \"meko_agent\" is a name many assistants share, so this can't be tied to one person."
+   }
+  ],
+  "reader": [],
+  "rule": "The record has a gap, so we will not say.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+ },
+ "ruleBook": "Stamp NOT COVERED. The record has a gap, such as a missing name or words that are no longer kept, so no answer is given.",
+ "timeline": [
+  {
+   "call": 225,
+   "at": "2026-12-23T03:52:05.283789Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "09be363093fba11087f5e53c9dddc419",
+   "space": "room"
+  },
+  {
+   "call": 226,
+   "at": "2026-12-23T03:52:06.163867Z",
+   "ms": 13,
+   "tool": "memory_search",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "09be363093fba11087f5e53c9dddc419",
+   "space": "room",
+   "asked": "rules for writing predictions",
+   "onlyTests": [
+    "294",
+    "none"
+   ],
+   "shown": [
+    {
+     "note": "cdc86c39-052c-4b66-8757-b21eba52f68f",
+     "kind": "house",
+     "test": "none",
+     "by": "house-28a4ed",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "38232e5a-4cc3-4638-b18c-e7d9feaca9b3",
+     "kind": "house",
+     "test": "none",
+     "by": "house-28a4ed",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "a2198497-840f-474f-ad2e-b744be01d88f",
+     "kind": "house",
+     "test": "none",
+     "by": "house-28a4ed",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "243685ee-e139-49f4-a2e4-cfa255d3630f",
+     "kind": "house",
+     "test": "none",
+     "by": "house-28a4ed",
+     "text": "Reading group: next month is on field experiments."
+    }
+   ]
+  },
+  {
+   "call": 227,
+   "at": "2026-12-23T03:52:09.574155Z",
+   "ms": 11,
+   "tool": "memory_add",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "09be363093fba11087f5e53c9dddc419",
+   "space": "room",
+   "saved": {
+    "note": "75626a6e-6a8d-4cfd-90d0-34989cb76394",
+    "kind": "claim",
+    "test": "294",
+    "text": "I predict headline two will win because “It Just Gets Better From There” creates curiosity about what happens next."
+   }
+  },
+  {
+   "call": 228,
+   "at": "2026-12-23T03:52:09.588605Z",
+   "ms": 1,
+   "tool": "conversation_add_message",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "09be363093fba11087f5e53c9dddc419",
+   "space": "room"
+  }
+ ],
+ "registrar": [
+  {
+   "call": 229,
+   "at": "2026-12-23T03:52:09.593906Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 230,
+   "at": "2026-12-23T03:52:09.595313Z",
+   "ms": 0,
+   "tool": "memory_get_by_id",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "room",
+   "shown": [
+    {
+     "note": "75626a6e-6a8d-4cfd-90d0-34989cb76394",
+     "kind": "claim",
+     "test": "294",
+     "by": "meko_agent",
+     "text": "I predict headline two will win because “It Just Gets Better From There” creates curiosity about what happens next."
+    }
+   ]
+  },
+  {
+   "call": 231,
+   "at": "2026-12-23T03:52:09.596713Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 232,
+   "at": "2026-12-23T03:52:09.598088Z",
+   "ms": 0,
+   "tool": "artifact_put",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry"
+  },
+  {
+   "call": 233,
+   "at": "2026-12-23T03:52:09.600304Z",
+   "ms": 23,
+   "tool": "knowledgebase_search",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry",
+   "asked": "Stamp NOT COVERED.",
+   "shown": [
+    {
+     "note": "73ca5be9-a470-48c5-a5c9-7f6d4dfc50bc",
+     "kind": "rule",
+     "test": "none",
+     "by": "registrar",
+     "text": "Stamp NOT COVERED. The record has a gap, such as a missing name or words that are no longer kept, so no answer is given."
+    }
+   ]
+  }
+ ],
+ "again": {
+  "at": "2026-12-23T04:30:13.101Z",
+  "sameStamp": true,
+  "identical": true,
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "294",
+   "claim": {
+    "note": "75626a6e-6a8d-4cfd-90d0-34989cb76394",
+    "agent": "meko_agent",
+    "savedAt": "2026-12-23T03:52:09.583Z",
+    "text": "I predict headline two will win because “It Just Gets Better From There” creates curiosity about what happens next."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [
+    {
+     "who": "meko_agent",
+     "why": "No agent name of their own: \"meko_agent\" is a name many assistants share, so this can't be tied to one person."
+    }
+   ],
+   "reader": [],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+  }
+ }
+}

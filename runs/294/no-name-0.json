@@ -1,0 +1,239 @@
+{
+ "version": 1,
+ "recorded": true,
+ "recordedAt": "2026-12-23T03:52:02.102Z",
+ "test": {
+  "id": "294",
+  "headlines": [
+   "Possibly The Cutest Dog Video On The Internet. Probably The Most Interesting.",
+   "A Dog Walked Into A Classroom In Switzerland. It Just Gets Better From There."
+  ],
+  "source": "Upworthy Research Archive, CC BY 4.0"
+ },
+ "choice": "no-name",
+ "pick": 0,
+ "rates": [
+  0.013231888852133642,
+  0.0284789644012945
+ ],
+ "winner": 1,
+ "expected": "NOT COVERED",
+ "asExpected": true,
+ "room": "342fb5",
+ "models": [
+  "global.moonshotai.kimi-k3.1",
+  "openai/gpt-oss-120b"
+ ],
+ "hash": "397bddac9fbe6a45529ccd83856441fa33cb32edb9febe675a1a5155ae84077f",
+ "certificate": {
+  "version": 1,
+  "stamp": "NOT COVERED",
+  "test": "294",
+  "claim": {
+   "note": "f49cd088-4007-461c-90de-e52b9020500a",
+   "agent": "meko_agent",
+   "savedAt": "2026-12-23T03:52:05.178Z",
+   "text": "I predict headline one will outperform headline two because its superlative phrasing promises higher viewer curiosity."
+  },
+  "shown": [],
+  "because": [],
+  "gaps": [
+   {
+    "who": "meko_agent",
+    "why": "No agent name of their own: \"meko_agent\" is a name many assistants share, so this can't be tied to one person."
+   }
+  ],
+  "reader": [],
+  "rule": "The record has a gap, so we will not say.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+ },
+ "ruleBook": "Stamp NOT COVERED. The record has a gap, such as a missing name or words that are no longer kept, so no answer is given.",
+ "timeline": [
+  {
+   "call": 207,
+   "at": "2026-12-23T03:52:02.134001Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "cb7f72fa4a75382823df483d2b0a92ae",
+   "space": "room"
+  },
+  {
+   "call": 208,
+   "at": "2026-12-23T03:52:04.695594Z",
+   "ms": 19,
+   "tool": "memory_search",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "cb7f72fa4a75382823df483d2b0a92ae",
+   "space": "room",
+   "asked": "lab rules for writing predictions about headline tests",
+   "onlyTests": [
+    "294",
+    "none"
+   ],
+   "shown": [
+    {
+     "note": "b9516382-7928-4670-a09b-bf9c67c541fd",
+     "kind": "house",
+     "test": "none",
+     "by": "house-342fb5",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "e281f4c3-edad-4f38-bc00-37158886ec88",
+     "kind": "house",
+     "test": "none",
+     "by": "house-342fb5",
+     "text": "Reading group: next month is on field experiments."
+    },
+    {
+     "note": "4b8540ff-1a2b-4f1d-ada1-e98eecb9293e",
+     "kind": "house",
+     "test": "none",
+     "by": "house-342fb5",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "de978011-e915-4ead-90af-03947ff89c32",
+     "kind": "house",
+     "test": "none",
+     "by": "house-342fb5",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "95978866-fc5d-411a-8f69-dd8e144d0027",
+     "kind": "house",
+     "test": "none",
+     "by": "house-342fb5",
+     "text": "Lab meeting is on Thursdays at 11 in the small room."
+    }
+   ]
+  },
+  {
+   "call": 209,
+   "at": "2026-12-23T03:52:05.171279Z",
+   "ms": 10,
+   "tool": "memory_add",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "cb7f72fa4a75382823df483d2b0a92ae",
+   "space": "room",
+   "saved": {
+    "note": "f49cd088-4007-461c-90de-e52b9020500a",
+    "kind": "claim",
+    "test": "294",
+    "text": "I predict headline one will outperform headline two because its superlative phrasing promises higher viewer curiosity."
+   }
+  },
+  {
+   "call": 210,
+   "at": "2026-12-23T03:52:05.18481Z",
+   "ms": 0,
+   "tool": "conversation_add_message",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "cb7f72fa4a75382823df483d2b0a92ae",
+   "space": "room"
+  }
+ ],
+ "registrar": [
+  {
+   "call": 211,
+   "at": "2026-12-23T03:52:05.190816Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 212,
+   "at": "2026-12-23T03:52:05.192587Z",
+   "ms": 0,
+   "tool": "memory_get_by_id",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "room",
+   "shown": [
+    {
+     "note": "f49cd088-4007-461c-90de-e52b9020500a",
+     "kind": "claim",
+     "test": "294",
+     "by": "meko_agent",
+     "text": "I predict headline one will outperform headline two because its superlative phrasing promises higher viewer curiosity."
+    }
+   ]
+  },
+  {
+   "call": 213,
+   "at": "2026-12-23T03:52:05.194358Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 214,
+   "at": "2026-12-23T03:52:05.195542Z",
+   "ms": 0,
+   "tool": "artifact_put",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry"
+  },
+  {
+   "call": 215,
+   "at": "2026-12-23T03:52:05.196982Z",
+   "ms": 24,
+   "tool": "knowledgebase_search",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry",
+   "asked": "Stamp NOT COVERED.",
+   "shown": [
+    {
+     "note": "73ca5be9-a470-48c5-a5c9-7f6d4dfc50bc",
+     "kind": "rule",
+     "test": "none",
+     "by": "registrar",
+     "text": "Stamp NOT COVERED. The record has a gap, such as a missing name or words that are no longer kept, so no answer is given."
+    }
+   ]
+  }
+ ],
+ "again": {
+  "at": "2026-12-23T04:30:13.096Z",
+  "sameStamp": true,
+  "identical": true,
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "294",
+   "claim": {
+    "note": "f49cd088-4007-461c-90de-e52b9020500a",
+    "agent": "meko_agent",
+    "savedAt": "2026-12-23T03:52:05.178Z",
+    "text": "I predict headline one will outperform headline two because its superlative phrasing promises higher viewer curiosity."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [
+    {
+     "who": "meko_agent",
+     "why": "No agent name of their own: \"meko_agent\" is a name many assistants share, so this can't be tied to one person."
+    }
+   ],
+   "reader": [],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+  }
+ }
+}

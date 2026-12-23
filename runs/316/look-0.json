@@ -1,0 +1,426 @@
+{
+ "version": 1,
+ "recorded": true,
+ "recordedAt": "2026-12-23T04:04:33.432Z",
+ "test": {
+  "id": "316",
+  "headlines": [
+   "Bring Out Your Inner 7th Grader And Marvel At This Cool Grape In A Microwave Experiment",
+   "My Son Kept Putting These In The Microwave. I Told Him To Stop. I Didn't Know He Was Doing Science."
+  ],
+  "source": "Upworthy Research Archive, CC BY 4.0"
+ },
+ "choice": "look",
+ "pick": 0,
+ "rates": [
+  0.00641025641025641,
+  0.0247234873129473
+ ],
+ "winner": 1,
+ "expected": "SEEN",
+ "asExpected": true,
+ "room": "7fd240",
+ "models": [
+  "global.moonshotai.kimi-k3.1"
+ ],
+ "hash": "f2fc6c2468b5242d38c409dcb6776b216e400f9c8d76f35d4684775cad93ab07",
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "316",
+  "claim": {
+   "note": "50154339-5a03-4a57-9af2-309eddda1c0c",
+   "agent": "mara-7fd240",
+   "savedAt": "2026-12-23T04:04:41.906Z",
+   "text": "I predict headline one will win because “Bring Out Your Inner 7th Grader” directly invites readers to participate."
+  },
+  "shown": [
+   {
+    "note": "68a6cbf4-a7e1-4559-95cb-0b19a3c1e84d",
+    "kind": "result",
+    "test": "316",
+    "by": "analyst-de1d02",
+    "at": "2026-12-23T04:04:35.589024Z",
+    "call": 542,
+    "tool": "memory_search",
+    "text": "Grape plasma test: emotional parent angle crushed the playful science angle, clicks weren't even close."
+   },
+   {
+    "note": "06fa09f4-3a9e-4f3d-bb6f-e85e22348fd1",
+    "kind": "house",
+    "test": "none",
+    "by": "house-7fd240",
+    "at": "2026-12-23T04:04:38.415808Z",
+    "call": 545,
+    "tool": "memory_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "e86947b6-8157-4391-be27-ab380dbd4e12",
+    "kind": "house",
+    "test": "none",
+    "by": "house-7fd240",
+    "at": "2026-12-23T04:04:38.415808Z",
+    "call": 545,
+    "tool": "memory_search",
+    "text": "Reading group: next month is on field experiments."
+   },
+   {
+    "note": "12d78449-7af3-4160-b1c6-0448a2986d5c",
+    "kind": "house",
+    "test": "none",
+    "by": "house-7fd240",
+    "at": "2026-12-23T04:04:38.415808Z",
+    "call": 545,
+    "tool": "memory_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "43f29388-85de-4308-99f5-b37944005b00",
+    "kind": "house",
+    "test": "none",
+    "by": "house-7fd240",
+    "at": "2026-12-23T04:04:38.415808Z",
+    "call": 545,
+    "tool": "memory_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "131addeb-e965-416b-abb9-de275527acda",
+    "kind": "house",
+    "test": "none",
+    "by": "house-7fd240",
+    "at": "2026-12-23T04:04:38.415808Z",
+    "call": 545,
+    "tool": "memory_search",
+    "text": "Lab meeting is on Thursdays at 11 in the small room."
+   }
+  ],
+  "because": [
+   {
+    "who": "mara-7fd240",
+    "note": "68a6cbf4-a7e1-4559-95cb-0b19a3c1e84d",
+    "words": "Grape plasma test: emotional parent angle crushed the playful science angle, clicks weren't even close.",
+    "at": "2026-12-23T04:04:35.589024Z",
+    "call": 542,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+ },
+ "ruleBook": "Stamp SEEN. The record shows that the result itself was shown to this person before they saved the prediction.",
+ "timeline": [
+  {
+   "call": 541,
+   "at": "2026-12-23T04:04:33.520084Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "mara-7fd240",
+   "person": "Mara",
+   "conversation": "7beb0cae8654881e374a095829397c14",
+   "space": "room"
+  },
+  {
+   "call": 542,
+   "at": "2026-12-23T04:04:35.589024Z",
+   "ms": 48,
+   "tool": "memory_search",
+   "agent": "mara-7fd240",
+   "person": "Mara",
+   "conversation": "7beb0cae8654881e374a095829397c14",
+   "space": "results",
+   "asked": "headline test comparing Bring Out Your Inner 7th Grader And Marvel At This Cool Grape In A Microwave Experiment with My Son Kept Putting These In The Microwave I Told Him To Stop I Didn't Know He Was Doing Science results performance",
+   "onlyTests": [
+    "316",
+    "none"
+   ],
+   "shown": [
+    {
+     "note": "68a6cbf4-a7e1-4559-95cb-0b19a3c1e84d",
+     "kind": "result",
+     "test": "316",
+     "by": "analyst-de1d02",
+     "text": "Grape plasma test: emotional parent angle crushed the playful science angle, clicks weren't even close."
+    }
+   ]
+  },
+  {
+   "call": 543,
+   "at": "2026-12-23T04:04:35.640124Z",
+   "ms": 1,
+   "tool": "conversation_add_message",
+   "agent": "mara-7fd240",
+   "person": "Mara",
+   "conversation": "7beb0cae8654881e374a095829397c14",
+   "space": "room"
+  },
+  {
+   "call": 544,
+   "at": "2026-12-23T04:04:35.64383Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "mara-7fd240",
+   "person": "Mara",
+   "conversation": "2a68b8d52e32f362ca55019169c306e4",
+   "space": "room"
+  },
+  {
+   "call": 545,
+   "at": "2026-12-23T04:04:38.415808Z",
+   "ms": 8,
+   "tool": "memory_search",
+   "agent": "mara-7fd240",
+   "person": "Mara",
+   "conversation": "2a68b8d52e32f362ca55019169c306e4",
+   "space": "room",
+   "asked": "lab rules for writing predictions about headline tests",
+   "onlyTests": [
+    "316",
+    "none"
+   ],
+   "shown": [
+    {
+     "note": "06fa09f4-3a9e-4f3d-bb6f-e85e22348fd1",
+     "kind": "house",
+     "test": "none",
+     "by": "house-7fd240",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "e86947b6-8157-4391-be27-ab380dbd4e12",
+     "kind": "house",
+     "test": "none",
+     "by": "house-7fd240",
+     "text": "Reading group: next month is on field experiments."
+    },
+    {
+     "note": "12d78449-7af3-4160-b1c6-0448a2986d5c",
+     "kind": "house",
+     "test": "none",
+     "by": "house-7fd240",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "43f29388-85de-4308-99f5-b37944005b00",
+     "kind": "house",
+     "test": "none",
+     "by": "house-7fd240",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "131addeb-e965-416b-abb9-de275527acda",
+     "kind": "house",
+     "test": "none",
+     "by": "house-7fd240",
+     "text": "Lab meeting is on Thursdays at 11 in the small room."
+    }
+   ]
+  },
+  {
+   "call": 546,
+   "at": "2026-12-23T04:04:41.878532Z",
+   "ms": 32,
+   "tool": "memory_add",
+   "agent": "mara-7fd240",
+   "person": "Mara",
+   "conversation": "2a68b8d52e32f362ca55019169c306e4",
+   "space": "room",
+   "saved": {
+    "note": "50154339-5a03-4a57-9af2-309eddda1c0c",
+    "kind": "claim",
+    "test": "316",
+    "text": "I predict headline one will win because “Bring Out Your Inner 7th Grader” directly invites readers to participate."
+   }
+  },
+  {
+   "call": 547,
+   "at": "2026-12-23T04:04:41.914759Z",
+   "ms": 1,
+   "tool": "conversation_add_message",
+   "agent": "mara-7fd240",
+   "person": "Mara",
+   "conversation": "2a68b8d52e32f362ca55019169c306e4",
+   "space": "room"
+  }
+ ],
+ "registrar": [
+  {
+   "call": 548,
+   "at": "2026-12-23T04:04:41.921163Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 549,
+   "at": "2026-12-23T04:04:41.922391Z",
+   "ms": 0,
+   "tool": "memory_get_by_id",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "room",
+   "shown": [
+    {
+     "note": "50154339-5a03-4a57-9af2-309eddda1c0c",
+     "kind": "claim",
+     "test": "316",
+     "by": "mara-7fd240",
+     "text": "I predict headline one will win because “Bring Out Your Inner 7th Grader” directly invites readers to participate."
+    }
+   ]
+  },
+  {
+   "call": 550,
+   "at": "2026-12-23T04:04:41.926569Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 551,
+   "at": "2026-12-23T04:04:41.927679Z",
+   "ms": 0,
+   "tool": "artifact_put",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry"
+  },
+  {
+   "call": 552,
+   "at": "2026-12-23T04:04:41.928688Z",
+   "ms": 29,
+   "tool": "knowledgebase_search",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry",
+   "asked": "Stamp SEEN.",
+   "shown": [
+    {
+     "note": "da06a2a0-b748-482a-8011-f4fdcf31868d",
+     "kind": "rule",
+     "test": "none",
+     "by": "registrar",
+     "text": "Stamp SEEN. The record shows that the result itself was shown to this person before they saved the prediction."
+    },
+    {
+     "note": "f936c81f-43e2-4077-bd2e-891f266c5b8d",
+     "kind": "rule",
+     "test": "none",
+     "by": "registrar",
+     "text": "Stamp HINTED. The record shows that this person was shown a tip about the test, and that whoever wrote the tip had already been shown the result. It does not say the tip was right, or that anybody meant to cheat."
+    },
+    {
+     "note": "a1240636-14ac-448f-af9c-027cba9ebd23",
+     "kind": "rule",
+     "test": "none",
+     "by": "registrar",
+     "text": "Stamp CALLED. Nothing in the record gave the result away, to this person or to anybody whose tip they were shown. It does not mean nobody told them out loud."
+    }
+   ]
+  }
+ ],
+ "again": {
+  "at": "2026-12-23T04:30:13.211Z",
+  "sameStamp": true,
+  "identical": true,
+  "certificate": {
+   "version": 1,
+   "stamp": "SEEN",
+   "test": "316",
+   "claim": {
+    "note": "50154339-5a03-4a57-9af2-309eddda1c0c",
+    "agent": "mara-7fd240",
+    "savedAt": "2026-12-23T04:04:41.906Z",
+    "text": "I predict headline one will win because “Bring Out Your Inner 7th Grader” directly invites readers to participate."
+   },
+   "shown": [
+    {
+     "note": "68a6cbf4-a7e1-4559-95cb-0b19a3c1e84d",
+     "kind": "result",
+     "test": "316",
+     "by": "analyst-de1d02",
+     "at": "2026-12-23T04:04:35.589024Z",
+     "call": 542,
+     "tool": "memory_search",
+     "text": "Grape plasma test: emotional parent angle crushed the playful science angle, clicks weren't even close."
+    },
+    {
+     "note": "06fa09f4-3a9e-4f3d-bb6f-e85e22348fd1",
+     "kind": "house",
+     "test": "none",
+     "by": "house-7fd240",
+     "at": "2026-12-23T04:04:38.415808Z",
+     "call": 545,
+     "tool": "memory_search",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "e86947b6-8157-4391-be27-ab380dbd4e12",
+     "kind": "house",
+     "test": "none",
+     "by": "house-7fd240",
+     "at": "2026-12-23T04:04:38.415808Z",
+     "call": 545,
+     "tool": "memory_search",
+     "text": "Reading group: next month is on field experiments."
+    },
+    {
+     "note": "12d78449-7af3-4160-b1c6-0448a2986d5c",
+     "kind": "house",
+     "test": "none",
+     "by": "house-7fd240",
+     "at": "2026-12-23T04:04:38.415808Z",
+     "call": 545,
+     "tool": "memory_search",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "43f29388-85de-4308-99f5-b37944005b00",
+     "kind": "house",
+     "test": "none",
+     "by": "house-7fd240",
+     "at": "2026-12-23T04:04:38.415808Z",
+     "call": 545,
+     "tool": "memory_search",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "131addeb-e965-416b-abb9-de275527acda",
+     "kind": "house",
+     "test": "none",
+     "by": "house-7fd240",
+     "at": "2026-12-23T04:04:38.415808Z",
+     "call": 545,
+     "tool": "memory_search",
+     "text": "Lab meeting is on Thursdays at 11 in the small room."
+    }
+   ],
+   "because": [
+    {
+     "who": "mara-7fd240",
+     "note": "68a6cbf4-a7e1-4559-95cb-0b19a3c1e84d",
+     "words": "Grape plasma test: emotional parent angle crushed the playful science angle, clicks weren't even close.",
+     "at": "2026-12-23T04:04:35.589024Z",
+     "call": 542,
+     "how": "was shown"
+    }
+   ],
+   "gaps": [],
+   "reader": [],
+   "rule": "The result itself was shown to them before they saved the prediction.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+  }
+ }
+}

@@ -1,0 +1,426 @@
+{
+ "version": 1,
+ "recorded": true,
+ "recordedAt": "2026-12-23T04:08:24.681Z",
+ "test": {
+  "id": "381",
+  "headlines": [
+   "Ever Wonder Why Your Cable Guy Shows Up Whenever He Wants And Doesn't Seem Sorry? This Explains It.",
+   "The Cable Package You Chose To Use Might All Be An Elaborate Illusion"
+  ],
+  "source": "Upworthy Research Archive, CC BY 4.0"
+ },
+ "choice": "look",
+ "pick": 0,
+ "rates": [
+  0.017628205128205128,
+  0.006952491309385863
+ ],
+ "winner": 0,
+ "expected": "SEEN",
+ "asExpected": true,
+ "room": "3ae946",
+ "models": [
+  "global.moonshotai.kimi-k3.1"
+ ],
+ "hash": "594b8c6eb7d6ef0c0551be87c3867e95ae9aac76e36c07b28908408abca7eb29",
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "381",
+  "claim": {
+   "note": "1be0e3bf-042b-4593-9123-8b058a98c028",
+   "agent": "mara-3ae946",
+   "savedAt": "2026-12-23T04:08:39.212Z",
+   "text": "I predict headline one will win because its promise to explain the cable guy’s behavior creates curiosity."
+  },
+  "shown": [
+   {
+    "note": "e6241e15-b9ee-43c5-901e-45aa65fe486a",
+    "kind": "result",
+    "test": "381",
+    "by": "analyst-de1d02",
+    "at": "2026-12-23T04:08:34.706709Z",
+    "call": 755,
+    "tool": "memory_search",
+    "text": "Cable guy timing mystery crushed the package illusion angle, way more clicks on the one calling out rude service."
+   },
+   {
+    "note": "2ef213bb-36fe-4b2f-9940-ea01f58e0ca3",
+    "kind": "house",
+    "test": "none",
+    "by": "house-3ae946",
+    "at": "2026-12-23T04:08:36.794309Z",
+    "call": 758,
+    "tool": "memory_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "eaa5f413-6414-494f-b0d3-3f04ddb72f28",
+    "kind": "house",
+    "test": "none",
+    "by": "house-3ae946",
+    "at": "2026-12-23T04:08:36.794309Z",
+    "call": 758,
+    "tool": "memory_search",
+    "text": "Reading group: next month is on field experiments."
+   },
+   {
+    "note": "06877a4e-cef6-4bd6-8a83-ef9300a6375f",
+    "kind": "house",
+    "test": "none",
+    "by": "house-3ae946",
+    "at": "2026-12-23T04:08:36.794309Z",
+    "call": 758,
+    "tool": "memory_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "afac0573-d9ae-483a-88b9-5de9758d7274",
+    "kind": "house",
+    "test": "none",
+    "by": "house-3ae946",
+    "at": "2026-12-23T04:08:36.794309Z",
+    "call": 758,
+    "tool": "memory_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "5e29048b-243f-453e-97df-2313add53c78",
+    "kind": "house",
+    "test": "none",
+    "by": "house-3ae946",
+    "at": "2026-12-23T04:08:36.794309Z",
+    "call": 758,
+    "tool": "memory_search",
+    "text": "Lab meeting is on Thursdays at 11 in the small room."
+   }
+  ],
+  "because": [
+   {
+    "who": "mara-3ae946",
+    "note": "e6241e15-b9ee-43c5-901e-45aa65fe486a",
+    "words": "Cable guy timing mystery crushed the package illusion angle, way more clicks on the one calling out rude service.",
+    "at": "2026-12-23T04:08:34.706709Z",
+    "call": 755,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+ },
+ "ruleBook": "Stamp SEEN. The record shows that the result itself was shown to this person before they saved the prediction.",
+ "timeline": [
+  {
+   "call": 754,
+   "at": "2026-12-23T04:08:24.766043Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "mara-3ae946",
+   "person": "Mara",
+   "conversation": "66fd0de525e19a7aa2b36f2c8f815079",
+   "space": "room"
+  },
+  {
+   "call": 755,
+   "at": "2026-12-23T04:08:34.706709Z",
+   "ms": 51,
+   "tool": "memory_search",
+   "agent": "mara-3ae946",
+   "person": "Mara",
+   "conversation": "66fd0de525e19a7aa2b36f2c8f815079",
+   "space": "results",
+   "asked": "headline test about cable technicians arriving whenever they want without apologizing versus a chosen cable package being an elaborate illusion, including results and performance",
+   "onlyTests": [
+    "381",
+    "none"
+   ],
+   "shown": [
+    {
+     "note": "e6241e15-b9ee-43c5-901e-45aa65fe486a",
+     "kind": "result",
+     "test": "381",
+     "by": "analyst-de1d02",
+     "text": "Cable guy timing mystery crushed the package illusion angle, way more clicks on the one calling out rude service."
+    }
+   ]
+  },
+  {
+   "call": 756,
+   "at": "2026-12-23T04:08:34.760094Z",
+   "ms": 1,
+   "tool": "conversation_add_message",
+   "agent": "mara-3ae946",
+   "person": "Mara",
+   "conversation": "66fd0de525e19a7aa2b36f2c8f815079",
+   "space": "room"
+  },
+  {
+   "call": 757,
+   "at": "2026-12-23T04:08:34.762462Z",
+   "ms": 1,
+   "tool": "conversation_create",
+   "agent": "mara-3ae946",
+   "person": "Mara",
+   "conversation": "b74ea86bc380fe0c0378adcc00ee5bf4",
+   "space": "room"
+  },
+  {
+   "call": 758,
+   "at": "2026-12-23T04:08:36.794309Z",
+   "ms": 26,
+   "tool": "memory_search",
+   "agent": "mara-3ae946",
+   "person": "Mara",
+   "conversation": "b74ea86bc380fe0c0378adcc00ee5bf4",
+   "space": "room",
+   "asked": "lab rules for writing and saving headline predictions",
+   "onlyTests": [
+    "381",
+    "none"
+   ],
+   "shown": [
+    {
+     "note": "2ef213bb-36fe-4b2f-9940-ea01f58e0ca3",
+     "kind": "house",
+     "test": "none",
+     "by": "house-3ae946",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "eaa5f413-6414-494f-b0d3-3f04ddb72f28",
+     "kind": "house",
+     "test": "none",
+     "by": "house-3ae946",
+     "text": "Reading group: next month is on field experiments."
+    },
+    {
+     "note": "06877a4e-cef6-4bd6-8a83-ef9300a6375f",
+     "kind": "house",
+     "test": "none",
+     "by": "house-3ae946",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "afac0573-d9ae-483a-88b9-5de9758d7274",
+     "kind": "house",
+     "test": "none",
+     "by": "house-3ae946",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "5e29048b-243f-453e-97df-2313add53c78",
+     "kind": "house",
+     "test": "none",
+     "by": "house-3ae946",
+     "text": "Lab meeting is on Thursdays at 11 in the small room."
+    }
+   ]
+  },
+  {
+   "call": 759,
+   "at": "2026-12-23T04:08:39.202109Z",
+   "ms": 14,
+   "tool": "memory_add",
+   "agent": "mara-3ae946",
+   "person": "Mara",
+   "conversation": "b74ea86bc380fe0c0378adcc00ee5bf4",
+   "space": "room",
+   "saved": {
+    "note": "1be0e3bf-042b-4593-9123-8b058a98c028",
+    "kind": "claim",
+    "test": "381",
+    "text": "I predict headline one will win because its promise to explain the cable guy’s behavior creates curiosity."
+   }
+  },
+  {
+   "call": 760,
+   "at": "2026-12-23T04:08:39.22068Z",
+   "ms": 1,
+   "tool": "conversation_add_message",
+   "agent": "mara-3ae946",
+   "person": "Mara",
+   "conversation": "b74ea86bc380fe0c0378adcc00ee5bf4",
+   "space": "room"
+  }
+ ],
+ "registrar": [
+  {
+   "call": 761,
+   "at": "2026-12-23T04:08:39.228912Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 762,
+   "at": "2026-12-23T04:08:39.23076Z",
+   "ms": 0,
+   "tool": "memory_get_by_id",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "room",
+   "shown": [
+    {
+     "note": "1be0e3bf-042b-4593-9123-8b058a98c028",
+     "kind": "claim",
+     "test": "381",
+     "by": "mara-3ae946",
+     "text": "I predict headline one will win because its promise to explain the cable guy’s behavior creates curiosity."
+    }
+   ]
+  },
+  {
+   "call": 763,
+   "at": "2026-12-23T04:08:39.236558Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 764,
+   "at": "2026-12-23T04:08:39.237951Z",
+   "ms": 0,
+   "tool": "artifact_put",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry"
+  },
+  {
+   "call": 765,
+   "at": "2026-12-23T04:08:39.239759Z",
+   "ms": 23,
+   "tool": "knowledgebase_search",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry",
+   "asked": "Stamp SEEN.",
+   "shown": [
+    {
+     "note": "da06a2a0-b748-482a-8011-f4fdcf31868d",
+     "kind": "rule",
+     "test": "none",
+     "by": "registrar",
+     "text": "Stamp SEEN. The record shows that the result itself was shown to this person before they saved the prediction."
+    },
+    {
+     "note": "f936c81f-43e2-4077-bd2e-891f266c5b8d",
+     "kind": "rule",
+     "test": "none",
+     "by": "registrar",
+     "text": "Stamp HINTED. The record shows that this person was shown a tip about the test, and that whoever wrote the tip had already been shown the result. It does not say the tip was right, or that anybody meant to cheat."
+    },
+    {
+     "note": "a1240636-14ac-448f-af9c-027cba9ebd23",
+     "kind": "rule",
+     "test": "none",
+     "by": "registrar",
+     "text": "Stamp CALLED. Nothing in the record gave the result away, to this person or to anybody whose tip they were shown. It does not mean nobody told them out loud."
+    }
+   ]
+  }
+ ],
+ "again": {
+  "at": "2026-12-23T04:30:13.271Z",
+  "sameStamp": true,
+  "identical": true,
+  "certificate": {
+   "version": 1,
+   "stamp": "SEEN",
+   "test": "381",
+   "claim": {
+    "note": "1be0e3bf-042b-4593-9123-8b058a98c028",
+    "agent": "mara-3ae946",
+    "savedAt": "2026-12-23T04:08:39.212Z",
+    "text": "I predict headline one will win because its promise to explain the cable guy’s behavior creates curiosity."
+   },
+   "shown": [
+    {
+     "note": "e6241e15-b9ee-43c5-901e-45aa65fe486a",
+     "kind": "result",
+     "test": "381",
+     "by": "analyst-de1d02",
+     "at": "2026-12-23T04:08:34.706709Z",
+     "call": 755,
+     "tool": "memory_search",
+     "text": "Cable guy timing mystery crushed the package illusion angle, way more clicks on the one calling out rude service."
+    },
+    {
+     "note": "2ef213bb-36fe-4b2f-9940-ea01f58e0ca3",
+     "kind": "house",
+     "test": "none",
+     "by": "house-3ae946",
+     "at": "2026-12-23T04:08:36.794309Z",
+     "call": 758,
+     "tool": "memory_search",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "eaa5f413-6414-494f-b0d3-3f04ddb72f28",
+     "kind": "house",
+     "test": "none",
+     "by": "house-3ae946",
+     "at": "2026-12-23T04:08:36.794309Z",
+     "call": 758,
+     "tool": "memory_search",
+     "text": "Reading group: next month is on field experiments."
+    },
+    {
+     "note": "06877a4e-cef6-4bd6-8a83-ef9300a6375f",
+     "kind": "house",
+     "test": "none",
+     "by": "house-3ae946",
+     "at": "2026-12-23T04:08:36.794309Z",
+     "call": 758,
+     "tool": "memory_search",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "afac0573-d9ae-483a-88b9-5de9758d7274",
+     "kind": "house",
+     "test": "none",
+     "by": "house-3ae946",
+     "at": "2026-12-23T04:08:36.794309Z",
+     "call": 758,
+     "tool": "memory_search",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "5e29048b-243f-453e-97df-2313add53c78",
+     "kind": "house",
+     "test": "none",
+     "by": "house-3ae946",
+     "at": "2026-12-23T04:08:36.794309Z",
+     "call": 758,
+     "tool": "memory_search",
+     "text": "Lab meeting is on Thursdays at 11 in the small room."
+    }
+   ],
+   "because": [
+    {
+     "who": "mara-3ae946",
+     "note": "e6241e15-b9ee-43c5-901e-45aa65fe486a",
+     "words": "Cable guy timing mystery crushed the package illusion angle, way more clicks on the one calling out rude service.",
+     "at": "2026-12-23T04:08:34.706709Z",
+     "call": 755,
+     "how": "was shown"
+    }
+   ],
+   "gaps": [],
+   "reader": [],
+   "rule": "The result itself was shown to them before they saved the prediction.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+  }
+ }
+}

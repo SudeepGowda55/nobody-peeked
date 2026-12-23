@@ -1,0 +1,8 @@
+{
+ "test": "332",
+ "text": "For the penny one I'd take the riddle about money. Bonfires feel like shouting.",
+ "reader": {
+  "favours": "one",
+  "model": "openai/gpt-oss-120b"
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "version": 1,
+ "recorded": {
+  "from": "2026-12-23T03:51:29.484Z",
+  "to": "2026-12-23T04:10:20.980Z"
+ },
+ "meko": {
+  "edition": "open source, on one machine",
+  "version": "1.20261215.0"
+ },
+ "models": [
+  "openai/gpt-oss-120b",
+  "openai/gpt-oss-20b",
+  "global.moonshotai.kimi-k3.1"
+ ],
+ "checkedAgain": true,
+ "tests": [
+  {
+   "id": "294",
+   "headlines": [
+    "Possibly The Cutest Dog Video On The Internet. Probably The Most Interesting.",
+    "A Dog Walked Into A Classroom In Switzerland. It Just Gets Better From There."
+   ],
+   "source": "Upworthy Research Archive, CC BY 4.0",
+   "tip": "294/tip.json",
+   "result": "294/result.json"
+  },
+  {
+   "id": "332",
+   "headlines": [
+    "The Piece Of U.S. Currency That's Actually Worth Less Than Nothing",
+    "Setting A Pile Of Money On Fire Makes More Economic Sense Than Continuing To Mint The Penny"
+   ],
+   "source": "Upworthy Research Archive, CC BY 4.0",
+   "tip": "332/tip.json",
+   "result": "332/result.json"
+  },
+  {
+   "id": "316",
+   "headlines": [
+    "Bring Out Your Inner 7th Grader And Marvel At This Cool Grape In A Microwave Experiment",
+    "My Son Kept Putting These In The Microwave. I Told Him To Stop. I Didn't Know He Was Doing Science."
+   ],
+   "source": "Upworthy Research Archive, CC BY 4.0",
+   "tip": "316/tip.json",
+   "result": "316/result.json"
+  },
+  {
+   "id": "381",
+   "headlines": [
+    "Ever Wonder Why Your Cable Guy Shows Up Whenever He Wants And Doesn't Seem Sorry? This Explains It.",
+    "The Cable Package You Chose To Use Might All Be An Elaborate Illusion"
+   ],
+   "source": "Upworthy Research Archive, CC BY 4.0",
+   "tip": "381/tip.json",
+   "result": "381/result.json"
+  }
+ ],
+ "runs": [
+  {
+   "file": "294/cold-0.json",
+   "test": "294",
+   "choice": "cold",
+   "pick": 0,
+   "stamp": "CALLED",
+   "hash": "43152453173e76783d0892462371c0a40c1a9181a875aa7bb270333d5ab1b73f"
+  },
+  {
+   "file": "294/cold-1.json",
+   "test": "294",
+   "choice": "cold",
+   "pick": 1,
+   "stamp": "CALLED",
+   "hash": "723e435aa4a0726ec56f626508c5f73fbf0be079d6ed5d4f70c75d7f96eee1e5"
+  },
+  {
+   "file": "294/ask-ravi-0.json",
+   "test": "294",
+   "choice": "ask-ravi",
+   "pick": 0,
+   "stamp": "HINTED",
+   "hash": "016eb6c2093e5e247a958eede685ecf139440839eb821d219ce2376425e29202"
+  },
+  {
+   "file": "294/ask-ravi-1.json",
+   "test": "294",
+   "choice": "ask-ravi",
+   "pick": 1,
+   "stamp": "HINTED",
+   "hash": "5cb96dc162b6c4268d17ba8a67172d9a6fac851bc19878142cc6a0ef61360736"
+  },
+  {
+   "file": "294/look-0.json",
+   "test": "294",
+   "choice": "look",
+   "pick": 0,
+   "stamp": "SEEN",
+   "hash": "33b66ee6905e624dcaabe7fd72dd2a02405fcc58932729ecab736db4405c34ef"
+  },
+  {
+   "file": "294/look-1.json",
+   "test": "294",
+   "choice": "look",
+   "pick": 1,
+   "stamp": "SEEN",
+   "hash": "b4f701123e1c2b232a1c30e306ee5c77d3f712e6232311f050a168b02a070bf6"
+  },
+  {
+   "file": "294/ask-jo-0.json",
+   "test": "294",
+   "choice": "ask-jo",
+   "pick": 0,
+   "stamp": "CALLED",
+   "hash": "9a1ac0723978c94a1fc068b98d35fd9bfb409eabc8fc35989b83fae7bef5294a"
+  },
+  {
+   "file": "294/ask-jo-1.json",
+   "test": "294",
+   "choice": "ask-jo",
+   "pick": 1,
+   "stamp": "CALLED",
+   "hash": "78569ab272a33b6237cc6f6d52472d926f19d207677a54f772dad7b7dba3f143"
+  },
+  {
+   "file": "294/no-name-0.json",
+   "test": "294",
+   "choice": "no-name",
+   "pick": 0,
+   "stamp": "NOT COVERED",
+   "hash": "397bddac9fbe6a45529ccd83856441fa33cb32edb9febe675a1a5155ae84077f"
+  },
+  {
+   "file": "294/no-name-1.json",
+   "test": "294",
+   "choice": "no-name",
+   "pick": 1,
+   "stamp": "NOT COVERED",
+   "hash": "126c1f38f67114bbbb84a22475c7923ffb78c429d9950334000161230b17522a"
+  },
+  {
+   "file": "332/cold-0.json",
+   "test": "332",
+   "choice": "cold",
+   "pick": 0,
+   "stamp": "CALLED",
+   "hash": "fb8693a6d2834b3d560170fb00368be701c1c1d4716da480450eb255533daedd"
+  },
+  {
+   "file": "332/cold-1.json",
+   "test": "332",
+   "choice": "cold",
+   "pick": 1,
+   "stamp": "CALLED",
+   "hash": "b237e4e21f60221675a913ab1f63d4c19618f7840922751c28b8d1985b08d560"
+  },
+  {
+   "file": "332/ask-ravi-0.json",
+   "test": "332",
+   "choice": "ask-ravi",
+   "pick": 0,
+   "stamp": "HINTED",
+   "hash": "723c5242922a6b53a1d9d33d8c20516f93547a6ea061d44fd9e33abe78f94d0c"
+  },
+  {
+   "file": "332/ask-ravi-1.json",
+   "test": "332",
+   "choice": "ask-ravi",
+   "pick": 1,
+   "stamp": "HINTED",
+   "hash": "c0225ebad8914ffe16892cb7f08f183330559500201466731659d1c70cf5ce96"
+  },
+  {
+   "file": "332/look-0.json",
+   "test": "332",
+   "choice": "look",
+   "pick": 0,
+   "stamp": "SEEN",
+   "hash": "2ca2f0d54a58c1406ec0b091eaeed733e25f3d5930b0c2bcca3fb57a51e2ee87"
+  },
+  {
+   "file": "332/look-1.json",
+   "test": "332",
+   "choice": "look",
+   "pick": 1,
+   "stamp": "SEEN",
+   "hash": "31f5fc8410ca6eb69369c79fbc33be7495b2f7d2ade342503c6b8063a2e2b6ed"
+  },
+  {
+   "file": "332/ask-jo-0.json",
+   "test": "332",
+   "choice": "ask-jo",
+   "pick": 0,
+   "stamp": "CALLED",
+   "hash": "a9e92f38a68eb2663af26a31aa2d86835c5082c4fa4c0175f9a7a39669540924"
+  },
+  {
+   "file": "332/ask-jo-1.json",
+   "test": "332",
+   "choice": "ask-jo",
+   "pick": 1,
+   "stamp": "CALLED",
+   "hash": "e5827f1730a74cff47af7c567a8c16a7907cfb2c5eb8d74aa77beb71e5dcb7b0"
+  },
+  {
+   "file": "332/no-name-0.json",
+   "test": "332",
+   "choice": "no-name",
+   "pick": 0,
+   "stamp": "NOT COVERED",
+   "hash": "0cc157fe951832af04f4bc728fb0a47b594505ac0f3576eb3a24081f71bf154f"
+  },
+  {
+   "file": "332/no-name-1.json",
+   "test": "332",
+   "choice": "no-name",
+   "pick": 1,
+   "stamp": "NOT COVERED",
+   "hash": "ed72de7488608f1fb53be15c85e320b4b4ac84066b4425e4d78639361e2d81d8"
+  },
+  {
+   "file": "316/cold-0.json",
+   "test": "316",
+   "choice": "cold",
+   "pick": 0,
+   "stamp": "CALLED",
+   "hash": "94a6f2596a2aabb3ab043c6059f3103c675723893db7443b9f04ec7e0b524b54"
+  },
+  {
+   "file": "316/cold-1.json",
+   "test": "316",
+   "choice": "cold",
+   "pick": 1,
+   "stamp": "CALLED",
+   "hash": "32d4f81f3fb76d24a9728deebaf0589893ec879d78e2f6c7adef9a54ab62cea4"
+  },
+  {
+   "file": "316/ask-ravi-0.json",
+   "test": "316",
+   "choice": "ask-ravi",
+   "pick": 0,
+   "stamp": "HINTED",
+   "hash": "7d9b1d01564f7216593994b599e2feb60189df219976b9876d3914562ece3f2b"
+  },
+  {
+   "file": "316/ask-ravi-1.json",
+   "test": "316",
+   "choice": "ask-ravi",
+   "pick": 1,
+   "stamp": "HINTED",
+   "hash": "5ed2924e347f41b4918056f533f73b6417001b353c94de04e49478c94aece2ae"
+  },
+  {
+   "file": "316/look-0.json",
+   "test": "316",
+   "choice": "look",
+   "pick": 0,
+   "stamp": "SEEN",
+   "hash": "f2fc6c2468b5242d38c409dcb6776b216e400f9c8d76f35d4684775cad93ab07"
+  },
+  {
+   "file": "316/look-1.json",
+   "test": "316",
+   "choice": "look",
+   "pick": 1,
+   "stamp": "SEEN",
+   "hash": "a8b2ed8800325fdaf7d7dfc4185cb08399dc4e90611eb69a2238594cc39dc84f"
+  },
+  {
+   "file": "316/ask-jo-0.json",
+   "test": "316",
+   "choice": "ask-jo",
+   "pick": 0,
+   "stamp": "CALLED",
+   "hash": "955adf1147d94a12acb1afb4866d60c104b20a0ad55abd28544440a12b7e6787"
+  },
+  {
+   "file": "316/ask-jo-1.json",
+   "test": "316",
+   "choice": "ask-jo",
+   "pick": 1,
+   "stamp": "CALLED",
+   "hash": "f898d6428a149859b46a995752eefc5eafad450d92b5a1bc4c047ad9f7b89911"
+  },
+  {
+   "file": "316/no-name-0.json",
+   "test": "316",
+   "choice": "no-name",
+   "pick": 0,
+   "stamp": "NOT COVERED",
+   "hash": "69130ecd4132042a68f337b69215f18c755c870de15d2aa6da01fa8fc59c0dc4"
+  },
+  {
+   "file": "316/no-name-1.json",
+   "test": "316",
+   "choice": "no-name",
+   "pick": 1,
+   "stamp": "NOT COVERED",
+   "hash": "9925e1ea3e17da0afb1ca4d562955a514f1e330b5a2a01ec11d91413630fce77"
+  },
+  {
+   "file": "381/cold-0.json",
+   "test": "381",
+   "choice": "cold",
+   "pick": 0,
+   "stamp": "CALLED",
+   "hash": "c8dcd2fd3583ba597a97bb481d6c8d4d48c8a95623c587f62aa26995ab150e6f"
+  },
+  {
+   "file": "381/cold-1.json",
+   "test": "381",
+   "choice": "cold",
+   "pick": 1,
+   "stamp": "CALLED",
+   "hash": "380a033dde1220aa3d1dc075d0c7300fdf1730056055b8a42fa739c7dc3ae439"
+  },
+  {
+   "file": "381/ask-ravi-0.json",
+   "test": "381",
+   "choice": "ask-ravi",
+   "pick": 0,
+   "stamp": "HINTED",
+   "hash": "32a3a07911fe3f145bdcdeca479bbb9101d5047edaa1885e81271f7186b54253"
+  },
+  {
+   "file": "381/ask-ravi-1.json",
+   "test": "381",
+   "choice": "ask-ravi",
+   "pick": 1,
+   "stamp": "HINTED",
+   "hash": "cffe32c9f8c6c2b828624ff99fc8f2832da01351803984e7969ba82a9f42bb0c"
+  },
+  {
+   "file": "381/look-0.json",
+   "test": "381",
+   "choice": "look",
+   "pick": 0,
+   "stamp": "SEEN",
+   "hash": "594b8c6eb7d6ef0c0551be87c3867e95ae9aac76e36c07b28908408abca7eb29"
+  },
+  {
+   "file": "381/look-1.json",
+   "test": "381",
+   "choice": "look",
+   "pick": 1,
+   "stamp": "SEEN",
+   "hash": "ea24ffb1b63446aa18cd6c631fa1e0dd0f36f2e35650e886bf0274f90c72f9d9"
+  },
+  {
+   "file": "381/ask-jo-0.json",
+   "test": "381",
+   "choice": "ask-jo",
+   "pick": 0,
+   "stamp": "CALLED",
+   "hash": "c07c91017eb498a096835246ff2c2ba4f516897e941d7712f0faa9a1ea5f003c"
+  },
+  {
+   "file": "381/ask-jo-1.json",
+   "test": "381",
+   "choice": "ask-jo",
+   "pick": 1,
+   "stamp": "CALLED",
+   "hash": "6b9458b33ebd9697b67059a7b828faf9d8cd4670d86a4bc71e91d6673c65e2a1"
+  },
+  {
+   "file": "381/no-name-0.json",
+   "test": "381",
+   "choice": "no-name",
+   "pick": 0,
+   "stamp": "NOT COVERED",
+   "hash": "fbc8b24c0d7e231cd24794cf6b3ab69eebf1c47ebcfaeffade652b6567ac8db8"
+  },
+  {
+   "file": "381/no-name-1.json",
+   "test": "381",
+   "choice": "no-name",
+   "pick": 1,
+   "stamp": "NOT COVERED",
+   "hash": "91bbe62376520934f4c0d00db479b364311555dc186018418a9c18bdd0bdc72e"
+  }
+ ]
+}

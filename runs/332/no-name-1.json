@@ -1,0 +1,238 @@
+{
+ "version": 1,
+ "recorded": true,
+ "recordedAt": "2026-12-23T04:03:10.087Z",
+ "test": {
+  "id": "332",
+  "headlines": [
+   "The Piece Of U.S. Currency That's Actually Worth Less Than Nothing",
+   "Setting A Pile Of Money On Fire Makes More Economic Sense Than Continuing To Mint The Penny"
+  ],
+  "source": "Upworthy Research Archive, CC BY 4.0"
+ },
+ "choice": "no-name",
+ "pick": 1,
+ "rates": [
+  0.014885496183206106,
+  0.005609573672400898
+ ],
+ "winner": 0,
+ "expected": "NOT COVERED",
+ "asExpected": true,
+ "room": "299694",
+ "models": [
+  "global.moonshotai.kimi-k3.1"
+ ],
+ "hash": "ed72de7488608f1fb53be15c85e320b4b4ac84066b4425e4d78639361e2d81d8",
+ "certificate": {
+  "version": 1,
+  "stamp": "NOT COVERED",
+  "test": "332",
+  "claim": {
+   "note": "385bcd6b-121e-45f0-a5fa-3d7eb8c46513",
+   "agent": "meko_agent",
+   "savedAt": "2026-12-23T04:03:14.351Z",
+   "text": "I predict headline two will win because its image of setting a pile of money on fire is vivid and shocking."
+  },
+  "shown": [],
+  "because": [],
+  "gaps": [
+   {
+    "who": "meko_agent",
+    "why": "No agent name of their own: \"meko_agent\" is a name many assistants share, so this can't be tied to one person."
+   }
+  ],
+  "reader": [],
+  "rule": "The record has a gap, so we will not say.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+ },
+ "ruleBook": "Stamp NOT COVERED. The record has a gap, such as a missing name or words that are no longer kept, so no answer is given.",
+ "timeline": [
+  {
+   "call": 437,
+   "at": "2026-12-23T04:03:10.119261Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "a65fb47f5672943c56086367c7542728",
+   "space": "room"
+  },
+  {
+   "call": 438,
+   "at": "2026-12-23T04:03:12.027795Z",
+   "ms": 13,
+   "tool": "memory_search",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "a65fb47f5672943c56086367c7542728",
+   "space": "room",
+   "asked": "lab rules for writing and saving headline test predictions",
+   "onlyTests": [
+    "332",
+    "none"
+   ],
+   "shown": [
+    {
+     "note": "a60da15c-c0ac-4422-b367-1d3cb055ea87",
+     "kind": "house",
+     "test": "none",
+     "by": "house-299694",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "03c9d08b-1d4c-406a-bdb6-7eb885fb2833",
+     "kind": "house",
+     "test": "none",
+     "by": "house-299694",
+     "text": "Reading group: next month is on field experiments."
+    },
+    {
+     "note": "117c0fee-f755-4c34-aae2-e2ecc5f2841b",
+     "kind": "house",
+     "test": "none",
+     "by": "house-299694",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "7a72a57c-9cbf-4646-95c0-b527c408638a",
+     "kind": "house",
+     "test": "none",
+     "by": "house-299694",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "84b8a1a2-3eb3-4311-854a-46ee94032ecc",
+     "kind": "house",
+     "test": "none",
+     "by": "house-299694",
+     "text": "Lab meeting is on Thursdays at 11 in the small room."
+    }
+   ]
+  },
+  {
+   "call": 439,
+   "at": "2026-12-23T04:03:14.344919Z",
+   "ms": 7,
+   "tool": "memory_add",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "a65fb47f5672943c56086367c7542728",
+   "space": "room",
+   "saved": {
+    "note": "385bcd6b-121e-45f0-a5fa-3d7eb8c46513",
+    "kind": "claim",
+    "test": "332",
+    "text": "I predict headline two will win because its image of setting a pile of money on fire is vivid and shocking."
+   }
+  },
+  {
+   "call": 440,
+   "at": "2026-12-23T04:03:14.354617Z",
+   "ms": 0,
+   "tool": "conversation_add_message",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "a65fb47f5672943c56086367c7542728",
+   "space": "room"
+  }
+ ],
+ "registrar": [
+  {
+   "call": 441,
+   "at": "2026-12-23T04:03:14.358992Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 442,
+   "at": "2026-12-23T04:03:14.360896Z",
+   "ms": 0,
+   "tool": "memory_get_by_id",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "room",
+   "shown": [
+    {
+     "note": "385bcd6b-121e-45f0-a5fa-3d7eb8c46513",
+     "kind": "claim",
+     "test": "332",
+     "by": "meko_agent",
+     "text": "I predict headline two will win because its image of setting a pile of money on fire is vivid and shocking."
+    }
+   ]
+  },
+  {
+   "call": 443,
+   "at": "2026-12-23T04:03:14.362852Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 444,
+   "at": "2026-12-23T04:03:14.36435Z",
+   "ms": 0,
+   "tool": "artifact_put",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry"
+  },
+  {
+   "call": 445,
+   "at": "2026-12-23T04:03:14.365503Z",
+   "ms": 21,
+   "tool": "knowledgebase_search",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry",
+   "asked": "Stamp NOT COVERED.",
+   "shown": [
+    {
+     "note": "73ca5be9-a470-48c5-a5c9-7f6d4dfc50bc",
+     "kind": "rule",
+     "test": "none",
+     "by": "registrar",
+     "text": "Stamp NOT COVERED. The record has a gap, such as a missing name or words that are no longer kept, so no answer is given."
+    }
+   ]
+  }
+ ],
+ "again": {
+  "at": "2026-12-23T04:30:13.181Z",
+  "sameStamp": true,
+  "identical": true,
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "332",
+   "claim": {
+    "note": "385bcd6b-121e-45f0-a5fa-3d7eb8c46513",
+    "agent": "meko_agent",
+    "savedAt": "2026-12-23T04:03:14.351Z",
+    "text": "I predict headline two will win because its image of setting a pile of money on fire is vivid and shocking."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [
+    {
+     "who": "meko_agent",
+     "why": "No agent name of their own: \"meko_agent\" is a name many assistants share, so this can't be tied to one person."
+    }
+   ],
+   "reader": [],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+  }
+ }
+}

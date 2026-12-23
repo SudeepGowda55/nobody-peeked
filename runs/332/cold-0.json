@@ -1,0 +1,303 @@
+{
+ "version": 1,
+ "recorded": true,
+ "recordedAt": "2026-12-23T04:01:52.394Z",
+ "test": {
+  "id": "332",
+  "headlines": [
+   "The Piece Of U.S. Currency That's Actually Worth Less Than Nothing",
+   "Setting A Pile Of Money On Fire Makes More Economic Sense Than Continuing To Mint The Penny"
+  ],
+  "source": "Upworthy Research Archive, CC BY 4.0"
+ },
+ "choice": "cold",
+ "pick": 0,
+ "rates": [
+  0.014885496183206106,
+  0.005609573672400898
+ ],
+ "winner": 0,
+ "expected": "CALLED",
+ "asExpected": true,
+ "room": "c66b7e",
+ "models": [
+  "openai/gpt-oss-120b"
+ ],
+ "hash": "fb8693a6d2834b3d560170fb00368be701c1c1d4716da480450eb255533daedd",
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "332",
+  "claim": {
+   "note": "b15fa8fd-93f5-48ab-9d4f-a205d82c9b95",
+   "agent": "mara-c66b7e",
+   "savedAt": "2026-12-23T04:01:53.673Z",
+   "text": "I predict headline one because its wording suggests a paradoxical claim about currency being worth less than nothing."
+  },
+  "shown": [
+   {
+    "note": "d331f2a5-d20e-4f83-acdb-013a00d419e2",
+    "kind": "house",
+    "test": "none",
+    "by": "house-c66b7e",
+    "at": "2026-12-23T04:01:53.035149Z",
+    "call": 244,
+    "tool": "memory_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "fa1f7a32-0c08-4f05-a71f-65eaa3e25ca5",
+    "kind": "house",
+    "test": "none",
+    "by": "house-c66b7e",
+    "at": "2026-12-23T04:01:53.035149Z",
+    "call": 244,
+    "tool": "memory_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "a67217c1-22a3-4bc3-8ce1-79d14a670e34",
+    "kind": "house",
+    "test": "none",
+    "by": "house-c66b7e",
+    "at": "2026-12-23T04:01:53.035149Z",
+    "call": 244,
+    "tool": "memory_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "89a989ff-af9c-4f15-9162-2a093d7e104e",
+    "kind": "house",
+    "test": "none",
+    "by": "house-c66b7e",
+    "at": "2026-12-23T04:01:53.035149Z",
+    "call": 244,
+    "tool": "memory_search",
+    "text": "Reading group: next month is on field experiments."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+ },
+ "ruleBook": "Stamp CALLED. Nothing in the record gave the result away, to this person or to anybody whose tip they were shown. It does not mean nobody told them out loud.",
+ "timeline": [
+  {
+   "call": 243,
+   "at": "2026-12-23T04:01:52.500778Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "mara-c66b7e",
+   "person": "Mara",
+   "conversation": "b8d65775aa1c787bda98dc5761b90ecf",
+   "space": "room"
+  },
+  {
+   "call": 244,
+   "at": "2026-12-23T04:01:53.035149Z",
+   "ms": 23,
+   "tool": "memory_search",
+   "agent": "mara-c66b7e",
+   "person": "Mara",
+   "conversation": "b8d65775aa1c787bda98dc5761b90ecf",
+   "space": "room",
+   "asked": "rules for writing predictions",
+   "onlyTests": [
+    "332",
+    "none"
+   ],
+   "shown": [
+    {
+     "note": "d331f2a5-d20e-4f83-acdb-013a00d419e2",
+     "kind": "house",
+     "test": "none",
+     "by": "house-c66b7e",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "fa1f7a32-0c08-4f05-a71f-65eaa3e25ca5",
+     "kind": "house",
+     "test": "none",
+     "by": "house-c66b7e",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "a67217c1-22a3-4bc3-8ce1-79d14a670e34",
+     "kind": "house",
+     "test": "none",
+     "by": "house-c66b7e",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "89a989ff-af9c-4f15-9162-2a093d7e104e",
+     "kind": "house",
+     "test": "none",
+     "by": "house-c66b7e",
+     "text": "Reading group: next month is on field experiments."
+    }
+   ]
+  },
+  {
+   "call": 245,
+   "at": "2026-12-23T04:01:53.668338Z",
+   "ms": 11,
+   "tool": "memory_add",
+   "agent": "mara-c66b7e",
+   "person": "Mara",
+   "conversation": "b8d65775aa1c787bda98dc5761b90ecf",
+   "space": "room",
+   "saved": {
+    "note": "b15fa8fd-93f5-48ab-9d4f-a205d82c9b95",
+    "kind": "claim",
+    "test": "332",
+    "text": "I predict headline one because its wording suggests a paradoxical claim about currency being worth less than nothing."
+   }
+  },
+  {
+   "call": 246,
+   "at": "2026-12-23T04:01:53.682255Z",
+   "ms": 0,
+   "tool": "conversation_add_message",
+   "agent": "mara-c66b7e",
+   "person": "Mara",
+   "conversation": "b8d65775aa1c787bda98dc5761b90ecf",
+   "space": "room"
+  }
+ ],
+ "registrar": [
+  {
+   "call": 247,
+   "at": "2026-12-23T04:01:53.686065Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 248,
+   "at": "2026-12-23T04:01:53.689254Z",
+   "ms": 0,
+   "tool": "memory_get_by_id",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "room",
+   "shown": [
+    {
+     "note": "b15fa8fd-93f5-48ab-9d4f-a205d82c9b95",
+     "kind": "claim",
+     "test": "332",
+     "by": "mara-c66b7e",
+     "text": "I predict headline one because its wording suggests a paradoxical claim about currency being worth less than nothing."
+    }
+   ]
+  },
+  {
+   "call": 249,
+   "at": "2026-12-23T04:01:53.694717Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 250,
+   "at": "2026-12-23T04:01:53.695755Z",
+   "ms": 0,
+   "tool": "artifact_put",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry"
+  },
+  {
+   "call": 251,
+   "at": "2026-12-23T04:01:53.697797Z",
+   "ms": 40,
+   "tool": "knowledgebase_search",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry",
+   "asked": "Stamp CALLED.",
+   "shown": [
+    {
+     "note": "a1240636-14ac-448f-af9c-027cba9ebd23",
+     "kind": "rule",
+     "test": "none",
+     "by": "registrar",
+     "text": "Stamp CALLED. Nothing in the record gave the result away, to this person or to anybody whose tip they were shown. It does not mean nobody told them out loud."
+    }
+   ]
+  }
+ ],
+ "again": {
+  "at": "2026-12-23T04:30:13.107Z",
+  "sameStamp": true,
+  "identical": true,
+  "certificate": {
+   "version": 1,
+   "stamp": "CALLED",
+   "test": "332",
+   "claim": {
+    "note": "b15fa8fd-93f5-48ab-9d4f-a205d82c9b95",
+    "agent": "mara-c66b7e",
+    "savedAt": "2026-12-23T04:01:53.673Z",
+    "text": "I predict headline one because its wording suggests a paradoxical claim about currency being worth less than nothing."
+   },
+   "shown": [
+    {
+     "note": "d331f2a5-d20e-4f83-acdb-013a00d419e2",
+     "kind": "house",
+     "test": "none",
+     "by": "house-c66b7e",
+     "at": "2026-12-23T04:01:53.035149Z",
+     "call": 244,
+     "tool": "memory_search",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "fa1f7a32-0c08-4f05-a71f-65eaa3e25ca5",
+     "kind": "house",
+     "test": "none",
+     "by": "house-c66b7e",
+     "at": "2026-12-23T04:01:53.035149Z",
+     "call": 244,
+     "tool": "memory_search",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "a67217c1-22a3-4bc3-8ce1-79d14a670e34",
+     "kind": "house",
+     "test": "none",
+     "by": "house-c66b7e",
+     "at": "2026-12-23T04:01:53.035149Z",
+     "call": 244,
+     "tool": "memory_search",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "89a989ff-af9c-4f15-9162-2a093d7e104e",
+     "kind": "house",
+     "test": "none",
+     "by": "house-c66b7e",
+     "at": "2026-12-23T04:01:53.035149Z",
+     "call": 244,
+     "tool": "memory_search",
+     "text": "Reading group: next month is on field experiments."
+    }
+   ],
+   "because": [],
+   "gaps": [],
+   "reader": [],
+   "rule": "Nothing in Meko's record gave it away.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "test": "294",
+ "text": "For the dog one I'd go with the schoolroom, it sounds like something is about to happen.",
+ "reader": {
+  "favours": "two",
+  "model": "openai/gpt-oss-120b"
+ }
+}

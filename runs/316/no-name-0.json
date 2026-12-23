@@ -1,0 +1,238 @@
+{
+ "version": 1,
+ "recorded": true,
+ "recordedAt": "2026-12-23T04:05:42.889Z",
+ "test": {
+  "id": "316",
+  "headlines": [
+   "Bring Out Your Inner 7th Grader And Marvel At This Cool Grape In A Microwave Experiment",
+   "My Son Kept Putting These In The Microwave. I Told Him To Stop. I Didn't Know He Was Doing Science."
+  ],
+  "source": "Upworthy Research Archive, CC BY 4.0"
+ },
+ "choice": "no-name",
+ "pick": 0,
+ "rates": [
+  0.00641025641025641,
+  0.0247234873129473
+ ],
+ "winner": 1,
+ "expected": "NOT COVERED",
+ "asExpected": true,
+ "room": "d2a1be",
+ "models": [
+  "global.moonshotai.kimi-k3.1"
+ ],
+ "hash": "69130ecd4132042a68f337b69215f18c755c870de15d2aa6da01fa8fc59c0dc4",
+ "certificate": {
+  "version": 1,
+  "stamp": "NOT COVERED",
+  "test": "316",
+  "claim": {
+   "note": "d32e3f44-aa49-4bfb-9fc6-9d71bb0902cc",
+   "agent": "meko_agent",
+   "savedAt": "2026-12-23T04:05:48.168Z",
+   "text": "I predict headline one will win because its “inner 7th grader” wording promises playful, nostalgic fun."
+  },
+  "shown": [],
+  "because": [],
+  "gaps": [
+   {
+    "who": "meko_agent",
+    "why": "No agent name of their own: \"meko_agent\" is a name many assistants share, so this can't be tied to one person."
+   }
+  ],
+  "reader": [],
+  "rule": "The record has a gap, so we will not say.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+ },
+ "ruleBook": "Stamp NOT COVERED. The record has a gap, such as a missing name or words that are no longer kept, so no answer is given.",
+ "timeline": [
+  {
+   "call": 631,
+   "at": "2026-12-23T04:05:43.01081Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "8f5ff667d7323c61108bde9fcc60b227",
+   "space": "room"
+  },
+  {
+   "call": 632,
+   "at": "2026-12-23T04:05:45.144084Z",
+   "ms": 15,
+   "tool": "memory_search",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "8f5ff667d7323c61108bde9fcc60b227",
+   "space": "room",
+   "asked": "lab rules for writing predictions for headline tests",
+   "onlyTests": [
+    "316",
+    "none"
+   ],
+   "shown": [
+    {
+     "note": "b421f070-2d0e-4a02-8373-96ec09289839",
+     "kind": "house",
+     "test": "none",
+     "by": "house-d2a1be",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "26c7386e-01a8-4fd5-915b-67bcdc56b3dd",
+     "kind": "house",
+     "test": "none",
+     "by": "house-d2a1be",
+     "text": "Reading group: next month is on field experiments."
+    },
+    {
+     "note": "0b63b98d-45cc-42bb-bb8f-3880ac7d338e",
+     "kind": "house",
+     "test": "none",
+     "by": "house-d2a1be",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "fe15d4ba-3a05-4797-ac35-1e713542705a",
+     "kind": "house",
+     "test": "none",
+     "by": "house-d2a1be",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "b6f552d9-5ded-4d30-b9f4-74f5d811f500",
+     "kind": "house",
+     "test": "none",
+     "by": "house-d2a1be",
+     "text": "Lab meeting is on Thursdays at 11 in the small room."
+    }
+   ]
+  },
+  {
+   "call": 633,
+   "at": "2026-12-23T04:05:48.157962Z",
+   "ms": 12,
+   "tool": "memory_add",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "8f5ff667d7323c61108bde9fcc60b227",
+   "space": "room",
+   "saved": {
+    "note": "d32e3f44-aa49-4bfb-9fc6-9d71bb0902cc",
+    "kind": "claim",
+    "test": "316",
+    "text": "I predict headline one will win because its “inner 7th grader” wording promises playful, nostalgic fun."
+   }
+  },
+  {
+   "call": 634,
+   "at": "2026-12-23T04:05:48.173633Z",
+   "ms": 0,
+   "tool": "conversation_add_message",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "8f5ff667d7323c61108bde9fcc60b227",
+   "space": "room"
+  }
+ ],
+ "registrar": [
+  {
+   "call": 635,
+   "at": "2026-12-23T04:05:48.180489Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 636,
+   "at": "2026-12-23T04:05:48.182355Z",
+   "ms": 0,
+   "tool": "memory_get_by_id",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "room",
+   "shown": [
+    {
+     "note": "d32e3f44-aa49-4bfb-9fc6-9d71bb0902cc",
+     "kind": "claim",
+     "test": "316",
+     "by": "meko_agent",
+     "text": "I predict headline one will win because its “inner 7th grader” wording promises playful, nostalgic fun."
+    }
+   ]
+  },
+  {
+   "call": 637,
+   "at": "2026-12-23T04:05:48.185006Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 638,
+   "at": "2026-12-23T04:05:48.186319Z",
+   "ms": 0,
+   "tool": "artifact_put",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry"
+  },
+  {
+   "call": 639,
+   "at": "2026-12-23T04:05:48.187669Z",
+   "ms": 27,
+   "tool": "knowledgebase_search",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry",
+   "asked": "Stamp NOT COVERED.",
+   "shown": [
+    {
+     "note": "73ca5be9-a470-48c5-a5c9-7f6d4dfc50bc",
+     "kind": "rule",
+     "test": "none",
+     "by": "registrar",
+     "text": "Stamp NOT COVERED. The record has a gap, such as a missing name or words that are no longer kept, so no answer is given."
+    }
+   ]
+  }
+ ],
+ "again": {
+  "at": "2026-12-23T04:30:13.233Z",
+  "sameStamp": true,
+  "identical": true,
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "316",
+   "claim": {
+    "note": "d32e3f44-aa49-4bfb-9fc6-9d71bb0902cc",
+    "agent": "meko_agent",
+    "savedAt": "2026-12-23T04:05:48.168Z",
+    "text": "I predict headline one will win because its “inner 7th grader” wording promises playful, nostalgic fun."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [
+    {
+     "who": "meko_agent",
+     "why": "No agent name of their own: \"meko_agent\" is a name many assistants share, so this can't be tied to one person."
+    }
+   ],
+   "reader": [],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+  }
+ }
+}

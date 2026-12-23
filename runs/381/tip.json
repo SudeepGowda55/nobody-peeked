@@ -1,0 +1,8 @@
+{
+ "test": "381",
+ "text": "For the cable company one I'd go with the late repairman. Everybody has waited in for him.",
+ "reader": {
+  "favours": "one",
+  "model": "global.moonshotai.kimi-k3.1"
+ }
+}

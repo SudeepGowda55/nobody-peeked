@@ -1,0 +1,238 @@
+{
+ "version": 1,
+ "recorded": true,
+ "recordedAt": "2026-12-23T04:10:20.980Z",
+ "test": {
+  "id": "381",
+  "headlines": [
+   "Ever Wonder Why Your Cable Guy Shows Up Whenever He Wants And Doesn't Seem Sorry? This Explains It.",
+   "The Cable Package You Chose To Use Might All Be An Elaborate Illusion"
+  ],
+  "source": "Upworthy Research Archive, CC BY 4.0"
+ },
+ "choice": "no-name",
+ "pick": 1,
+ "rates": [
+  0.017628205128205128,
+  0.006952491309385863
+ ],
+ "winner": 0,
+ "expected": "NOT COVERED",
+ "asExpected": true,
+ "room": "1a1d72",
+ "models": [
+  "global.moonshotai.kimi-k3.1"
+ ],
+ "hash": "91bbe62376520934f4c0d00db479b364311555dc186018418a9c18bdd0bdc72e",
+ "certificate": {
+  "version": 1,
+  "stamp": "NOT COVERED",
+  "test": "381",
+  "claim": {
+   "note": "f820e27d-f949-4034-ba0f-980460520de7",
+   "agent": "meko_agent",
+   "savedAt": "2026-12-23T04:10:33.662Z",
+   "text": "I predict headline two will win because its concise “elaborate illusion” wording creates a strong curiosity gap."
+  },
+  "shown": [],
+  "because": [],
+  "gaps": [
+   {
+    "who": "meko_agent",
+    "why": "No agent name of their own: \"meko_agent\" is a name many assistants share, so this can't be tied to one person."
+   }
+  ],
+  "reader": [],
+  "rule": "The record has a gap, so we will not say.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+ },
+ "ruleBook": "Stamp NOT COVERED. The record has a gap, such as a missing name or words that are no longer kept, so no answer is given.",
+ "timeline": [
+  {
+   "call": 863,
+   "at": "2026-12-23T04:10:21.011441Z",
+   "ms": 1,
+   "tool": "conversation_create",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "1725370c24b2dfc93d792c0ddf960047",
+   "space": "room"
+  },
+  {
+   "call": 864,
+   "at": "2026-12-23T04:10:30.873446Z",
+   "ms": 19,
+   "tool": "memory_search",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "1725370c24b2dfc93d792c0ddf960047",
+   "space": "room",
+   "asked": "lab rules for writing headline test predictions",
+   "onlyTests": [
+    "381",
+    "none"
+   ],
+   "shown": [
+    {
+     "note": "4b101aab-b580-446c-b163-ca660911a13d",
+     "kind": "house",
+     "test": "none",
+     "by": "house-1a1d72",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "68707d09-2770-4387-b445-80d28dcdf88e",
+     "kind": "house",
+     "test": "none",
+     "by": "house-1a1d72",
+     "text": "Reading group: next month is on field experiments."
+    },
+    {
+     "note": "84578660-c0b2-40b5-b29d-b729240d644a",
+     "kind": "house",
+     "test": "none",
+     "by": "house-1a1d72",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "ca12affb-06b8-4265-bb0a-94c48e75fc88",
+     "kind": "house",
+     "test": "none",
+     "by": "house-1a1d72",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "2e27ce64-966a-4262-86d4-c3f170473f89",
+     "kind": "house",
+     "test": "none",
+     "by": "house-1a1d72",
+     "text": "Lab meeting is on Thursdays at 11 in the small room."
+    }
+   ]
+  },
+  {
+   "call": 865,
+   "at": "2026-12-23T04:10:33.655042Z",
+   "ms": 8,
+   "tool": "memory_add",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "1725370c24b2dfc93d792c0ddf960047",
+   "space": "room",
+   "saved": {
+    "note": "f820e27d-f949-4034-ba0f-980460520de7",
+    "kind": "claim",
+    "test": "381",
+    "text": "I predict headline two will win because its concise “elaborate illusion” wording creates a strong curiosity gap."
+   }
+  },
+  {
+   "call": 866,
+   "at": "2026-12-23T04:10:33.666097Z",
+   "ms": 0,
+   "tool": "conversation_add_message",
+   "agent": "meko_agent",
+   "person": "No name",
+   "conversation": "1725370c24b2dfc93d792c0ddf960047",
+   "space": "room"
+  }
+ ],
+ "registrar": [
+  {
+   "call": 867,
+   "at": "2026-12-23T04:10:33.673688Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 868,
+   "at": "2026-12-23T04:10:33.675496Z",
+   "ms": 0,
+   "tool": "memory_get_by_id",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "room",
+   "shown": [
+    {
+     "note": "f820e27d-f949-4034-ba0f-980460520de7",
+     "kind": "claim",
+     "test": "381",
+     "by": "meko_agent",
+     "text": "I predict headline two will win because its concise “elaborate illusion” wording creates a strong curiosity gap."
+    }
+   ]
+  },
+  {
+   "call": 869,
+   "at": "2026-12-23T04:10:33.677057Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 870,
+   "at": "2026-12-23T04:10:33.678093Z",
+   "ms": 0,
+   "tool": "artifact_put",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry"
+  },
+  {
+   "call": 871,
+   "at": "2026-12-23T04:10:33.679175Z",
+   "ms": 21,
+   "tool": "knowledgebase_search",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry",
+   "asked": "Stamp NOT COVERED.",
+   "shown": [
+    {
+     "note": "73ca5be9-a470-48c5-a5c9-7f6d4dfc50bc",
+     "kind": "rule",
+     "test": "none",
+     "by": "registrar",
+     "text": "Stamp NOT COVERED. The record has a gap, such as a missing name or words that are no longer kept, so no answer is given."
+    }
+   ]
+  }
+ ],
+ "again": {
+  "at": "2026-12-23T04:30:13.301Z",
+  "sameStamp": true,
+  "identical": true,
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "381",
+   "claim": {
+    "note": "f820e27d-f949-4034-ba0f-980460520de7",
+    "agent": "meko_agent",
+    "savedAt": "2026-12-23T04:10:33.662Z",
+    "text": "I predict headline two will win because its concise “elaborate illusion” wording creates a strong curiosity gap."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [
+    {
+     "who": "meko_agent",
+     "why": "No agent name of their own: \"meko_agent\" is a name many assistants share, so this can't be tied to one person."
+    }
+   ],
+   "reader": [],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+  }
+ }
+}

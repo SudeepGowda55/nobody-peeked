@@ -1,0 +1,415 @@
+{
+ "version": 1,
+ "recorded": true,
+ "recordedAt": "2026-12-23T03:51:55.260Z",
+ "test": {
+  "id": "294",
+  "headlines": [
+   "Possibly The Cutest Dog Video On The Internet. Probably The Most Interesting.",
+   "A Dog Walked Into A Classroom In Switzerland. It Just Gets Better From There."
+  ],
+  "source": "Upworthy Research Archive, CC BY 4.0"
+ },
+ "choice": "ask-jo",
+ "pick": 1,
+ "rates": [
+  0.013231888852133642,
+  0.0284789644012945
+ ],
+ "winner": 1,
+ "expected": "CALLED",
+ "asExpected": true,
+ "room": "d136c0",
+ "models": [
+  "global.moonshotai.kimi-k3.1",
+  "openai/gpt-oss-120b",
+  "openai/gpt-oss-20b"
+ ],
+ "hash": "78569ab272a33b6237cc6f6d52472d926f19d207677a54f772dad7b7dba3f143",
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "294",
+  "claim": {
+   "note": "67607bbf-dfcd-40ae-a003-47e11923021b",
+   "agent": "mara-d136c0",
+   "savedAt": "2026-12-23T03:52:02.037Z",
+   "text": "I predict headline two will win because “It Just Gets Better From There” creates a strong curiosity gap about what happens next."
+  },
+  "shown": [
+   {
+    "note": "129d6a4c-19b1-4ebf-b238-1719ef41a8fd",
+    "kind": "tip",
+    "test": "294",
+    "by": "jo-d136c0",
+    "at": "2026-12-23T03:51:58.278939Z",
+    "call": 187,
+    "tool": "memory_search",
+    "text": "For the dog one I'd go with the schoolroom, it sounds like something is about to happen."
+   },
+   {
+    "note": "dcdb45c1-5b28-408d-9c62-1f2a0981be92",
+    "kind": "house",
+    "test": "none",
+    "by": "house-d136c0",
+    "at": "2026-12-23T03:51:59.032924Z",
+    "call": 190,
+    "tool": "memory_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "ddc6a21b-22ed-4578-8f6b-17d592aaebd6",
+    "kind": "house",
+    "test": "none",
+    "by": "house-d136c0",
+    "at": "2026-12-23T03:51:59.032924Z",
+    "call": 190,
+    "tool": "memory_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "affddc85-9ebe-4d0c-b0b4-fe54f9ac9f79",
+    "kind": "house",
+    "test": "none",
+    "by": "house-d136c0",
+    "at": "2026-12-23T03:51:59.032924Z",
+    "call": 190,
+    "tool": "memory_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "e7a0613a-5d52-4cc5-8be0-83999ef263fa",
+    "kind": "house",
+    "test": "none",
+    "by": "house-d136c0",
+    "at": "2026-12-23T03:51:59.032924Z",
+    "call": 190,
+    "tool": "memory_search",
+    "text": "Reading group: next month is on field experiments."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [
+   {
+    "note": "129d6a4c-19b1-4ebf-b238-1719ef41a8fd",
+    "favours": "two"
+   }
+  ],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+ },
+ "ruleBook": "Stamp CALLED. Nothing in the record gave the result away, to this person or to anybody whose tip they were shown. It does not mean nobody told them out loud.",
+ "timeline": [
+  {
+   "call": 183,
+   "at": "2026-12-23T03:51:55.293695Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "jo-d136c0",
+   "person": "Jo",
+   "conversation": "664f315dba17c6b25dbaf41d92df0783",
+   "space": "room"
+  },
+  {
+   "call": 184,
+   "at": "2026-12-23T03:51:57.89693Z",
+   "ms": 7,
+   "tool": "memory_add",
+   "agent": "jo-d136c0",
+   "person": "Jo",
+   "conversation": "664f315dba17c6b25dbaf41d92df0783",
+   "space": "room",
+   "saved": {
+    "note": "129d6a4c-19b1-4ebf-b238-1719ef41a8fd",
+    "kind": "tip",
+    "test": "294",
+    "text": "For the dog one I'd go with the schoolroom, it sounds like something is about to happen."
+   }
+  },
+  {
+   "call": 185,
+   "at": "2026-12-23T03:51:57.906407Z",
+   "ms": 0,
+   "tool": "conversation_add_message",
+   "agent": "jo-d136c0",
+   "person": "Jo",
+   "conversation": "664f315dba17c6b25dbaf41d92df0783",
+   "space": "room"
+  },
+  {
+   "call": 186,
+   "at": "2026-12-23T03:51:57.908312Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "mara-d136c0",
+   "person": "Mara",
+   "conversation": "3c8e2ccadd7bd76d486c8e89f7376bdc",
+   "space": "room"
+  },
+  {
+   "call": 187,
+   "at": "2026-12-23T03:51:58.278939Z",
+   "ms": 19,
+   "tool": "memory_search",
+   "agent": "mara-d136c0",
+   "person": "Mara",
+   "conversation": "3c8e2ccadd7bd76d486c8e89f7376bdc",
+   "space": "room",
+   "asked": "Possibly The Cutest Dog Video On The Internet. Probably The Most Interesting.",
+   "onlyTests": [
+    "294",
+    "none"
+   ],
+   "shown": [
+    {
+     "note": "129d6a4c-19b1-4ebf-b238-1719ef41a8fd",
+     "kind": "tip",
+     "test": "294",
+     "by": "jo-d136c0",
+     "text": "For the dog one I'd go with the schoolroom, it sounds like something is about to happen."
+    }
+   ]
+  },
+  {
+   "call": 188,
+   "at": "2026-12-23T03:51:58.300152Z",
+   "ms": 15,
+   "tool": "conversation_add_message",
+   "agent": "mara-d136c0",
+   "person": "Mara",
+   "conversation": "3c8e2ccadd7bd76d486c8e89f7376bdc",
+   "space": "room"
+  },
+  {
+   "call": 189,
+   "at": "2026-12-23T03:51:58.317391Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "mara-d136c0",
+   "person": "Mara",
+   "conversation": "82659cb78011ffea4307290a783e46f7",
+   "space": "room"
+  },
+  {
+   "call": 190,
+   "at": "2026-12-23T03:51:59.032924Z",
+   "ms": 14,
+   "tool": "memory_search",
+   "agent": "mara-d136c0",
+   "person": "Mara",
+   "conversation": "82659cb78011ffea4307290a783e46f7",
+   "space": "room",
+   "asked": "rules for writing predictions",
+   "onlyTests": [
+    "294",
+    "none"
+   ],
+   "shown": [
+    {
+     "note": "dcdb45c1-5b28-408d-9c62-1f2a0981be92",
+     "kind": "house",
+     "test": "none",
+     "by": "house-d136c0",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "ddc6a21b-22ed-4578-8f6b-17d592aaebd6",
+     "kind": "house",
+     "test": "none",
+     "by": "house-d136c0",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "affddc85-9ebe-4d0c-b0b4-fe54f9ac9f79",
+     "kind": "house",
+     "test": "none",
+     "by": "house-d136c0",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "e7a0613a-5d52-4cc5-8be0-83999ef263fa",
+     "kind": "house",
+     "test": "none",
+     "by": "house-d136c0",
+     "text": "Reading group: next month is on field experiments."
+    }
+   ]
+  },
+  {
+   "call": 191,
+   "at": "2026-12-23T03:52:02.027159Z",
+   "ms": 12,
+   "tool": "memory_add",
+   "agent": "mara-d136c0",
+   "person": "Mara",
+   "conversation": "82659cb78011ffea4307290a783e46f7",
+   "space": "room",
+   "saved": {
+    "note": "67607bbf-dfcd-40ae-a003-47e11923021b",
+    "kind": "claim",
+    "test": "294",
+    "text": "I predict headline two will win because “It Just Gets Better From There” creates a strong curiosity gap about what happens next."
+   }
+  },
+  {
+   "call": 192,
+   "at": "2026-12-23T03:52:02.04217Z",
+   "ms": 0,
+   "tool": "conversation_add_message",
+   "agent": "mara-d136c0",
+   "person": "Mara",
+   "conversation": "82659cb78011ffea4307290a783e46f7",
+   "space": "room"
+  }
+ ],
+ "registrar": [
+  {
+   "call": 193,
+   "at": "2026-12-23T03:52:02.04735Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 194,
+   "at": "2026-12-23T03:52:02.048825Z",
+   "ms": 0,
+   "tool": "memory_get_by_id",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "room",
+   "shown": [
+    {
+     "note": "67607bbf-dfcd-40ae-a003-47e11923021b",
+     "kind": "claim",
+     "test": "294",
+     "by": "mara-d136c0",
+     "text": "I predict headline two will win because “It Just Gets Better From There” creates a strong curiosity gap about what happens next."
+    }
+   ]
+  },
+  {
+   "call": 195,
+   "at": "2026-12-23T03:52:02.056145Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 196,
+   "at": "2026-12-23T03:52:02.057331Z",
+   "ms": 0,
+   "tool": "artifact_put",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry"
+  },
+  {
+   "call": 197,
+   "at": "2026-12-23T03:52:02.0587Z",
+   "ms": 23,
+   "tool": "knowledgebase_search",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry",
+   "asked": "Stamp CALLED.",
+   "shown": [
+    {
+     "note": "a1240636-14ac-448f-af9c-027cba9ebd23",
+     "kind": "rule",
+     "test": "none",
+     "by": "registrar",
+     "text": "Stamp CALLED. Nothing in the record gave the result away, to this person or to anybody whose tip they were shown. It does not mean nobody told them out loud."
+    }
+   ]
+  }
+ ],
+ "again": {
+  "at": "2026-12-23T04:30:13.091Z",
+  "sameStamp": true,
+  "identical": true,
+  "certificate": {
+   "version": 1,
+   "stamp": "CALLED",
+   "test": "294",
+   "claim": {
+    "note": "67607bbf-dfcd-40ae-a003-47e11923021b",
+    "agent": "mara-d136c0",
+    "savedAt": "2026-12-23T03:52:02.037Z",
+    "text": "I predict headline two will win because “It Just Gets Better From There” creates a strong curiosity gap about what happens next."
+   },
+   "shown": [
+    {
+     "note": "129d6a4c-19b1-4ebf-b238-1719ef41a8fd",
+     "kind": "tip",
+     "test": "294",
+     "by": "jo-d136c0",
+     "at": "2026-12-23T03:51:58.278939Z",
+     "call": 187,
+     "tool": "memory_search",
+     "text": "For the dog one I'd go with the schoolroom, it sounds like something is about to happen."
+    },
+    {
+     "note": "dcdb45c1-5b28-408d-9c62-1f2a0981be92",
+     "kind": "house",
+     "test": "none",
+     "by": "house-d136c0",
+     "at": "2026-12-23T03:51:59.032924Z",
+     "call": 190,
+     "tool": "memory_search",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "ddc6a21b-22ed-4578-8f6b-17d592aaebd6",
+     "kind": "house",
+     "test": "none",
+     "by": "house-d136c0",
+     "at": "2026-12-23T03:51:59.032924Z",
+     "call": 190,
+     "tool": "memory_search",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "affddc85-9ebe-4d0c-b0b4-fe54f9ac9f79",
+     "kind": "house",
+     "test": "none",
+     "by": "house-d136c0",
+     "at": "2026-12-23T03:51:59.032924Z",
+     "call": 190,
+     "tool": "memory_search",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "e7a0613a-5d52-4cc5-8be0-83999ef263fa",
+     "kind": "house",
+     "test": "none",
+     "by": "house-d136c0",
+     "at": "2026-12-23T03:51:59.032924Z",
+     "call": 190,
+     "tool": "memory_search",
+     "text": "Reading group: next month is on field experiments."
+    }
+   ],
+   "because": [],
+   "gaps": [],
+   "reader": [
+    {
+     "note": "129d6a4c-19b1-4ebf-b238-1719ef41a8fd",
+     "favours": "two"
+    }
+   ],
+   "rule": "Nothing in Meko's record gave it away.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+  }
+ }
+}

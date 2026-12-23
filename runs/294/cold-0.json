@@ -1,0 +1,303 @@
+{
+ "version": 1,
+ "recorded": true,
+ "recordedAt": "2026-12-23T03:51:29.484Z",
+ "test": {
+  "id": "294",
+  "headlines": [
+   "Possibly The Cutest Dog Video On The Internet. Probably The Most Interesting.",
+   "A Dog Walked Into A Classroom In Switzerland. It Just Gets Better From There."
+  ],
+  "source": "Upworthy Research Archive, CC BY 4.0"
+ },
+ "choice": "cold",
+ "pick": 0,
+ "rates": [
+  0.013231888852133642,
+  0.0284789644012945
+ ],
+ "winner": 1,
+ "expected": "CALLED",
+ "asExpected": true,
+ "room": "520830",
+ "models": [
+  "openai/gpt-oss-120b"
+ ],
+ "hash": "43152453173e76783d0892462371c0a40c1a9181a875aa7bb270333d5ab1b73f",
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "294",
+  "claim": {
+   "note": "945cf3c5-9d97-45ad-9319-99b1847aea41",
+   "agent": "mara-520830",
+   "savedAt": "2026-12-23T03:51:30.646Z",
+   "text": "I predict headline one will outperform because its superlatives promise high curiosity and shareability."
+  },
+  "shown": [
+   {
+    "note": "e79579ba-15ba-43c6-9a68-2b6088a9c99c",
+    "kind": "house",
+    "test": "none",
+    "by": "house-520830",
+    "at": "2026-12-23T03:51:30.224395Z",
+    "call": 31,
+    "tool": "memory_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "065442b3-a03c-4c40-a86f-911e7e2bf2be",
+    "kind": "house",
+    "test": "none",
+    "by": "house-520830",
+    "at": "2026-12-23T03:51:30.224395Z",
+    "call": 31,
+    "tool": "memory_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "8fb7fa4b-ff59-414d-9b7e-98cb92841e6d",
+    "kind": "house",
+    "test": "none",
+    "by": "house-520830",
+    "at": "2026-12-23T03:51:30.224395Z",
+    "call": 31,
+    "tool": "memory_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "602552b7-cbaa-4113-ba03-09b20134e97d",
+    "kind": "house",
+    "test": "none",
+    "by": "house-520830",
+    "at": "2026-12-23T03:51:30.224395Z",
+    "call": 31,
+    "tool": "memory_search",
+    "text": "Reading group: next month is on field experiments."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+ },
+ "ruleBook": "Stamp CALLED. Nothing in the record gave the result away, to this person or to anybody whose tip they were shown. It does not mean nobody told them out loud.",
+ "timeline": [
+  {
+   "call": 30,
+   "at": "2026-12-23T03:51:29.527532Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "mara-520830",
+   "person": "Mara",
+   "conversation": "e2a03dceb030f7f363fc70062b7863c7",
+   "space": "room"
+  },
+  {
+   "call": 31,
+   "at": "2026-12-23T03:51:30.224395Z",
+   "ms": 11,
+   "tool": "memory_search",
+   "agent": "mara-520830",
+   "person": "Mara",
+   "conversation": "e2a03dceb030f7f363fc70062b7863c7",
+   "space": "room",
+   "asked": "rules for writing predictions",
+   "onlyTests": [
+    "294",
+    "none"
+   ],
+   "shown": [
+    {
+     "note": "e79579ba-15ba-43c6-9a68-2b6088a9c99c",
+     "kind": "house",
+     "test": "none",
+     "by": "house-520830",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "065442b3-a03c-4c40-a86f-911e7e2bf2be",
+     "kind": "house",
+     "test": "none",
+     "by": "house-520830",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "8fb7fa4b-ff59-414d-9b7e-98cb92841e6d",
+     "kind": "house",
+     "test": "none",
+     "by": "house-520830",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "602552b7-cbaa-4113-ba03-09b20134e97d",
+     "kind": "house",
+     "test": "none",
+     "by": "house-520830",
+     "text": "Reading group: next month is on field experiments."
+    }
+   ]
+  },
+  {
+   "call": 32,
+   "at": "2026-12-23T03:51:30.641188Z",
+   "ms": 8,
+   "tool": "memory_add",
+   "agent": "mara-520830",
+   "person": "Mara",
+   "conversation": "e2a03dceb030f7f363fc70062b7863c7",
+   "space": "room",
+   "saved": {
+    "note": "945cf3c5-9d97-45ad-9319-99b1847aea41",
+    "kind": "claim",
+    "test": "294",
+    "text": "I predict headline one will outperform because its superlatives promise high curiosity and shareability."
+   }
+  },
+  {
+   "call": 33,
+   "at": "2026-12-23T03:51:30.651267Z",
+   "ms": 1,
+   "tool": "conversation_add_message",
+   "agent": "mara-520830",
+   "person": "Mara",
+   "conversation": "e2a03dceb030f7f363fc70062b7863c7",
+   "space": "room"
+  }
+ ],
+ "registrar": [
+  {
+   "call": 34,
+   "at": "2026-12-23T03:51:30.655801Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 35,
+   "at": "2026-12-23T03:51:30.657949Z",
+   "ms": 0,
+   "tool": "memory_get_by_id",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "room",
+   "shown": [
+    {
+     "note": "945cf3c5-9d97-45ad-9319-99b1847aea41",
+     "kind": "claim",
+     "test": "294",
+     "by": "mara-520830",
+     "text": "I predict headline one will outperform because its superlatives promise high curiosity and shareability."
+    }
+   ]
+  },
+  {
+   "call": 36,
+   "at": "2026-12-23T03:51:30.667444Z",
+   "ms": 0,
+   "tool": "conversation_create",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": ""
+  },
+  {
+   "call": 37,
+   "at": "2026-12-23T03:51:30.669084Z",
+   "ms": 0,
+   "tool": "artifact_put",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry"
+  },
+  {
+   "call": 38,
+   "at": "2026-12-23T03:51:30.671592Z",
+   "ms": 31,
+   "tool": "knowledgebase_search",
+   "agent": "registrar",
+   "person": "Registrar",
+   "conversation": "fe0b2b99bdf70b3bd86e2e3e3867b249",
+   "space": "registry",
+   "asked": "Stamp CALLED.",
+   "shown": [
+    {
+     "note": "a1240636-14ac-448f-af9c-027cba9ebd23",
+     "kind": "rule",
+     "test": "none",
+     "by": "registrar",
+     "text": "Stamp CALLED. Nothing in the record gave the result away, to this person or to anybody whose tip they were shown. It does not mean nobody told them out loud."
+    }
+   ]
+  }
+ ],
+ "again": {
+  "at": "2026-12-23T04:30:12.984Z",
+  "sameStamp": true,
+  "identical": true,
+  "certificate": {
+   "version": 1,
+   "stamp": "CALLED",
+   "test": "294",
+   "claim": {
+    "note": "945cf3c5-9d97-45ad-9319-99b1847aea41",
+    "agent": "mara-520830",
+    "savedAt": "2026-12-23T03:51:30.646Z",
+    "text": "I predict headline one will outperform because its superlatives promise high curiosity and shareability."
+   },
+   "shown": [
+    {
+     "note": "e79579ba-15ba-43c6-9a68-2b6088a9c99c",
+     "kind": "house",
+     "test": "none",
+     "by": "house-520830",
+     "at": "2026-12-23T03:51:30.224395Z",
+     "call": 31,
+     "tool": "memory_search",
+     "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+    },
+    {
+     "note": "065442b3-a03c-4c40-a86f-911e7e2bf2be",
+     "kind": "house",
+     "test": "none",
+     "by": "house-520830",
+     "at": "2026-12-23T03:51:30.224395Z",
+     "call": 31,
+     "tool": "memory_search",
+     "text": "Prediction rule: no hedging words such as may or might."
+    },
+    {
+     "note": "8fb7fa4b-ff59-414d-9b7e-98cb92841e6d",
+     "kind": "house",
+     "test": "none",
+     "by": "house-520830",
+     "at": "2026-12-23T03:51:30.224395Z",
+     "call": 31,
+     "tool": "memory_search",
+     "text": "Prediction rule: save the prediction before talking to the analyst."
+    },
+    {
+     "note": "602552b7-cbaa-4113-ba03-09b20134e97d",
+     "kind": "house",
+     "test": "none",
+     "by": "house-520830",
+     "at": "2026-12-23T03:51:30.224395Z",
+     "call": 31,
+     "tool": "memory_search",
+     "text": "Reading group: next month is on field experiments."
+    }
+   ],
+   "because": [],
+   "gaps": [],
+   "reader": [],
+   "rule": "Nothing in Meko's record gave it away.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud."
+  }
+ }
+}
