@@ -19,6 +19,8 @@ Built for ContextCon: Remember Everything, theme 7, "Show Your Work".
 3. Tap a headline to call it. Your stamp appears, with the sentences behind it.
 4. Press **Now hear the same words from Jo**. The tip is word for word the same. The stamp isn't.
 
+The stamp says what you had been shown before you called it. It is the same whether your headline wins or loses.
+
 The site is **recorded, not live**. All 40 answers come from real runs on local open-source Meko, recorded on 23 December 2026. Your choices pick which recording plays.
 
 ## The four stamps
@@ -60,9 +62,15 @@ Mara's own log ends at call 97. It shows a friendly sentence and nothing else. T
 | Memories with tags | Results, tips and predictions, each tagged with its test and kind | We would be guessing from the wording |
 | Metadata filter | Narrows each search on the ticket to one test | One stray result would spoil a later, honest tip |
 | Separate datapacks | Results kept apart from the lab's notes, one datapack per run | Tips from one run would reach another |
-| Conversations | Each session is saved with its plan and reasoning | Nobody could read the session in Meko's own pages |
+| Conversations | Each session is saved with its steps and reasoning, shown on every recorded certificate ([`runs/thoughts.json`](runs/thoughts.json)) | Nobody could read the session in Meko's own pages |
 | Knowledge base | Holds the rule book. The Registrar looks up the rule it applied | The explanation would be only our word |
 | Artifacts | Stores each finished certificate, named by its SHA-256 | Proof would go when the kept words do, after 7 days |
+
+The same run in Meko's own pages. First call 93, where Ravi's assistant was shown the result. Then the decision trace of the conversation in which he left his tip:
+
+| Call 93 on Meko's Calls page | Ravi's decision trace |
+|---|---|
+| ![Meko's Calls page with call 93 open: ravi-fe0743 searched and got back the result note](web/public/meko/call-93.jpg) | ![Meko's page for Ravi's conversation, with the reasoning he saved beside the tip](web/public/meko/trace-ravi.jpg) |
 
 Every [certificate](https://nobody-peeked.vercel.app/audit) lists its Meko calls by number, with times, note ids and the words Meko kept. **Check it again** on a certificate runs the same `core/stamp.ts` in your browser on those recorded calls and compares fingerprints. It does not contact Meko. We did ask Meko itself a second time, after a restart: 40 of 40 certificates came back identical.
 
@@ -90,7 +98,7 @@ Read these before the score:
 - **We rehearsed twice first.** The first rehearsal had only 3 hinted cases, too few to count, so we changed the prompts and allowed more searches. The second gave 40 of 40. The stamp rules and pass marks did not change.
 - **One rival is missing.** We did not test simply asking the tipster "had you seen the result?"
 - **It is small:** one model (Kimi K2.5), 40 claims, an invented lab.
-- **The tip-reading model is unproven.** It never answered "neither" in the scored run, and missed 3 of 9 off-topic tips in its own check.
+- **The tip-reading model is unproven.** It never answered "neither" in the scored run, and missed 3 of 9 off-topic tips in its own check. If it wrongly answers "neither", a real hint is stamped CALLED. We saw this once when recording again, after the published runs.
 
 The tests we ran, besides those two rehearsals:
 
@@ -104,9 +112,11 @@ The tests we ran, besides those two rehearsals:
 
 **The rules changed after the score.** The 40 of 40 belongs to commit `a6bb38b`. With Meko's kept words cleared, as happens after 7 days, 7 of 21 CALLED stamps became NOT COVERED. The newer rules bring that down to 2, and give the same 40 stamps while the words are kept. [`eval/AFTER.md`](eval/AFTER.md) has the details.
 
+The printed scores behind the first three rows are in [`evidence/older-tests/`](evidence/older-tests), except the 33 of 40, whose files are not published.
+
 ## With assistants we didn't build
 
-We ran Claude Code with Haiku 5.5 on one local Meko, from prompts we scripted. In the 8 sessions where the two-line instruction below was loaded, 27 of 27 calls that have a name field carried the person's own name. Two rounds in a row gave HINTED and CALLED from the same words. In one earlier session the instruction was not loaded, and its calls carried no name.
+We ran Claude Code with Haiku 5.5 on one local Meko, from prompts we scripted. In the 8 sessions where the two-line instruction below was loaded, 27 of 27 calls that have a name field carried the person's own name. Two rounds in a row gave HINTED and CALLED from the same words. In one earlier session the instruction was not loaded, and its calls carried no name. The prompts, the four printed certificates and the count for each session are in [`evidence/`](evidence/README.md).
 
 ## What it can't see
 
@@ -176,7 +186,7 @@ npm run record              # 40 real runs into my-runs/
 npm run recheck             # every stamp worked out from Meko again
 ```
 
-`AWS_BEARER_TOKEN_BEDROCK` works in place of the Groq key, or beside it.
+`AWS_BEARER_TOKEN_BEDROCK` works in place of the Groq key, or beside it. The models choose their own words, so a new recording can differ from ours. If the tip-reading model says one of our own tips favours neither headline, the recording stops and says so.
 
 ## Run the site
 
@@ -191,8 +201,9 @@ The build stops if any recorded certificate no longer matches its fingerprint. S
 | `core/` | The stamp rules and the Meko client |
 | `bin/` | `npm run stamp` |
 | `worker/` | The assistants, their rooms and the Registrar |
-| `runs/` | The 40 recorded runs and the 40 scored claims |
+| `runs/` | The 40 recorded runs, the reasoning their assistants saved, and the 40 scored claims |
 | `eval/` | Frozen rules, scripts and results of the scored test |
+| `evidence/` | Prompts and printed certificates of the Claude Code sessions, and scores of the older tests |
 | `web/` | The site |
 
 ## Related work
