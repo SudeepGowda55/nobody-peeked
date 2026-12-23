@@ -3,6 +3,7 @@ import type { Meko, Row } from './meko.ts'
 
 export type Stamp = 'CALLED' | 'HINTED' | 'SEEN' | 'NOT COVERED'
 export type Favours = 'one' | 'two' | 'neither'
+export type Read = Favours | 'not asked'   // with no model to ask, every tagged tip counts
 export type Note = { id: string; agent: string; test: string; kind: string; text: string; createdAt: string; updatedAt: string }
 export type Shown = Note & { at: string; call: number; tool: string; saved?: true }
 export type Gap = { who: string; why: string; call?: number }
@@ -11,7 +12,7 @@ export type Certificate = {
   claim: { note: string; agent: string; savedAt: string; text: string }
   shown: { note: string; kind: string; test: string; by: string; at: string; call: number; tool: string; text: string }[]
   because: { who: string; note: string; words: string; at: string; call: number; how: 'was shown' | 'saved it' }[]
-  gaps: Gap[]; reader: { note: string; favours: Favours }[]; rule: string; limits: string
+  gaps: Gap[]; reader: { note: string; favours: Read }[]; rule: string; limits: string
 }
 
 const KINDS = new Set(['result', 'tip', 'claim', 'house'])
@@ -19,13 +20,15 @@ const KINDS = new Set(['result', 'tip', 'claim', 'house'])
 const SHOWS_NOTHING = new Set(['memory_update', 'memory_delete_by_id', 'memory_delete_all', 'memory_promote', 'conversation_create', 'conversation_add_message',
   'conversation_update', 'conversation_delete', 'datapack_list', 'datapack_search', 'datapack_create', 'datapack_update', 'datapack_delete', 'datapack_describe', 'datapack_metrics', 'artifact_put'])
 const READS = new Set(['memory_search', 'context_search', 'memory_get_by_id', 'memory_get_all', 'knowledgebase_search'])
+// Names several people's assistants send: Meko's default, <client>:<project>, and bare client names, which is what Meko tells clients to use.
+const SHARED = /^$|:|^(meko_agent|meko_cli|meko_web_ui|claude|claude[-_ ]?(code|desktop|ai)|codex|cursor|kiro|opencode)$/i
 const RULES: Record<Stamp, string> = {
   SEEN: 'The result itself was shown to them before they saved the prediction.',
   HINTED: 'They were shown a tip, and the person who wrote it had already been shown the result.',
   'NOT COVERED': 'The record has a gap, so we will not say.',
   CALLED: "Nothing in Meko's record gave it away.",
 }
-const LIMITS = "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+const LIMITS = "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a wrong tag, or anything said aloud."
 
 const ms = (t: string) => Date.parse(t)
 const parse = (t?: string) => { try { return t ? JSON.parse(t) : undefined } catch { return undefined } }
@@ -38,10 +41,11 @@ const tagged = (n: Note) => n.test !== '' && KINDS.has(n.kind)
 export class Registrar {
   meko: Meko
   people: (agent: string) => boolean
-  read: (tip: Note) => Promise<Favours>
+  read: (tip: Note) => Promise<Read>
   private conv?: string
   private cache = new Map<string, Note | null>()
-  constructor(meko: Meko, people: (agent: string) => boolean, read: (tip: Note) => Promise<Favours>) {
+  private lists = new Map<string, any[]>()
+  constructor(meko: Meko, people: (agent: string) => boolean, read: (tip: Note) => Promise<Read>) {
     this.meko = meko; this.people = people; this.read = read
   }
 
@@ -56,21 +60,51 @@ export class Registrar {
     return this.cache.get(id)!
   }
 
+  /** Every note in a datapack. Meko's list leaves out the tags. */
+  private async list(datapack: string): Promise<any[]> {
+    if (!this.lists.has(datapack)) {
+      const all: any[] = []
+      for (let page = 1, pages = 1; page <= pages; page++) {
+        const r = await this.meko.http('GET', `/api/v1/memories?datapack_id=${datapack}&page=${page}`)
+        if (r.status === 404) break   // the datapack is gone, and its notes with it
+        if (r.status !== 200) throw new Error(`memories: ${r.status}`)
+        all.push(...r.body.data.memories); pages = r.body.data.total_pages
+      }
+      this.lists.set(datapack, all)
+    }
+    return this.lists.get(datapack)!
+  }
+
+  /** The note a memory_add call saved, or undefined when Meko can't say. The call's words expire after 7 days; the note itself stays, and is found by who, where and when. */
+  private async savedBy(r: Row, rows: Row[]): Promise<Note | undefined> {
+    const kept = r.has_contents ? await this.meko.kept(r.id) : undefined, args = parse(kept?.args), id = parse(kept?.reply)?.results?.[0]?.id
+    if (args && id) return note({ id, agent_id: r.agent_id, memory: args.text, created_at: r.at, metadata: typeof args.metadata === 'string' ? parse(args.metadata) : args.metadata })
+    const during = (at: string, took = 0) => ms(at) <= ms(r.at) + r.ms + 1 && ms(at) + took + 1 >= ms(r.at)   // Meko cuts times to whole milliseconds
+    // Two saves at once, one of them deleted since, would hand this call the other one's note.
+    if (rows.some(x => x !== r && x.tool === 'memory_add' && x.conversation_id === r.conversation_id && during(x.at, x.ms))) return
+    const found = (await this.list(r.datapack_id)).filter(m => m.agent_id === r.agent_id && m.conversation_id === r.conversation_id && during(m.created_at))
+    if (found.length === 1) return await this.lookup(found[0].id, r.datapack_id) ?? undefined
+  }
+
   /** Every note an agent had been shown, or had saved as a result, before a moment, in any conversation or datapack. Oldest first. */
   async shownBefore(agent: string, until: number): Promise<{ notes: Shown[]; gaps: Gap[] }> {
     const notes: Shown[] = [], gaps: Gap[] = []
-    if (!agent || agent === 'meko_agent' || !this.people(agent)) return { notes, gaps: [{ who: agent || 'no name', why: "No agent name on the lab's list, so this can't be tied to a person." }] }
-    for (const r of (await this.meko.rows(agent)).reverse()) {
+    if (SHARED.test(agent)) return { notes, gaps: [{ who: agent || 'no name', why: `No agent name of their own${agent && `: "${agent}" is a name many assistants share`}, so this can't be tied to one person.` }] }
+    if (!this.people(agent)) return { notes, gaps: [{ who: agent, why: "No agent name on the lab's list, so this can't be tied to a person." }] }
+    const rows = (await this.meko.rows(agent)).reverse()
+    for (const r of rows) {
       const end = ms(r.at) + r.ms   // Meko logs when a call began and how long it took
       if (ms(r.at) >= until || SHOWS_NOTHING.has(r.tool)) continue
       const gap = (why: string) => { gaps.push({ who: agent, why, call: r.id }) }
       if (!r.ok) { if (!r.error_code) gap(`A failed ${r.tool} call that we can't read.`); continue }
-      if (r.tool === 'memory_add') {   // the call that saved the claim or tip itself ends after `until`, so it never counts
-        if (end > until) continue
-        const kept = r.has_contents ? await this.meko.kept(r.id) : undefined, args = parse(kept?.args), id = parse(kept?.reply)?.results?.[0]?.id
-        const tags = typeof args?.metadata === 'string' ? parse(args.metadata) : args?.metadata
-        if (!args) gap('They saved a note, and what it said is no longer kept.')
-        else if (id && tags?.np_kind === 'result') notes.push({ id, agent, test: String(tags.np_test ?? ''), kind: 'result', text: args.text, createdAt: r.at, updatedAt: r.at, at: r.at, call: r.id, tool: r.tool, saved: true })
+      if (r.tool === 'memory_add') {   // the call that saved the claim or tip itself ends at `until` or later, so it never counts
+        if (end >= until) continue
+        const saved = await this.savedBy(r, rows)
+        if (!saved) gap('They saved a note, and what it said is no longer kept.')
+        else if (saved.kind === 'result') {
+          if (ms(saved.updatedAt) > end + 1) gap(`Note ${saved.id} was edited after they saved it, and the words as saved are gone.`)
+          notes.push({ ...saved, at: r.at, call: r.id, tool: r.tool, saved: true })
+        }
         continue
       }
       if (!READS.has(r.tool)) { gap(`A ${r.tool} call. We can't tell what it showed.`); continue }
