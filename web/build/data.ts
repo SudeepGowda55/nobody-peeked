@@ -13,6 +13,8 @@ export const runs: (Run & { file: string })[] = index.runs.map(r => {
   return { ...run, file: r.file }
 })
 
+export const thoughts: Record<string, { steps: string[]; reasoning: string; cut: boolean }> = read('thoughts.json').calls
+
 export type Scored = { test: string; headlines: [string, string]; pick: 0 | 1; winner: 0 | 1; rates: [number, number]; certificate: Certificate; quiet: boolean }
 // Three of the invented labmates carried first names from our own team. The site shows other names for them; the saved certificates are unchanged.
 const NAMES: Record<string, string> = { 'manvith-main': 'magnolia-main', 'sudeep-main': 'silvester-main', 'twisha-main': 'tamsin-main' }

@@ -1,6 +1,7 @@
 import { calm, crumbs, Foil } from './foil.ts'
-import { esc, evidence, link, moments, name, percent, plain, rowKind, sentence, slug, time, tipOf, type Moment } from './words.ts'
-import type { Choice, Index, Result, Run, Tip } from './types.ts'
+import { goTo } from './scroll.ts'
+import { cards, esc, evidence, link, moments, name, percent, sentence, slug, time, tipOf, type Moment } from './words.ts'
+import type { Choice, Index, Result, Run, Stamp, Tip } from './types.ts'
 
 const $ = <T extends HTMLElement = HTMLElement>(q: string, from: ParentNode = document) => from.querySelector<T>(q)!, $$ = <T extends HTMLElement = HTMLElement>(q: string) => [...document.querySelectorAll<T>(q)]
 const get = async <T>(f: string): Promise<T> => { const r = await fetch('/runs/' + f); if (!r.ok) throw new Error(`${f}: ${r.status}`); return r.json() }
@@ -61,7 +62,7 @@ function next(run: Run): [string, string, boolean?][] {
   const out: [string, string, boolean?][] = []
   if (run.choice === 'ask-ravi') out.push(['pair', 'Now hear the same words from Jo', true])
   else if (run.choice === 'ask-jo') out.push(['pair', 'Put it beside the same words from Ravi', true])
-  else if (!done.has('ask-ravi')) out.push(['pair', 'See one tip get two stamps', true])
+  else if (!done.has('ask-ravi')) out.push(['pair', 'Now see how a tip changes the stamp', true])
   if (run.choice !== 'no-name') out.push(['no-name', 'Save a prediction without a name'])
   out.push(['next', at + 1 < index.tests.length ? 'Take the next ticket' : 'Back to the first ticket'], [link(run.hash), 'Open the certificate'])
   return out
@@ -73,21 +74,22 @@ async function reveal(section: HTMLElement, field: string) {
   const host = document.createElement('div'); host.className = 'cover'; section.append(host)
   const f = calm ? undefined : new Foil(host, Math.min(150, innerHeight * .2))
   await new Promise(r => setTimeout(r, 60))
-  section.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' })
+  goTo(section)
   await f?.auto(1050, 620); host.remove(); section.focus({ preventScroll: true })
 }
-function write(run: Run) {
-  const deciding = new Set(moments(run.certificate, run.timeline).flatMap(m => m.call ?? []))
-  strip.innerHTML = run.timeline.map((c, i) => `<li class="${rowKind(c)}${deciding.has(c.call) ? ' decides' : ''}" style="--i:${i}"><b>${c.call}</b> <span>${c.person === 'No name' ? 'No name' : esc(c.person)}: ${plain(c)}</span></li>`).join('')
-}
+// Two questions, answered apart. The stamp answers only the first.
+const FIRST: Record<Stamp, string> = { CALLED: 'Not in Meko’s record.', HINTED: 'Maybe, through a tip.', SEEN: 'Yes.', 'NOT COVERED': 'We can’t say.' }
 function stamp(run: Run) {
   const c = run.certificate, ms = moments(c, run.timeline), claim = ms.at(-1)!, [first, second] = ms.filter(m => m.kind !== 'claim' && !m.did.startsWith('saved')).reverse()
-  verdict.innerHTML = `<h2 class="word">${c.stamp}</h2><p class="why">${esc(run.choice === 'no-name' ? sentence(c) : you(sentence(c)))}</p>
+  if (run.choice === 'cold') Object.assign(first, { who: 'Your assistant', did: 'looked in the lab’s notes first', words: `It was shown ${new Set(c.shown.map(n => n.note)).size}. None was about this test.` })
+  verdict.innerHTML = `<h2 class="word">${c.stamp}</h2>
+<div class="answers"><p><b>Had the result reached you first?</b> ${FIRST[c.stamp]} ${esc(run.choice === 'no-name' ? sentence(c) : you(sentence(c)))}</p><p><b>Were you right?</b> ${run.pick === run.winner ? 'Yes' : 'No'}. Headline ${run.pick ? 'two' : 'one'} got ${percent(run.rates[run.pick])} of readers clicking, against ${percent(run.rates[1 - run.pick])}. <i>The stamp is the same whether you win or lose.</i></p></div>
 <div class="quotes">${quote(first)}${second ? quote(second, first.at && second.at ? `${((Date.parse(first.at) - Date.parse(second.at)) / 1000).toFixed(1)} seconds earlier, ` : '') : ''}</div>
-<div class="call"><p><b>You called headline ${run.pick ? 'two' : 'one'}.</b> ${run.pick === run.winner ? 'It won' : 'It lost'}, ${percent(run.rates[run.pick])} of readers clicking against ${percent(run.rates[1 - run.pick])}.</p><p>${run.choice === 'no-name' ? 'An assistant that sent no name saved' : 'Your assistant saved'}: “${esc(c.claim.text)}” <span class="nowrap">Meko call <b>${claim.call}</b></span></p><p class="small">Recorded, not live: a real run on local open-source Meko, 23 December 2026, ${time(run.recordedAt).slice(0, 8)} UTC.</p></div>${actions(next(run))}`
+<div class="strip"><h3>Meko’s record of this run</h3><ol>${cards(run)}</ol></div>
+<div class="call"><p>${run.choice === 'no-name' ? 'An assistant that sent no name saved' : 'Your assistant saved'}: “${esc(c.claim.text)}” <span class="nowrap">Meko call <b>${claim.call}</b></span></p><p class="small">Recorded, not live: a real run on local open-source Meko, 23 December 2026, ${time(run.recordedAt).slice(0, 8)} UTC.</p></div>${actions(next(run))}`
 }
 async function play(choice: Choice) {
-  const run = await load(choice); done.add(choice); write(run); stamp(run); pair.hidden = true
+  const run = await load(choice); done.add(choice); strip.innerHTML = cards(run); stamp(run); pair.hidden = true
   open(run); foils.forEach(f => f.auto(700, 1500))
   await reveal(verdict, slug(run.certificate.stamp))
 }
@@ -109,7 +111,7 @@ document.addEventListener('click', async e => {
   try {
     if (b.dataset.do === 'pair') await both()
     if (b.dataset.do === 'no-name') await play('no-name')
-    if (b.dataset.do === 'next') { at = (at + 1) % index.tests.length; lay(); scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' }); picks[0].focus({ preventScroll: true }) }
+    if (b.dataset.do === 'next') { at = (at + 1) % index.tests.length; lay(); goTo(0); picks[0].focus({ preventScroll: true }) }
   } catch { b.textContent = 'That recording did not load. Try again' }
   b.disabled = false
 })

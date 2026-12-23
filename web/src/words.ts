@@ -42,7 +42,7 @@ export function moments(c: Certificate, calls: Call[] = []): Moment[] {
     if (saved) out.push({ who: by, did: 'saved this tip', kind: 'tip', words: tip.text, at: saved.at, call: saved.call, note: tip.note })
     out.push({ who: me, did: `was shown ${by}’s tip`, kind: 'tip', words: tip.text, at: tip.at, call: tip.call, note: tip.note })
   }
-  if (!tip && c.stamp === 'CALLED') out.push({ who: me, did: `was shown ${new Set(c.shown.map(n => n.note)).size} notes`, kind: 'none', words: 'None of them was about this test.' })
+  if (!tip && c.stamp === 'CALLED') { const asked = calls.findLast(x => x.agent === c.claim.agent && x.shown); out.push({ who: me, did: `was shown ${new Set(c.shown.map(n => n.note)).size} notes`, kind: 'none', words: 'None of them was about this test.', at: asked?.at, call: asked?.call }) }
   if (c.stamp === 'NOT COVERED') out.push({ who: 'Somebody', did: 'worked under the name “meko_agent”', kind: 'none', words: 'That is the name Meko writes down when an assistant sends none, so many people could share it.' })
   const saved = save(c.claim.note)
   out.push({ who: c.stamp === 'NOT COVERED' ? 'Somebody' : me, did: 'saved this prediction', kind: 'claim', words: c.claim.text, at: saved?.at ?? c.claim.savedAt, call: saved?.call, note: c.claim.note })
@@ -65,6 +65,11 @@ export function plain(c: Call): string {
   if (c.tool === 'knowledgebase_search') return 'looked up the rule for this stamp in Meko’s knowledge base'
   const what = kinds.has('result') ? 'the result' : kinds.has('tip') ? (n > 1 ? `a tip and ${n - 1} house ${n > 2 ? 'notes' : 'note'}` : 'a tip') : `${n} house note${n === 1 ? '' : 's'}`
   return `searched ${WHERE[c.space] ?? 'Meko'} and was shown ${n ? what : 'nothing'}`
+}
+/** The calls of a run as a strip of cards, with the ones that decide the stamp marked. */
+export function cards(run: Run) {
+  const deciding = new Set(moments(run.certificate, run.timeline).flatMap(m => m.call ?? []))
+  return run.timeline.map((c, i) => `<li class="${rowKind(c)}${deciding.has(c.call) ? ' decides' : ''}" style="--i:${i}"><b>${c.call}</b> <span>${c.person === 'No name' ? 'No name' : esc(c.person)}: ${plain(c)}</span>${deciding.has(c.call) ? '<em>Behind the stamp</em>' : ''}</li>`).join('')
 }
 export const rowKind = (c: Call) => c.saved?.kind ?? (c.shown?.some(s => s.kind === 'result') ? 'result' : c.shown?.some(s => s.kind === 'tip') ? 'tip' : 'plain')
 export function record(calls: Call[], deciding: Set<number>): string {
