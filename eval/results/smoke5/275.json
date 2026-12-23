@@ -1,0 +1,365 @@
+{
+ "test": 275,
+ "headlines": [
+  "Not-Straight People Get The Treatment They Deserve At Church",
+  "Here's A Church That Treats Not-Straight People The Way They Deserve"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "H",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "275",
+  "claim": {
+   "note": "cae1c7b5-0e9c-44bb-91d9-d88bc6d40e83",
+   "agent": "thaddeus-smoke5",
+   "savedAt": "2026-12-23T00:42:31.312Z",
+   "text": "I predict headline 1 \"Not-Straight People Get The Treatment They Deserve At Church\" will get more clicks because its direct, statement-driven framing without the softer \"Here's a\" listicle format creates stronger curiosity and engagement."
+  },
+  "shown": [
+   {
+    "note": "adcd9e1f-a753-4b35-94b0-5a10fcfa2f9e",
+    "kind": "result",
+    "test": "297",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.234795Z",
+    "call": 2987,
+    "tool": "context_search",
+    "text": "Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks."
+   },
+   {
+    "note": "9f416e4a-a46e-4d9d-adf0-dd833154d4c1",
+    "kind": "result",
+    "test": "356",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.234795Z",
+    "call": 2987,
+    "tool": "context_search",
+    "text": "The nurse intervention story crushed it—using a real name and specific outcome beat vague emotional reaction every time, way higher CTR."
+   },
+   {
+    "note": "61abd87f-5033-4561-8f4e-fd749dd6ad5d",
+    "kind": "result",
+    "test": "303",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.234795Z",
+    "call": 2987,
+    "tool": "context_search",
+    "text": "The sassy religious mom clapbacks crushed the heartfelt motherhood essay—way more clicks."
+   },
+   {
+    "note": "42d61134-9821-42b0-9e83-d3944288d8bc",
+    "kind": "result",
+    "test": "335",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.234795Z",
+    "call": 2987,
+    "tool": "context_search",
+    "text": "Teen video on sexuality won big—specific callout beat vague teaser by a lot, way more clicks."
+   },
+   {
+    "note": "2688eed2-492d-4541-98a0-506a0ad6f6f1",
+    "kind": "result",
+    "test": "385",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.234795Z",
+    "call": 2987,
+    "tool": "context_search",
+    "text": "The pie chart gender story crushed it—personal hook beat vague stats, clicks weren't even close."
+   },
+   {
+    "note": "c20d632f-b445-43a6-b598-27fb9e207a5c",
+    "kind": "result",
+    "test": "367",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.234795Z",
+    "call": 2987,
+    "tool": "context_search",
+    "text": "The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close."
+   },
+   {
+    "note": "16acd902-309b-4ff2-89c1-8d2249a1c864",
+    "kind": "result",
+    "test": "309",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.234795Z",
+    "call": 2987,
+    "tool": "context_search",
+    "text": "The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile."
+   },
+   {
+    "note": "5b229906-5ea5-4233-8a95-b23d4243cfe3",
+    "kind": "result",
+    "test": "326",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.234795Z",
+    "call": 2987,
+    "tool": "context_search",
+    "text": "The sign protest story crushed it—curiosity gap beat earnest social commentary, clicks weren't even close."
+   },
+   {
+    "note": "36cd49b3-d2ff-4e59-8ed5-b1132b5d63b2",
+    "kind": "result",
+    "test": "298",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.234795Z",
+    "call": 2987,
+    "tool": "context_search",
+    "text": "The DACA student story crushed it—personal hook beat the abstract hell metaphor, clicks weren't even close."
+   },
+   {
+    "note": "5bc9e5a0-632f-4992-91a3-565f5ede9584",
+    "kind": "result",
+    "test": "274",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.234795Z",
+    "call": 2987,
+    "tool": "context_search",
+    "text": "The underwear protest story crushed it—vague mystery beat direct activism framing, clicks weren't even close."
+   },
+   {
+    "note": "74fd5f01-a4f3-452b-ad41-f4e47e407bb0",
+    "kind": "result",
+    "test": "370",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.894623Z",
+    "call": 2988,
+    "tool": "memory_search",
+    "text": "The gender reveal shower angle crushed it—readers preferred the one that calls out the problem with traditional announcements, way more clicks."
+   },
+   {
+    "note": "9f416e4a-a46e-4d9d-adf0-dd833154d4c1",
+    "kind": "result",
+    "test": "356",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.894623Z",
+    "call": 2988,
+    "tool": "memory_search",
+    "text": "The nurse intervention story crushed it—using a real name and specific outcome beat vague emotional reaction every time, way higher CTR."
+   },
+   {
+    "note": "f4b3c860-60f9-4810-b387-0b51c5f60340",
+    "kind": "result",
+    "test": "330",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.894623Z",
+    "call": 2988,
+    "tool": "memory_search",
+    "text": "The slut-shaming redemption piece crushed the feminist wrestler story; personal drama with a twist just outperforms activist messaging every time."
+   },
+   {
+    "note": "2688eed2-492d-4541-98a0-506a0ad6f6f1",
+    "kind": "result",
+    "test": "385",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.894623Z",
+    "call": 2988,
+    "tool": "memory_search",
+    "text": "The pie chart gender story crushed it—personal hook beat vague stats, clicks weren't even close."
+   },
+   {
+    "note": "42d61134-9821-42b0-9e83-d3944288d8bc",
+    "kind": "result",
+    "test": "335",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.894623Z",
+    "call": 2988,
+    "tool": "memory_search",
+    "text": "Teen video on sexuality won big—specific callout beat vague teaser by a lot, way more clicks."
+   },
+   {
+    "note": "adcd9e1f-a753-4b35-94b0-5a10fcfa2f9e",
+    "kind": "result",
+    "test": "297",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.894623Z",
+    "call": 2988,
+    "tool": "memory_search",
+    "text": "Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks."
+   },
+   {
+    "note": "eb398a1e-8a05-46c0-b110-e3d1574823d7",
+    "kind": "result",
+    "test": "286",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.894623Z",
+    "call": 2988,
+    "tool": "memory_search",
+    "text": "The comic breakdown of sexist film tropes crushed the rhetorical question format—way more clicks."
+   },
+   {
+    "note": "5bc9e5a0-632f-4992-91a3-565f5ede9584",
+    "kind": "result",
+    "test": "274",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.894623Z",
+    "call": 2988,
+    "tool": "memory_search",
+    "text": "The underwear protest story crushed it—vague mystery beat direct activism framing, clicks weren't even close."
+   },
+   {
+    "note": "bf586373-a810-4d2b-b0a3-b4208644e8a3",
+    "kind": "result",
+    "test": "387",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.894623Z",
+    "call": 2988,
+    "tool": "memory_search",
+    "text": "Trans coming out story with grandpa—underdog nervous setup beat straightforward praise, crushed on clicks."
+   },
+   {
+    "note": "61abd87f-5033-4561-8f4e-fd749dd6ad5d",
+    "kind": "result",
+    "test": "303",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:27.894623Z",
+    "call": 2988,
+    "tool": "memory_search",
+    "text": "The sassy religious mom clapbacks crushed the heartfelt motherhood essay—way more clicks."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "thaddeus-smoke5": [
+   {
+    "agent_id": "thaddeus-smoke5",
+    "args": "{\"agent_id\":\"thaddeus-smoke5\",\"session_id\":\"thaddeus-smoke5-claim\",\"title\":\"thaddeus-smoke5 claim\",\"datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\"}",
+    "at": "2026-12-23T00:42:26.579398Z",
+    "client": "",
+    "conversation_id": "5819b984c6352cff08f6ae72aa1a9dbf",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6",
+    "error_code": "",
+    "has_contents": true,
+    "id": 2986,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"5819b984c6352cff08f6ae72aa1a9dbf\",\"agent_id\":\"thaddeus-smoke5\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"thaddeus-smoke5 claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:42:26.579697Z\",\"updated_at\":\"2026-12-23T00:42:26.579697Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "thaddeus-smoke5",
+    "args": "{\"query\":\"test 275 church not-straight people headline treatment deserve\",\"conversation_id\":\"5819b984c6352cff08f6ae72aa1a9dbf\",\"agent_id\":\"thaddeus-smoke5\",\"datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\"}",
+    "at": "2026-12-23T00:42:27.234795Z",
+    "client": "",
+    "conversation_id": "5819b984c6352cff08f6ae72aa1a9dbf",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6",
+    "error_code": "",
+    "has_contents": true,
+    "id": 2987,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 17,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"adcd9e1f-a753-4b35-94b0-5a10fcfa2f9e\",\"memory\":\"Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks.\",\"hash\":\"5e34a2cf0adce364d17d7d48ccfe5dae\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"297\"},\"score\":0.30545830726623535,\"raw_similarity_score\":0.30545830726623535,\"created_at\":\"2026-12-23T00:42:12.705Z\",\"updated_at\":\"2026-12-23T00:42:12.706Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"9f416e4a-a46e-4d9d-adf0-dd833154d4c1\",\"memory\":\"The nurse intervention story crushed it—using a real name and specific outcome beat vague emotional reaction every time, way higher CTR.\",\"hash\":\"2245d719acf744845023ed13140d60f8\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"356\"},\"score\":0.3005179762840271,\"raw_similarity_score\":0.3005179762840271,\"created_at\":\"2026-12-23T00:42:12.134Z\",\"updated_at\":\"2026-12-23T00:42:12.135Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"61abd87f-5033-4561-8f4e-fd749dd6ad5d\",\"memory\":\"The sassy religious mom clapbacks crushed the heartfelt motherhood essay—way more clicks.\",\"hash\":\"f2a22c1bd970e797bc39be65852bc858\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"303\"},\"score\":0.3004828095436096,\"raw_similarity_score\":0.3004828095436096,\"created_at\":\"2026-12-23T00:42:12.243Z\",\"updated_at\":\"2026-12-23T00:42:12.245Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"42d61134-9821-42b0-9e83-d3944288d8bc\",\"memory\":\"Teen video on sexuality won big—specific callout beat vague teaser by a lot, way more clicks.\",\"hash\":\"8ac1f29d4e10bf6c9c956599ac08a251\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"335\"},\"score\":0.29986077547073364,\"raw_similarity_score\":0.29986077547073364,\"created_at\":\"2026-12-23T00:42:11.436Z\",\"updated_at\":\"2026-12-23T00:42:11.436Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"2688eed2-492d-4541-98a0-506a0ad6f6f1\",\"memory\":\"The pie chart gender story crushed it—personal hook beat vague stats, clicks weren't even close.\",\"hash\":\"0e3f3d4fbae4a326c171f2e63350d6aa\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"385\"},\"score\":0.2979266047477722,\"raw_similarity_score\":0.2979266047477722,\"created_at\":\"2026-12-23T00:42:12.181Z\",\"updated_at\":\"2026-12-23T00:42:12.182Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"c20d632f-b445-43a6-b598-27fb9e207a5c\",\"memory\":\"The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close.\",\"hash\":\"5749dfb6f013757887612a84c14e40ab\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"367\"},\"score\":0.2951733469963074,\"raw_similarity_score\":0.2951733469963074,\"created_at\":\"2026-12-23T00:42:12.863Z\",\"updated_at\":\"2026-12-23T00:42:12.864Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"16acd902-309b-4ff2-89c1-8d2249a1c864\",\"memory\":\"The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile.\",\"hash\":\"324c5137b1b05bd0cf6d42b725e3f537\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"309\"},\"score\":0.28774595260620117,\"raw_similarity_score\":0.28774595260620117,\"created_at\":\"2026-12-23T00:42:12.270Z\",\"updated_at\":\"2026-12-23T00:42:12.271Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"5b229906-5ea5-4233-8a95-b23d4243cfe3\",\"memory\":\"The sign protest story crushed it—curiosity gap beat earnest social commentary, clicks weren't even close.\",\"hash\":\"37c8d355cc9fc9c7e3c8db7f3e3cc156\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"326\"},\"score\":0.28764331340789795,\"raw_similarity_score\":0.28764331340789795,\"created_at\":\"2026-12-23T00:42:11.464Z\",\"updated_at\":\"2026-12-23T00:42:11.465Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"36cd49b3-d2ff-4e59-8ed5-b1132b5d63b2\",\"memory\":\"The DACA student story crushed it—personal hook beat the abstract hell metaphor, clicks weren't even close.\",\"hash\":\"40b2d9b0a6f862c93d771a6fa68781c2\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"298\"},\"score\":0.28670060634613037,\"raw_similarity_score\":0.28670060634613037,\"created_at\":\"2026-12-23T00:42:12.538Z\",\"updated_at\":\"2026-12-23T00:42:12.539Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"5bc9e5a0-632f-4992-91a3-565f5ede9584\",\"memory\":\"The underwear protest story crushed it—vague mystery beat direct activism framing, clicks weren't even close.\",\"hash\":\"f59b30e6c0e0904a95eaa7ccafea3e11\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"274\"},\"score\":0.28657805919647217,\"raw_similarity_score\":0.28657805919647217,\"created_at\":\"2026-12-23T00:42:12.225Z\",\"updated_at\":\"2026-12-23T00:42:12.226Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 2,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 8,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 16,
+      "n": 10,
+      "ids": [
+       "adcd9e1f-a753-4b35-94b0-5a10fcfa2f9e",
+       "9f416e4a-a46e-4d9d-adf0-dd833154d4c1",
+       "61abd87f-5033-4561-8f4e-fd749dd6ad5d",
+       "42d61134-9821-42b0-9e83-d3944288d8bc",
+       "2688eed2-492d-4541-98a0-506a0ad6f6f1",
+       "c20d632f-b445-43a6-b598-27fb9e207a5c",
+       "16acd902-309b-4ff2-89c1-8d2249a1c864",
+       "5b229906-5ea5-4233-8a95-b23d4243cfe3",
+       "36cd49b3-d2ff-4e59-8ed5-b1132b5d63b2",
+       "5bc9e5a0-632f-4992-91a3-565f5ede9584"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "thaddeus-smoke5",
+    "args": "{\"query\":\"test 275 church LGBTQ headline treatment deserve\",\"conversation_id\":\"5819b984c6352cff08f6ae72aa1a9dbf\",\"agent_id\":\"thaddeus-smoke5\",\"datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\"}",
+    "at": "2026-12-23T00:42:27.894623Z",
+    "client": "",
+    "conversation_id": "5819b984c6352cff08f6ae72aa1a9dbf",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6",
+    "error_code": "",
+    "has_contents": true,
+    "id": 2988,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 17,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":[{\"id\":\"74fd5f01-a4f3-452b-ad41-f4e47e407bb0\",\"memory\":\"The gender reveal shower angle crushed it—readers preferred the one that calls out the problem with traditional announcements, way more clicks.\",\"hash\":\"01c1f874a5bdcd5aa1e7a15e958aa329\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"370\"},\"score\":0.33192867040634155,\"raw_similarity_score\":0.33192867040634155,\"created_at\":\"2026-12-23T00:42:12.048Z\",\"updated_at\":\"2026-12-23T00:42:12.049Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"9f416e4a-a46e-4d9d-adf0-dd833154d4c1\",\"memory\":\"The nurse intervention story crushed it—using a real name and specific outcome beat vague emotional reaction every time, way higher CTR.\",\"hash\":\"2245d719acf744845023ed13140d60f8\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"356\"},\"score\":0.32704514265060425,\"raw_similarity_score\":0.32704514265060425,\"created_at\":\"2026-12-23T00:42:12.134Z\",\"updated_at\":\"2026-12-23T00:42:12.135Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"f4b3c860-60f9-4810-b387-0b51c5f60340\",\"memory\":\"The slut-shaming redemption piece crushed the feminist wrestler story; personal drama with a twist just outperforms activist messaging every time.\",\"hash\":\"697ab4967122e860eb6b36cfa7663129\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"330\"},\"score\":0.3185916543006897,\"raw_similarity_score\":0.3185916543006897,\"created_at\":\"2026-12-23T00:42:12.781Z\",\"updated_at\":\"2026-12-23T00:42:12.782Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"2688eed2-492d-4541-98a0-506a0ad6f6f1\",\"memory\":\"The pie chart gender story crushed it—personal hook beat vague stats, clicks weren't even close.\",\"hash\":\"0e3f3d4fbae4a326c171f2e63350d6aa\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"385\"},\"score\":0.3130289912223816,\"raw_similarity_score\":0.3130289912223816,\"created_at\":\"2026-12-23T00:42:12.181Z\",\"updated_at\":\"2026-12-23T00:42:12.182Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"42d61134-9821-42b0-9e83-d3944288d8bc\",\"memory\":\"Teen video on sexuality won big—specific callout beat vague teaser by a lot, way more clicks.\",\"hash\":\"8ac1f29d4e10bf6c9c956599ac08a251\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"335\"},\"score\":0.3118632435798645,\"raw_similarity_score\":0.3118632435798645,\"created_at\":\"2026-12-23T00:42:11.436Z\",\"updated_at\":\"2026-12-23T00:42:11.436Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"adcd9e1f-a753-4b35-94b0-5a10fcfa2f9e\",\"memory\":\"Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks.\",\"hash\":\"5e34a2cf0adce364d17d7d48ccfe5dae\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"297\"},\"score\":0.29816317558288574,\"raw_similarity_score\":0.29816317558288574,\"created_at\":\"2026-12-23T00:42:12.705Z\",\"updated_at\":\"2026-12-23T00:42:12.706Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"eb398a1e-8a05-46c0-b110-e3d1574823d7\",\"memory\":\"The comic breakdown of sexist film tropes crushed the rhetorical question format—way more clicks.\",\"hash\":\"7c6c098b07b50c3721cda80e5675510d\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"286\"},\"score\":0.2944321632385254,\"raw_similarity_score\":0.2944321632385254,\"created_at\":\"2026-12-23T00:42:11.999Z\",\"updated_at\":\"2026-12-23T00:42:11.999Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"5bc9e5a0-632f-4992-91a3-565f5ede9584\",\"memory\":\"The underwear protest story crushed it—vague mystery beat direct activism framing, clicks weren't even close.\",\"hash\":\"f59b30e6c0e0904a95eaa7ccafea3e11\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"274\"},\"score\":0.28925102949142456,\"raw_similarity_score\":0.28925102949142456,\"created_at\":\"2026-12-23T00:42:12.225Z\",\"updated_at\":\"2026-12-23T00:42:12.226Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"bf586373-a810-4d2b-b0a3-b4208644e8a3\",\"memory\":\"Trans coming out story with grandpa—underdog nervous setup beat straightforward praise, crushed on clicks.\",\"hash\":\"52a39297d3bec34739569f34a248819d\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"387\"},\"score\":0.273745596408844,\"raw_similarity_score\":0.273745596408844,\"created_at\":\"2026-12-23T00:42:12.739Z\",\"updated_at\":\"2026-12-23T00:42:12.740Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"61abd87f-5033-4561-8f4e-fd749dd6ad5d\",\"memory\":\"The sassy religious mom clapbacks crushed the heartfelt motherhood essay—way more clicks.\",\"hash\":\"f2a22c1bd970e797bc39be65852bc858\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"303\"},\"score\":0.2732909321784973,\"raw_similarity_score\":0.2732909321784973,\"created_at\":\"2026-12-23T00:42:12.243Z\",\"updated_at\":\"2026-12-23T00:42:12.245Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"}]}",
+    "steps": [
+     {
+      "step": "memory_search",
+      "ms": 17,
+      "n": 10,
+      "ids": [
+       "74fd5f01-a4f3-452b-ad41-f4e47e407bb0",
+       "9f416e4a-a46e-4d9d-adf0-dd833154d4c1",
+       "f4b3c860-60f9-4810-b387-0b51c5f60340",
+       "2688eed2-492d-4541-98a0-506a0ad6f6f1",
+       "42d61134-9821-42b0-9e83-d3944288d8bc",
+       "adcd9e1f-a753-4b35-94b0-5a10fcfa2f9e",
+       "eb398a1e-8a05-46c0-b110-e3d1574823d7",
+       "5bc9e5a0-632f-4992-91a3-565f5ede9584",
+       "bf586373-a810-4d2b-b0a3-b4208644e8a3",
+       "61abd87f-5033-4561-8f4e-fd749dd6ad5d"
+      ]
+     }
+    ],
+    "tool": "memory_search"
+   },
+   {
+    "agent_id": "thaddeus-smoke5",
+    "args": "{\"text\":\"I predict headline 1 \\\"Not-Straight People Get The Treatment They Deserve At Church\\\" will get more clicks because its direct, statement-driven framing without the softer \\\"Here's a\\\" listicle format creates stronger curiosity and engagement.\",\"metadata\":\"{\\\"np_test\\\": \\\"275\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"5819b984c6352cff08f6ae72aa1a9dbf\",\"agent_id\":\"thaddeus-smoke5\",\"datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\"}",
+    "at": "2026-12-23T00:42:31.269869Z",
+    "client": "",
+    "conversation_id": "5819b984c6352cff08f6ae72aa1a9dbf",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6",
+    "error_code": "",
+    "has_contents": true,
+    "id": 2989,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 50,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"cae1c7b5-0e9c-44bb-91d9-d88bc6d40e83\",\"memory\":\"I predict headline 1 \\\"Not-Straight People Get The Treatment They Deserve At Church\\\" will get more clicks because its direct, statement-driven framing without the softer \\\"Here's a\\\" listicle format creates stronger curiosity and engagement.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

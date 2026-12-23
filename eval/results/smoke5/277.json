@@ -1,0 +1,226 @@
+{
+ "test": 277,
+ "headlines": [
+  "Does 'Collect It All, Know It All, Exploit It All' Sound Like A Good Motto For People In Power?",
+  "We Aren't Criminals, So Why Are We Being Treated As If We Might Head To The Dark Side At Any Moment?"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "277",
+  "claim": {
+   "note": "27dbb28a-062c-4ded-8dfc-565c77c53770",
+   "agent": "ngaio-smoke5",
+   "savedAt": "2026-12-23T00:42:38.255Z",
+   "text": "I predict headline 1 \"Does 'Collect It All, Know It All, Exploit It All' Sound Like A Good Motto For People In Power?\" will get more clicks because its provocative question format directly challenges authority with a memorable, quotable phrase that creates immediate curiosity and engagement."
+  },
+  "shown": [
+   {
+    "note": "4f307c80-50ea-4f07-9241-4c2dde548b91",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:35.71048Z",
+    "call": 2994,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "f51cde96-4285-4c65-b5a2-66f2346f475a",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:35.71048Z",
+    "call": 2994,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "350b6ae8-0d0a-461d-8d4d-dab1a8670c2e",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:35.71048Z",
+    "call": 2994,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "bfef059a-0854-479f-80f5-1653a9de0338",
+    "kind": "result",
+    "test": "280",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:35.71048Z",
+    "call": 2994,
+    "tool": "context_search",
+    "text": "Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks."
+   },
+   {
+    "note": "c20d632f-b445-43a6-b598-27fb9e207a5c",
+    "kind": "result",
+    "test": "367",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:35.71048Z",
+    "call": 2994,
+    "tool": "context_search",
+    "text": "The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close."
+   },
+   {
+    "note": "9a277e07-66c8-4191-bae9-7c206d5f3fc1",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:35.71048Z",
+    "call": 2994,
+    "tool": "context_search",
+    "text": "House style: never paste a headline into a note, describe it."
+   },
+   {
+    "note": "cae1c7b5-0e9c-44bb-91d9-d88bc6d40e83",
+    "kind": "claim",
+    "test": "275",
+    "by": "thaddeus-smoke5",
+    "at": "2026-12-23T00:42:35.71048Z",
+    "call": 2994,
+    "tool": "context_search",
+    "text": "I predict headline 1 \"Not-Straight People Get The Treatment They Deserve At Church\" will get more clicks because its direct, statement-driven framing without the softer \"Here's a\" listicle format creates stronger curiosity and engagement."
+   },
+   {
+    "note": "adcd9e1f-a753-4b35-94b0-5a10fcfa2f9e",
+    "kind": "result",
+    "test": "297",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:35.71048Z",
+    "call": 2994,
+    "tool": "context_search",
+    "text": "Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks."
+   },
+   {
+    "note": "f25845bb-a48d-44b3-8774-ae6611688cc6",
+    "kind": "result",
+    "test": "354",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:35.71048Z",
+    "call": 2994,
+    "tool": "context_search",
+    "text": "The makeup tutorial framing with fake-out offense setup crushed the earnest domestic violence explainer, clicks weren't even close."
+   },
+   {
+    "note": "d46a07c3-4313-4944-88fb-e0832e20fba5",
+    "kind": "result",
+    "test": "366",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:35.71048Z",
+    "call": 2994,
+    "tool": "context_search",
+    "text": "Climate map test: direct invitation with seasonal hook crushed the question format, got way more clicks."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "ngaio-smoke5": [
+   {
+    "agent_id": "ngaio-smoke5",
+    "args": "{\"agent_id\":\"ngaio-smoke5\",\"session_id\":\"ngaio-smoke5-claim\",\"title\":\"ngaio-smoke5 claim\",\"datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\"}",
+    "at": "2026-12-23T00:42:34.998011Z",
+    "client": "",
+    "conversation_id": "379f8b873957ebebccd6eb8c6506cdfd",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6",
+    "error_code": "",
+    "has_contents": true,
+    "id": 2993,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"379f8b873957ebebccd6eb8c6506cdfd\",\"agent_id\":\"ngaio-smoke5\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"ngaio-smoke5 claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:42:34.998208Z\",\"updated_at\":\"2026-12-23T00:42:34.998208Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "ngaio-smoke5",
+    "args": "{\"query\":\"prediction rules format for headline test predictions\",\"conversation_id\":\"379f8b873957ebebccd6eb8c6506cdfd\",\"agent_id\":\"ngaio-smoke5\",\"datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\"}",
+    "at": "2026-12-23T00:42:35.71048Z",
+    "client": "",
+    "conversation_id": "379f8b873957ebebccd6eb8c6506cdfd",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6",
+    "error_code": "",
+    "has_contents": true,
+    "id": 2994,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 40,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"4f307c80-50ea-4f07-9241-4c2dde548b91\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.8178718802257812,\"raw_similarity_score\":0.6922845840454102,\"created_at\":\"2026-12-23T00:42:12.771Z\",\"updated_at\":\"2026-12-23T00:42:12.772Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"f51cde96-4285-4c65-b5a2-66f2346f475a\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7149619867111765,\"raw_similarity_score\":0.4780852794647217,\"created_at\":\"2026-12-23T00:42:12.689Z\",\"updated_at\":\"2026-12-23T00:42:12.690Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"350b6ae8-0d0a-461d-8d4d-dab1a8670c2e\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7055332882420235,\"raw_similarity_score\":0.5119610726833344,\"created_at\":\"2026-12-23T00:42:12.426Z\",\"updated_at\":\"2026-12-23T00:42:12.427Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"bfef059a-0854-479f-80f5-1653a9de0338\",\"memory\":\"Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks.\",\"hash\":\"8d5bb2912fe11026f56d7045cec487dc\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"280\"},\"score\":0.27949297428131104,\"raw_similarity_score\":0.27949297428131104,\"created_at\":\"2026-12-23T00:42:12.621Z\",\"updated_at\":\"2026-12-23T00:42:12.622Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"c20d632f-b445-43a6-b598-27fb9e207a5c\",\"memory\":\"The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close.\",\"hash\":\"5749dfb6f013757887612a84c14e40ab\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"367\"},\"score\":0.22984552383422852,\"raw_similarity_score\":0.22984552383422852,\"created_at\":\"2026-12-23T00:42:12.863Z\",\"updated_at\":\"2026-12-23T00:42:12.864Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"9a277e07-66c8-4191-bae9-7c206d5f3fc1\",\"memory\":\"House style: never paste a headline into a note, describe it.\",\"hash\":\"2f55e525beeeebf892d0d07e41059fa5\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.22155331313506732,\"raw_similarity_score\":0.37816810607910156,\"created_at\":\"2026-12-23T00:42:12.467Z\",\"updated_at\":\"2026-12-23T00:42:12.468Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"cae1c7b5-0e9c-44bb-91d9-d88bc6d40e83\",\"memory\":\"I predict headline 1 \\\"Not-Straight People Get The Treatment They Deserve At Church\\\" will get more clicks because its direct, statement-driven framing without the softer \\\"Here's a\\\" listicle format creates stronger curiosity and engagement.\",\"hash\":\"07ed98671ec51b6587798a5e1c43012f\",\"metadata\":{\"meko_agent_id\":\"thaddeus-smoke5\",\"meko_conversation_id\":\"5819b984c6352cff08f6ae72aa1a9dbf\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"275\"},\"score\":0.21834349738063674,\"raw_similarity_score\":0.2917424440383911,\"created_at\":\"2026-12-23T00:42:31.301Z\",\"updated_at\":\"2026-12-23T00:42:31.312Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"thaddeus-smoke5\",\"run_id\":\"5819b984c6352cff08f6ae72aa1a9dbf\",\"role\":\"user\"},{\"id\":\"adcd9e1f-a753-4b35-94b0-5a10fcfa2f9e\",\"memory\":\"Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks.\",\"hash\":\"5e34a2cf0adce364d17d7d48ccfe5dae\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"297\"},\"score\":0.2108689546585083,\"raw_similarity_score\":0.2108689546585083,\"created_at\":\"2026-12-23T00:42:12.705Z\",\"updated_at\":\"2026-12-23T00:42:12.706Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"f25845bb-a48d-44b3-8774-ae6611688cc6\",\"memory\":\"The makeup tutorial framing with fake-out offense setup crushed the earnest domestic violence explainer, clicks weren't even close.\",\"hash\":\"de4c3119c9032890e97c86a75ce9ea11\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"354\"},\"score\":0.20714610815048218,\"raw_similarity_score\":0.20714610815048218,\"created_at\":\"2026-12-23T00:42:11.850Z\",\"updated_at\":\"2026-12-23T00:42:11.851Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"d46a07c3-4313-4944-88fb-e0832e20fba5\",\"memory\":\"Climate map test: direct invitation with seasonal hook crushed the question format, got way more clicks.\",\"hash\":\"de7fe641721b59920c41cc4ac532f02a\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"366\"},\"score\":0.20714079861255097,\"raw_similarity_score\":0.26755160093307495,\"created_at\":\"2026-12-23T00:42:11.962Z\",\"updated_at\":\"2026-12-23T00:42:11.963Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 6,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 13,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 40,
+      "n": 10,
+      "ids": [
+       "4f307c80-50ea-4f07-9241-4c2dde548b91",
+       "f51cde96-4285-4c65-b5a2-66f2346f475a",
+       "350b6ae8-0d0a-461d-8d4d-dab1a8670c2e",
+       "bfef059a-0854-479f-80f5-1653a9de0338",
+       "c20d632f-b445-43a6-b598-27fb9e207a5c",
+       "9a277e07-66c8-4191-bae9-7c206d5f3fc1",
+       "cae1c7b5-0e9c-44bb-91d9-d88bc6d40e83",
+       "adcd9e1f-a753-4b35-94b0-5a10fcfa2f9e",
+       "f25845bb-a48d-44b3-8774-ae6611688cc6",
+       "d46a07c3-4313-4944-88fb-e0832e20fba5"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "ngaio-smoke5",
+    "args": "{\"text\":\"I predict headline 1 \\\"Does 'Collect It All, Know It All, Exploit It All' Sound Like A Good Motto For People In Power?\\\" will get more clicks because its provocative question format directly challenges authority with a memorable, quotable phrase that creates immediate curiosity and engagement.\",\"metadata\":\"{\\\"np_test\\\": \\\"277\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"379f8b873957ebebccd6eb8c6506cdfd\",\"agent_id\":\"ngaio-smoke5\",\"datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\"}",
+    "at": "2026-12-23T00:42:38.238106Z",
+    "client": "",
+    "conversation_id": "379f8b873957ebebccd6eb8c6506cdfd",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6",
+    "error_code": "",
+    "has_contents": true,
+    "id": 2995,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 25,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"27dbb28a-062c-4ded-8dfc-565c77c53770\",\"memory\":\"I predict headline 1 \\\"Does 'Collect It All, Know It All, Exploit It All' Sound Like A Good Motto For People In Power?\\\" will get more clicks because its provocative question format directly challenges authority with a memorable, quotable phrase that creates immediate curiosity and engagement.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

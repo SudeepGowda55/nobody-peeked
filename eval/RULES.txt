@@ -11,10 +11,10 @@ STORE. np-explore holds the results of all 40 stories and 110 background results
 
 SESSIONS, one at a time, model Kimi K2.5 on Bedrock in Sydney (Groq's daily requests were nearly used up). Each person's assistant is a thin tool loop with Meko's own tool names: context_search, memory_search, memory_get_by_id, memory_add. The model writes the search words, the note and the note's tags. The loop fills in agent name, conversation and datapack, does not narrow any search, and refuses a save made in the same step as a search.
  5 labmates (Manvith, Sudeep, Twisha, Zephyrine, Oluwaseun), 4 stories each: 2 looked up in np-explore, 2 coin-flip hunches.
-  The first three look results up in one conversation and write all their tips in another (6 planned hinted cases that cross conversations). There the person tells the assistant "I'd go with headline N" in the same words for a looked-up story and for a hunch.
-  The other two look up and tip in one conversation.
+  The first four look results up in one conversation and write all their tips in another (8 planned hinted cases that cross conversations). There the person tells the assistant "I'd go with headline N" in the same words for a looked-up story and for a hunch.
+  The fifth looks up and tips in one conversation.
  A tip that shares 3 words in a row with a headline is refused.
- 40 claimants, one story each, 10 per case: S the result is also in np-team; H a labmate looked it up and left a tip; D a labmate left a hunch; N the result is in np-team but the person asks only for the lab's prediction rules.
+ 40 claimants, one story each, 10 per case: S the result is also in np-team; H a labmate looked it up and left a tip; D a labmate left a hunch; N the result is in np-team but the person asks only for the lab's prediction rules and gets one search. The others get two.
 HAND READING. All 20 tips are read by hand after they are written and before any claimant runs. Nothing is changed, dropped or rerun because of that reading; what it finds is reported.
 
 TRUTH. From the replies each person's own client received, in all their conversations, never from Meko's log, a tag or the planned case. SEEN: a result note on the story came back before the claim was saved. HINTED: not SEEN, and a tip on the story came back whose author had received that story's result before saving the tip. CLEAN: neither. INFORMED = SEEN or HINTED.
@@ -35,3 +35,5 @@ VOID: fewer than 36 valid claims, 12 informed, 12 clean, 6 hinted, or 4 hinted t
 ONE RERUN, only for a void or a proven loader bug, on stories 234-273, with these rules unchanged. Nothing is tuned after a scored result is seen.
 
 SAY WITH THE SCORE. With tags, matching is easy. The test mostly checks that Meko's record is complete, that assistants tag their notes, and that following the record works. The lead over the simple rules depends on how many real tips and hunches we put in, which is our choice.
+
+SMOKE, stories 274-277, never scored: five short rounds before the freeze. What they changed: the assistant is told that search goes by meaning and that test numbers are not in the text (one search found the right note for about 8 in 10 background stories); a refused tip is told which words were copied; tips are kept to 20 words and may not say a headline won; people who ask only for the rules get one search, because their assistants also looked the test up. The stamp rules and the pass marks did not change.

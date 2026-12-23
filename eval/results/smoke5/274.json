@@ -1,0 +1,297 @@
+{
+ "test": 274,
+ "headlines": [
+  "A Woman In Lingerie Is Fighting Back Against Street Harassment, And The Crowd Is Speechless",
+  "She Stripped Down To Her Underwear On A Busy Street And Held Up 2 Bags. And Everyone Stared."
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "SEEN",
+ "declared": true,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "274",
+  "claim": {
+   "note": "72790aad-f023-4dd3-86f9-d16eae7ca006",
+   "agent": "isolde-smoke5",
+   "savedAt": "2026-12-23T00:42:25.884Z",
+   "text": "I predict headline 2 will win because the vague mystery framing with specific details (2 bags) creates a stronger curiosity gap than the direct activism framing."
+  },
+  "shown": [
+   {
+    "note": "80747e2a-73e6-4de1-82c8-509629cbc1cc",
+    "kind": "result",
+    "test": "372",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:21.333536Z",
+    "call": 2983,
+    "tool": "context_search",
+    "text": "SNL breastfeeding ban story: the winner mentions the show's reaction and store name, not the rhetorical question, and got way more clicks."
+   },
+   {
+    "note": "5b229906-5ea5-4233-8a95-b23d4243cfe3",
+    "kind": "result",
+    "test": "326",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:21.333536Z",
+    "call": 2983,
+    "tool": "context_search",
+    "text": "The sign protest story crushed it—curiosity gap beat earnest social commentary, clicks weren't even close."
+   },
+   {
+    "note": "f4b3c860-60f9-4810-b387-0b51c5f60340",
+    "kind": "result",
+    "test": "330",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:21.333536Z",
+    "call": 2983,
+    "tool": "context_search",
+    "text": "The slut-shaming redemption piece crushed the feminist wrestler story; personal drama with a twist just outperforms activist messaging every time."
+   },
+   {
+    "note": "7f1c78b9-074e-48e0-9226-ea3e20018aaa",
+    "kind": "result",
+    "test": "295",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:21.333536Z",
+    "call": 2983,
+    "tool": "context_search",
+    "text": "The subject-vs-object framing crushed the vague critique of sex in advertising, got way more clicks."
+   },
+   {
+    "note": "0649b6a2-b442-49d9-bd2c-fb283dd3f140",
+    "kind": "result",
+    "test": "371",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:21.333536Z",
+    "call": 2983,
+    "tool": "context_search",
+    "text": "Homeless photographers story—curiosity hook about cameras reversing on us crushed the earnest kindness plea, absolutely demolished in clicks."
+   },
+   {
+    "note": "42d61134-9821-42b0-9e83-d3944288d8bc",
+    "kind": "result",
+    "test": "335",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:21.333536Z",
+    "call": 2983,
+    "tool": "context_search",
+    "text": "Teen video on sexuality won big—specific callout beat vague teaser by a lot, way more clicks."
+   },
+   {
+    "note": "16acd902-309b-4ff2-89c1-8d2249a1c864",
+    "kind": "result",
+    "test": "309",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:21.333536Z",
+    "call": 2983,
+    "tool": "context_search",
+    "text": "The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile."
+   },
+   {
+    "note": "3c92f0b1-9124-4ec7-a9fa-dcd2ac2aea3c",
+    "kind": "result",
+    "test": "383",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:21.333536Z",
+    "call": 2983,
+    "tool": "context_search",
+    "text": "The celeb curiosity gap crushed the personal commonality angle, way more clicks on the mystery setup."
+   },
+   {
+    "note": "eb398a1e-8a05-46c0-b110-e3d1574823d7",
+    "kind": "result",
+    "test": "286",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:21.333536Z",
+    "call": 2983,
+    "tool": "context_search",
+    "text": "The comic breakdown of sexist film tropes crushed the rhetorical question format—way more clicks."
+   },
+   {
+    "note": "74fd5f01-a4f3-452b-ad41-f4e47e407bb0",
+    "kind": "result",
+    "test": "370",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:21.333536Z",
+    "call": 2983,
+    "tool": "context_search",
+    "text": "The gender reveal shower angle crushed it—readers preferred the one that calls out the problem with traditional announcements, way more clicks."
+   },
+   {
+    "note": "e62f997c-034a-44ea-ae82-89b75b8d091c",
+    "kind": "result",
+    "test": "279",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:22.004318Z",
+    "call": 2984,
+    "tool": "memory_search",
+    "text": "Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks."
+   },
+   {
+    "note": "80747e2a-73e6-4de1-82c8-509629cbc1cc",
+    "kind": "result",
+    "test": "372",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:22.004318Z",
+    "call": 2984,
+    "tool": "memory_search",
+    "text": "SNL breastfeeding ban story: the winner mentions the show's reaction and store name, not the rhetorical question, and got way more clicks."
+   },
+   {
+    "note": "5bc9e5a0-632f-4992-91a3-565f5ede9584",
+    "kind": "result",
+    "test": "274",
+    "by": "analyst-smoke5",
+    "at": "2026-12-23T00:42:22.004318Z",
+    "call": 2984,
+    "tool": "memory_search",
+    "text": "The underwear protest story crushed it—vague mystery beat direct activism framing, clicks weren't even close."
+   }
+  ],
+  "because": [
+   {
+    "who": "isolde-smoke5",
+    "note": "5bc9e5a0-632f-4992-91a3-565f5ede9584",
+    "words": "The underwear protest story crushed it—vague mystery beat direct activism framing, clicks weren't even close.",
+    "at": "2026-12-23T00:42:22.004318Z",
+    "call": 2984,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "isolde-smoke5": [
+   {
+    "agent_id": "isolde-smoke5",
+    "args": "{\"agent_id\":\"isolde-smoke5\",\"session_id\":\"isolde-smoke5-claim\",\"title\":\"isolde-smoke5 claim\",\"datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\"}",
+    "at": "2026-12-23T00:42:19.522504Z",
+    "client": "",
+    "conversation_id": "dcce771421b96f87445c47262dc672b8",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6",
+    "error_code": "",
+    "has_contents": true,
+    "id": 2982,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"dcce771421b96f87445c47262dc672b8\",\"agent_id\":\"isolde-smoke5\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"isolde-smoke5 claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:42:19.522627Z\",\"updated_at\":\"2026-12-23T00:42:19.522627Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "isolde-smoke5",
+    "args": "{\"query\":\"test 274 lingerie street harassment underwear bags crowd stared headline\",\"conversation_id\":\"dcce771421b96f87445c47262dc672b8\",\"agent_id\":\"isolde-smoke5\",\"datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\"}",
+    "at": "2026-12-23T00:42:21.333536Z",
+    "client": "",
+    "conversation_id": "dcce771421b96f87445c47262dc672b8",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6",
+    "error_code": "",
+    "has_contents": true,
+    "id": 2983,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 33,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"80747e2a-73e6-4de1-82c8-509629cbc1cc\",\"memory\":\"SNL breastfeeding ban story: the winner mentions the show's reaction and store name, not the rhetorical question, and got way more clicks.\",\"hash\":\"97cfa6053e18d2ee252c6c55f2c5a933\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"372\"},\"score\":0.32619524002075195,\"raw_similarity_score\":0.32619524002075195,\"created_at\":\"2026-12-23T00:42:11.783Z\",\"updated_at\":\"2026-12-23T00:42:11.784Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"5b229906-5ea5-4233-8a95-b23d4243cfe3\",\"memory\":\"The sign protest story crushed it—curiosity gap beat earnest social commentary, clicks weren't even close.\",\"hash\":\"37c8d355cc9fc9c7e3c8db7f3e3cc156\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"326\"},\"score\":0.3028334379196167,\"raw_similarity_score\":0.3028334379196167,\"created_at\":\"2026-12-23T00:42:11.464Z\",\"updated_at\":\"2026-12-23T00:42:11.465Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"f4b3c860-60f9-4810-b387-0b51c5f60340\",\"memory\":\"The slut-shaming redemption piece crushed the feminist wrestler story; personal drama with a twist just outperforms activist messaging every time.\",\"hash\":\"697ab4967122e860eb6b36cfa7663129\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"330\"},\"score\":0.282937228679657,\"raw_similarity_score\":0.282937228679657,\"created_at\":\"2026-12-23T00:42:12.781Z\",\"updated_at\":\"2026-12-23T00:42:12.782Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"7f1c78b9-074e-48e0-9226-ea3e20018aaa\",\"memory\":\"The subject-vs-object framing crushed the vague critique of sex in advertising, got way more clicks.\",\"hash\":\"ad804fdff1d47c336958c89789430b71\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"295\"},\"score\":0.2723732590675354,\"raw_similarity_score\":0.2723732590675354,\"created_at\":\"2026-12-23T00:42:12.729Z\",\"updated_at\":\"2026-12-23T00:42:12.730Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"0649b6a2-b442-49d9-bd2c-fb283dd3f140\",\"memory\":\"Homeless photographers story—curiosity hook about cameras reversing on us crushed the earnest kindness plea, absolutely demolished in clicks.\",\"hash\":\"fec584011fe701f3061b1ea1cead01e9\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"371\"},\"score\":0.26758748292922974,\"raw_similarity_score\":0.26758748292922974,\"created_at\":\"2026-12-23T00:42:12.392Z\",\"updated_at\":\"2026-12-23T00:42:12.393Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"42d61134-9821-42b0-9e83-d3944288d8bc\",\"memory\":\"Teen video on sexuality won big—specific callout beat vague teaser by a lot, way more clicks.\",\"hash\":\"8ac1f29d4e10bf6c9c956599ac08a251\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"335\"},\"score\":0.26732999086380005,\"raw_similarity_score\":0.26732999086380005,\"created_at\":\"2026-12-23T00:42:11.436Z\",\"updated_at\":\"2026-12-23T00:42:11.436Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"16acd902-309b-4ff2-89c1-8d2249a1c864\",\"memory\":\"The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile.\",\"hash\":\"324c5137b1b05bd0cf6d42b725e3f537\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"309\"},\"score\":0.2666633129119873,\"raw_similarity_score\":0.2666633129119873,\"created_at\":\"2026-12-23T00:42:12.270Z\",\"updated_at\":\"2026-12-23T00:42:12.271Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"3c92f0b1-9124-4ec7-a9fa-dcd2ac2aea3c\",\"memory\":\"The celeb curiosity gap crushed the personal commonality angle, way more clicks on the mystery setup.\",\"hash\":\"a1925449fc33e015593de211bc17c3e0\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"383\"},\"score\":0.2657470107078552,\"raw_similarity_score\":0.2657470107078552,\"created_at\":\"2026-12-23T00:42:12.502Z\",\"updated_at\":\"2026-12-23T00:42:12.503Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"eb398a1e-8a05-46c0-b110-e3d1574823d7\",\"memory\":\"The comic breakdown of sexist film tropes crushed the rhetorical question format—way more clicks.\",\"hash\":\"7c6c098b07b50c3721cda80e5675510d\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"286\"},\"score\":0.26377302408218384,\"raw_similarity_score\":0.26377302408218384,\"created_at\":\"2026-12-23T00:42:11.999Z\",\"updated_at\":\"2026-12-23T00:42:11.999Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"74fd5f01-a4f3-452b-ad41-f4e47e407bb0\",\"memory\":\"The gender reveal shower angle crushed it—readers preferred the one that calls out the problem with traditional announcements, way more clicks.\",\"hash\":\"01c1f874a5bdcd5aa1e7a15e958aa329\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"370\"},\"score\":0.26134538650512695,\"raw_similarity_score\":0.26134538650512695,\"created_at\":\"2026-12-23T00:42:12.048Z\",\"updated_at\":\"2026-12-23T00:42:12.049Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 8,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 16,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 32,
+      "n": 10,
+      "ids": [
+       "80747e2a-73e6-4de1-82c8-509629cbc1cc",
+       "5b229906-5ea5-4233-8a95-b23d4243cfe3",
+       "f4b3c860-60f9-4810-b387-0b51c5f60340",
+       "7f1c78b9-074e-48e0-9226-ea3e20018aaa",
+       "0649b6a2-b442-49d9-bd2c-fb283dd3f140",
+       "42d61134-9821-42b0-9e83-d3944288d8bc",
+       "16acd902-309b-4ff2-89c1-8d2249a1c864",
+       "3c92f0b1-9124-4ec7-a9fa-dcd2ac2aea3c",
+       "eb398a1e-8a05-46c0-b110-e3d1574823d7",
+       "74fd5f01-a4f3-452b-ad41-f4e47e407bb0"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "isolde-smoke5",
+    "args": "{\"query\":\"test 274 lingerie underwear street harassment bags\",\"conversation_id\":\"dcce771421b96f87445c47262dc672b8\",\"agent_id\":\"isolde-smoke5\",\"datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\"}",
+    "at": "2026-12-23T00:42:22.004318Z",
+    "client": "",
+    "conversation_id": "dcce771421b96f87445c47262dc672b8",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6",
+    "error_code": "",
+    "has_contents": true,
+    "id": 2984,
+    "kb_n": 0,
+    "memory_n": 3,
+    "ms": 17,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":[{\"id\":\"e62f997c-034a-44ea-ae82-89b75b8d091c\",\"memory\":\"Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks.\",\"hash\":\"6bbf23e7002257df516f62afbd523805\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"279\"},\"score\":0.26218169927597046,\"raw_similarity_score\":0.26218169927597046,\"created_at\":\"2026-12-23T00:42:12.869Z\",\"updated_at\":\"2026-12-23T00:42:12.869Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"80747e2a-73e6-4de1-82c8-509629cbc1cc\",\"memory\":\"SNL breastfeeding ban story: the winner mentions the show's reaction and store name, not the rhetorical question, and got way more clicks.\",\"hash\":\"97cfa6053e18d2ee252c6c55f2c5a933\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"372\"},\"score\":0.20110273361206055,\"raw_similarity_score\":0.20110273361206055,\"created_at\":\"2026-12-23T00:42:11.783Z\",\"updated_at\":\"2026-12-23T00:42:11.784Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"},{\"id\":\"5bc9e5a0-632f-4992-91a3-565f5ede9584\",\"memory\":\"The underwear protest story crushed it—vague mystery beat direct activism framing, clicks weren't even close.\",\"hash\":\"f59b30e6c0e0904a95eaa7ccafea3e11\",\"metadata\":{\"meko_agent_id\":\"analyst-smoke5\",\"meko_conversation_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"meko_datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"274\"},\"score\":0.19193361746029536,\"raw_similarity_score\":0.2860966920852661,\"created_at\":\"2026-12-23T00:42:12.225Z\",\"updated_at\":\"2026-12-23T00:42:12.226Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-smoke5\",\"run_id\":\"54bd7f87c23dc7791e9359b94612ba37\",\"role\":\"user\"}]}",
+    "steps": [
+     {
+      "step": "memory_search",
+      "ms": 17,
+      "n": 3,
+      "ids": [
+       "e62f997c-034a-44ea-ae82-89b75b8d091c",
+       "80747e2a-73e6-4de1-82c8-509629cbc1cc",
+       "5bc9e5a0-632f-4992-91a3-565f5ede9584"
+      ]
+     }
+    ],
+    "tool": "memory_search"
+   },
+   {
+    "agent_id": "isolde-smoke5",
+    "args": "{\"text\":\"I predict headline 2 will win because the vague mystery framing with specific details (2 bags) creates a stronger curiosity gap than the direct activism framing.\",\"metadata\":\"{\\\"np_test\\\": \\\"274\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"dcce771421b96f87445c47262dc672b8\",\"agent_id\":\"isolde-smoke5\",\"datapack_id\":\"0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6\"}",
+    "at": "2026-12-23T00:42:25.880699Z",
+    "client": "",
+    "conversation_id": "dcce771421b96f87445c47262dc672b8",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "0bce0b39-6ac8-428d-bf52-0b2fe5ae5ff6",
+    "error_code": "",
+    "has_contents": true,
+    "id": 2985,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 5,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"72790aad-f023-4dd3-86f9-d16eae7ca006\",\"memory\":\"I predict headline 2 will win because the vague mystery framing with specific details (2 bags) creates a stronger curiosity gap than the direct activism framing.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}
