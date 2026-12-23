@@ -1,0 +1,1 @@
+Stamp SEEN. The record shows that the result itself was shown to this person before they saved the prediction.
