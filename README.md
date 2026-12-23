@@ -87,11 +87,12 @@ Read these before the score:
 - **Joining everyone's logs ties, by construction.** Meko already is that joined log, kept as a side effect of sharing a memory.
 - **The lead over the best one-person method is 17.5 points, or 12.5** if two coin-flip tips count as clean (tests 196 and 216). We needed 15.
 - **The lead depends on how many hunches we planted,** which was our choice.
-- **Prompts were adjusted in two rehearsals before the freeze.** The stamp rules and pass marks were not.
+- **We rehearsed twice first.** The first rehearsal had only 3 hinted cases, too few to count, so we changed the prompts and allowed more searches. The second gave 40 of 40. The stamp rules and pass marks did not change.
+- **One rival is missing.** We did not test simply asking the tipster "had you seen the result?"
 - **It is small:** one model (Kimi K2.5), 40 claims, an invented lab.
 - **The tip-reading model is unproven.** It never answered "neither" in the scored run, and missed 3 of 9 off-topic tips in its own check.
 
-Every test we ran:
+The tests we ran, besides those two rehearsals:
 
 | Test | Where | Right | Hinted found | Best one-person method | Verdict |
 |---|---|---|---|---|---|

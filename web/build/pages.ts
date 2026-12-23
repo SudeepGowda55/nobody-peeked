@@ -159,11 +159,12 @@ ${bar('Meko’s record, one step back', 40, 'The stamp', 'ours')}${bar('Everyone
 <li><b>Joining everyone’s logs ties.</b> Meko already is that joined log, kept as a side effect of sharing a memory.</li>
 <li><b>The lead is 17.5 points, or 12.5</b> if two coin-flip tips count as clean (tests 196 and 216). There the result had come up beside another look-up. We needed 15.</li>
 <li><b>The lead was partly our choice.</b> It depends on how many hunches we planted.</li>
-<li><b>We rehearsed.</b> Prompts were adjusted in two rehearsals before the freeze. The stamp rules and pass marks were not.</li>
+<li><b>We rehearsed twice first.</b> The first rehearsal had only 3 hinted cases, too few to count, so we changed the prompts and allowed more searches. The second gave 40 of 40. The stamp rules and pass marks did not change.</li>
+<li><b>One rival is missing.</b> We did not test simply asking the tipster “had you seen the result?”</li>
 <li><b>Names are declared.</b> A second name beats it, and a borrowed name can frame somebody.</li>
 <li><b>It is small.</b> One model (Kimi K2.5), 40 claims, an invented lab.</li>
 <li><b>One helper is unproven.</b> A model reads whether a tip favours a headline. It never answered “neither” in the scored run, and missed 3 of 9 off-topic tips in its own check.</li></ul></div></section>
-<section class="paper wide"><h2 data-scratch>Every test we ran</h2><div class="scroll" tabindex="0" role="region" aria-label="Every test we ran"><table><thead><tr><th>Test</th><th>Where</th><th>Right</th><th>Hinted found</th><th>Best one-person method</th><th>Verdict</th></tr></thead><tbody>
+<section class="paper wide"><h2 data-scratch>The tests we ran</h2><div class="scroll" tabindex="0" role="region" aria-label="The tests we ran"><table><thead><tr><th>Test</th><th>Where</th><th>Right</th><th>Hinted found</th><th>Best one-person method</th><th>Verdict</th></tr></thead><tbody>
 <tr><th scope="row">First run</th><td>Local Meko</td><td class="nums">38 of 39</td><td class="nums">2 of 3</td><td class="nums">34 of 39</td><td><b>Void.</b> Too few hinted cases</td></tr>
 <tr><th scope="row">Rerun, 40 new stories</th><td>Local Meko</td><td class="nums">40 of 40</td><td class="nums">9 of 9</td><td class="nums">33 of 40</td><td>Passed, but the tips quoted or closely described the headlines. The 33 is a rule we found afterwards. The best one named in advance got 31</td></tr>
 <tr><th scope="row">Matching loose notes with a model</th><td>No Meko</td><td class="nums">63 of 78</td><td></td><td class="nums">59 of 78, by word matching</td><td>Not a clear win, so we dropped the model</td></tr>
