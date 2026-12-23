@@ -37,7 +37,7 @@ The 33 of 40 beside the rerun is a rule we worked out afterwards. It is not in t
 
 ## The tip reader, asked again
 
-After the recording we put the same question from `core/reader.ts` to gpt-oss-120b again, for the ticket's four tips. The recording used it through Groq. These answers came through Bedrock, on 23 December 2026. All four tips do point at a headline, so "neither" is wrong each time.
+After the recording we put the same question from `core/reader.ts` to gpt-oss-120b again, for the ticket's four tips. In the recording it read the tips on 294 and 332, through Groq; Kimi K3.1 read 316 and 381 and was not asked again. These answers came through Bedrock, on 23 December 2026. All four tips do point at a headline, so "neither" is wrong each time.
 
 | Tip on test | Winner | one | two | neither | No answer in 30 s |
 |---|---|---|---|---|---|

@@ -98,7 +98,7 @@ Read these before the score:
 - **We rehearsed twice first.** The first rehearsal had only 3 hinted cases, too few to count, so we changed the prompts and allowed more searches. The second gave 40 of 40. The stamp rules and pass marks did not change.
 - **One rival is missing.** We did not test simply asking the tipster "had you seen the result?"
 - **It is small:** one model (Kimi K2.5), 40 claims, an invented lab.
-- **The tip-reading model is unproven.** It never answered "neither" in the scored run, and missed 3 of 9 off-topic tips in its own check. If it wrongly answers "neither", a real hint is stamped CALLED. That happens: asked again about the ticket's four tips, the model used there (gpt-oss-120b) said "neither" 3 times in 42, all on the penny test ([counts](evidence/README.md#the-tip-reader-asked-again)). The 40 recorded runs are not affected, because each tip was read once and that answer is saved.
+- **The tip-reading model is unproven.** It never answered "neither" in the scored run, and missed 3 of 9 off-topic tips in its own check. If it wrongly answers "neither", a real hint is stamped CALLED. That happens: asked again about the ticket's four tips, gpt-oss-120b said "neither" 3 times in 42, all on the penny test. It read two of the four in the recording; Kimi K3.1 read the others and was not asked again ([counts](evidence/README.md#the-tip-reader-asked-again)). The 40 recorded runs are not affected, because each tip was read once and that answer is saved.
 
 The tests we ran, besides those two rehearsals:
 
