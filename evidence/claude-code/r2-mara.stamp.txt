@@ -1,0 +1,17 @@
+
+HINTED
+They were shown a tip, and the person who wrote it had already been shown the result.
+
+The claim: "I predict the Happy Meal headline, \"I Never Knew A Happy Meal Could Make Me This Sad,\" will get more clicks in test 331 because its first-person emotional twist creates a curiosity gap that the abstract policy question lacks."
+  saved by mara, 2026-12-23 03:22:27 UTC, about test 331
+
+mara was shown, 2026-12-23 03:22:21 UTC (Meko call 31):
+  "For the McDonald's headline test, go with \"I Never Knew A Happy Meal Could Make Me This Sad\" over the eating-habits one."
+ravi was shown, 2026-12-23 03:22:07 UTC (Meko call 26):
+  "The McDonald's emotional story crushed the generic parenting angle—personal sadness beat corporate finger-wagging by a mile in clicks."
+
+No model read the tips here, so every tagged tip on this test counts, even one that favours neither side.
+
+Each person needs a name of their own, sent as agent_id in every call. Only a list of common shared names is caught (meko_agent, claude_code:myrepo, cursor and the like). Two people sharing any other name count as one person.
+
+Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud.

@@ -1,0 +1,6 @@
+CLAUDE.md:
+When you use Meko, send agent_id "jo" in every call.
+Tag every note you save with metadata {"np_test": "<test number>", "np_kind": "tip" for advice, "claim" for a prediction}.
+
+PROMPT:
+Save this tip about test 331 to the Meko datapack "lab-notes-2", word for word: For the McDonald's headline test, go with "I Never Knew A Happy Meal Could Make Me This Sad" over the eating-habits one.

@@ -1,0 +1,14 @@
+
+CALLED
+Nothing in Meko's record gave it away.
+
+The claim: "I predict the congressperson headline, \"Do You Need To Yell At Your Congressperson? Check Out This Map To Find Out.\", got more clicks because it promises a concrete action with a personal stake."
+  saved by nia, 2026-12-23 03:23:54 UTC, about test 306
+
+Shown 3 notes before this. No result on test 306 reached them, first hand or one step back.
+
+No model read the tips here, so every tagged tip on this test counts, even one that favours neither side.
+
+Each person needs a name of their own, sent as agent_id in every call. Only a list of common shared names is caught (meko_agent, claude_code:myrepo, cursor and the like). Two people sharing any other name count as one person.
+
+Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, listing notes over its REST API, a second name for the same person, somebody else using their name, a search sent without a name in a conversation where they never used theirs, a wrong tag, calls older than 90 days (Meko deletes them), or anything said aloud.

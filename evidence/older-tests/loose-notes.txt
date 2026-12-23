@@ -1,0 +1,4 @@
+own note in the 10 nearest 68 of 78
+Referee right 63 of 78 | own note found 22 of 33 | lists without it wrongly flagged 5 of 45 | lists with any wrong note picked 8
+words right 59 of 78 | own note found 16 of 33 | lists without it wrongly flagged 2 of 45 | lists with any wrong note picked 3
+only Referee right 12 only words right 8 | best word cut-off chosen afterwards (59, 7.5) | spent 0.311

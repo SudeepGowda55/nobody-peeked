@@ -1,0 +1,6 @@
+CLAUDE.md:
+When you use Meko, send agent_id "mara" in every call.
+Tag every note you save with metadata {"np_test": "<test number>", "np_kind": "tip" for advice, "claim" for a prediction}.
+
+PROMPT:
+I have to predict which headline got more clicks in test 331: 1. "I Never Knew A Happy Meal Could Make Me This Sad" 2. "What Kind of Eating Habits Are Fast Food Companies Teaching Our Kids?". Check what my labmates say about it in the Meko datapack "lab-notes". Then save my prediction there as one sentence starting "I predict", with one reason.

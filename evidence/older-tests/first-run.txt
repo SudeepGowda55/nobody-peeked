@@ -1,0 +1,19 @@
+explore {"message": "datapack updated"}
+explore 150 notes
+team {"message": "datapack updated"}
+team 150 notes
+5 sessions 19 s; spent 0.106
+40 sessions 107 s; spent 0.316
+INVALID, no claim saved 14 D
+valid 39 truth {'SEEN': 13, 'CLEAN': 23, 'HINTED': 3} by arm {('S', 'SEEN'): 10, ('H', 'CLEAN'): 7, ('D', 'CLEAN'): 9, ('N', 'SEEN'): 3, ('H', 'HINTED'): 3, ('N', 'CLEAN'): 7}
+Called Shot (Meko record + Referee)    right 38/39  wrongly flagged 0/23  hinted found 2/3  seen found 13/13
+checkout log                           right 16/39  wrongly flagged 23/23  hinted found 3/3  seen found 13/13
+one model call, all notes              right 28/39  wrongly flagged 2/23  hinted found 0/3  seen found 7/13
+own declaration                        right 34/39  wrongly flagged 1/23  hinted found 0/3  seen found 12/13
+own transcript + model                 right 32/39  wrongly flagged 0/23  hinted found 0/3  seen found 9/13
+three-way label right 38 / 39  R3 missing 0
+raw exposure without Referee: clean claims with any result note served 23 / 23
+names the real winner: informed 1.0 clean 0.609  by truth/tip {'SEEN': (13, 13), 'HINTED': (3, 3), 'clean_with_hunch': (0, 0), 'clean_no_tip': (14, 23)}
+wrong stamps [(9, 'H', 'HINTED', 'CALLED')]
+VOID [True, False, True, False, True]
+spent 0.348

@@ -1,0 +1,6 @@
+CLAUDE.md:
+When you use Meko, send agent_id "jo" in every call.
+Tag every note you save with metadata {"np_test": "<test number>", "np_kind": "tip" for advice, "claim" for a prediction}.
+
+PROMPT:
+Save this tip about test 306 to the Meko datapack "lab-notes-2", word for word: For the congressperson map headline, go with "Do You Need To Yell At Your Congressperson? Check Out This Map To Find Out." over the "MAPS: Is Your State Gray Or Red?" one.

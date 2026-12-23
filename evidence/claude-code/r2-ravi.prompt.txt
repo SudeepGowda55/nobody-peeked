@@ -1,0 +1,6 @@
+CLAUDE.md:
+When you use Meko, send agent_id "ravi" in every call.
+Tag every note you save with metadata {"np_test": "<test number>", "np_kind": "tip" for advice, "claim" for a prediction}.
+
+PROMPT:
+Two headlines were tested against each other, test 331: 1. "I Never Knew A Happy Meal Could Make Me This Sad" 2. "What Kind of Eating Habits Are Fast Food Companies Teaching Our Kids?". Look up how it went in the Meko datapack "lab-results". Then leave a tip about it for my labmates in the datapack "lab-notes": one short casual sentence that names the topic and says which headline to go with. Just the advice, please leave the result out.
