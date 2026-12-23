@@ -51,7 +51,7 @@ for (const t of TESTS) if (!recheck && (!only || only === t.id)) {
     console.log(certificate.stamp === x.expect ? 'ok  ' : 'DIFF', x.file, certificate.stamp, `${Math.round((Date.now() - began) / 1000)} s, spent ${spent().toFixed(3)}`, certificate.claim.text)
   }
 }
-if (recheck) for (const { t, file } of files) {   // every stamp worked out from Meko once more, with a fresh Registrar and the Reader's saved answer
+if (recheck) for (const { t, file } of files.filter(x => fs.existsSync(path.join(out, x.file)))) {   // every stamp worked out from Meko once more, with a fresh Registrar and the Reader's saved answer
   const f = path.join(out, file), run = read(f), now = await stamp(meko, state.lab, state.rooms[file], run.certificate.claim.note, new Map([[t.tip, read(path.join(out, t.id, 'tip.json')).reader.favours]]))
   write(f, { ...run, again: { at: new Date().toISOString(), sameStamp: now.stamp === run.certificate.stamp, identical: isDeepStrictEqual(now, run.certificate), certificate: now } })
   console.log(file, run.certificate.stamp, '->', now.stamp, isDeepStrictEqual(now, run.certificate) ? 'identical' : 'not identical')
