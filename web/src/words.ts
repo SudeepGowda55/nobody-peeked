@@ -16,6 +16,7 @@ export const MEANS: Record<Stamp, { means: string; not: string }> = {
   'NOT COVERED': { means: 'The record has a gap, so we will not say.', not: 'It is not a pass and not an accusation.' },
 }
 
+export const OFF = 'Left off this page: a sensitive story.'
 /** One moment in the story of a claim, with the Meko call behind it. */
 export type Moment = { who: string; did: string; kind: 'result' | 'tip' | 'claim' | 'house' | 'none'; words?: string; at?: string; call?: number; note?: string }
 
@@ -49,7 +50,7 @@ export function moments(c: Certificate, calls: Call[] = []): Moment[] {
 }
 
 export const evidence = (m: Moment) => m.call || m.note ? `<p class="evidence">${m.call ? `<span>Meko call <b>${m.call}</b></span>` : ''}${m.at ? `<span><time datetime="${m.at}">${time(m.at)}</time> UTC</span>` : ''}${m.note ? `<span class="id">note ${m.note}</span>` : ''}</p>` : ''
-export const momentHtml = (m: Moment, before?: Moment) => `<li class="moment ${m.kind}">${before?.at && m.at ? `<p class="gap-time">${later(before.at, m.at)} later</p>` : ''}<h3>${esc(m.who)} ${esc(m.did)}</h3>${m.words ? `<p class="words">${m.note ? `“${esc(m.words)}”` : esc(m.words)}</p>` : ''}${evidence(m)}</li>`
+export const momentHtml = (m: Moment, before?: Moment) => `<li class="moment ${m.kind}">${before?.at && m.at ? `<p class="gap-time">${later(before.at, m.at)} later</p>` : ''}<h3>${esc(m.who)} ${esc(m.did)}</h3>${m.words ? `<p class="words">${m.note && m.words !== OFF ? `“${esc(m.words)}”` : esc(m.words)}</p>` : ''}${evidence(m)}</li>`
 export const chain = (ms: Moment[]) => `<ol class="chain">${ms.map((m, i) => momentHtml(m, ms[i - 1])).join('')}</ol>`
 
 const WHERE: Record<string, string> = { results: 'the results', room: 'the lab’s notes', registry: 'the registry' }

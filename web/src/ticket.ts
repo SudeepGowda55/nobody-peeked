@@ -13,14 +13,14 @@ const you = (s: string) => s.replace(/^Mara was/, 'You were').replace(/^Mara had
 const oops = () => { told.hidden = false; told.innerHTML = '<p>That recording did not load. Check your connection and try again.</p>' }
 
 function lay() {
-  foils.forEach(f => f.destroy()); foils = windows.map(w => { w.classList.remove('open'); return const f = new Foil(w, 26, 'SCRATCH'); f.scratch([f.w - 46, f.h - 9], [f.w - 8, f.h - 25], 13); f.scratch([f.w - 10, f.h - 14], [f.w - 34, f.h - 3], 11); return f })
+  foils.forEach(f => f.destroy()); foils = windows.map(w => { w.classList.remove('open'); const f = new Foil(w, 26, 'SCRATCH'); f.scratch([f.w - 46, f.h - 9], [f.w - 8, f.h - 25], 13); f.scratch([f.w - 10, f.h - 14], [f.w - 34, f.h - 3], 11); return f })
   rates.forEach(r => { r.textContent = '' })
   test().headlines.forEach((h, i) => { $('.headline', picks[i]).textContent = h })
   picks.forEach(p => { p.disabled = false; p.classList.remove('yours') }); looks.forEach(b => { b.disabled = false }); $('[data-look="ask-jo"]').hidden = at === 0
   choices.hidden = false; told.hidden = true; strip.innerHTML = WAIT; verdict.hidden = pair.hidden = true; path = 'cold'; called = false; done = new Set()
 }
 
-function open(r: Result) { rates.forEach((e, i) => { e.textContent = percent(r.rates[i]); windows[i].classList.add('open') }) }
+function open(r: Pick<Result, 'rates'>) { rates.forEach((e, i) => { e.textContent = percent(r.rates[i]); windows[i].classList.add('open') }) }
 function tell(who: string, words: string, note: string) {
   choices.hidden = true; told.hidden = false
   told.innerHTML = `<blockquote><p>“${esc(words)}”</p><footer>${who}</footer></blockquote><p>${note} <b>Now tap a headline to call it.</b></p>`
@@ -93,14 +93,14 @@ async function play(choice: Choice) {
 }
 picks.forEach((b, i) => b.addEventListener('click', async () => {
   if (called) return
-  called = true; pick = i as 0 | 1; picks.forEach((p, j) => { p.disabled = true; p.classList.toggle('yours', j === i) }); looks.forEach(l => { l.disabled = true })
-  try { await play(path) } catch { called = false; picks.forEach(p => { p.disabled = false; p.classList.remove('yours') }); if (path === 'cold') looks.forEach(l => { l.disabled = false }); oops() }
+  called = true; pick = i as 0 | 1; picks.forEach((p, j) => { p.disabled = true; p.classList.toggle('yours', j === i) }); looks.forEach(l => { l.disabled = true }); choices.hidden = true; $('.told > p')?.remove()
+  try { await play(path) } catch { called = false; picks.forEach(p => { p.disabled = false; p.classList.remove('yours') }); if (path === 'cold') { choices.hidden = false; looks.forEach(l => { l.disabled = false }) } oops() }
 }))
 
 async function both() {
   const [r, j] = await Promise.all([load('ask-ravi'), load('ask-jo')]); done.add('ask-ravi').add('ask-jo')
-  const side = (run: Run) => { const c = run.certificate, tip = tipOf(c)!, who = name(tip.by), ms = moments(c, run.timeline); return `<article class="half ${slug(c.stamp)}"><p class="word">${c.stamp}</p><h3>Before ${who} wrote it</h3>${ms[0].note ? `<p class="words">“${esc(ms[0].words!)}”</p><p>${who} had already been shown the result.</p>` : `<p class="words">Nothing.</p><p>${esc(ms[0].words!)}</p>`}${evidence(ms[0])}<p class="then">Then ${who} saved the tip, and Mara was shown it. Meko calls <b>${ms[1].call}</b> and <b>${ms[2].call}</b>.</p><a href="${link(run.hash)}">Open this certificate</a></article>` }
-  pair.innerHTML = `<h2>Same words, two stamps</h2><blockquote><p>“${esc(tipOf(r.certificate)!.text)}”</p><footer>Ravi and Jo each saved this exact sentence, in separate rooms.</footer></blockquote><div class="halves">${side(r)}${side(j)}</div><p class="moral">Reading the tip can’t tell you which is which. Meko’s record can.</p><p class="small">Recorded, not live: two real runs on local open-source Meko, 23 December 2026.</p>${actions([...(done.has('no-name') ? [] : [['no-name', 'Save a prediction without a name', true] as [string, string, boolean]]), ['next', at + 1 < index.tests.length ? 'Take the next ticket' : 'Back to the first ticket'], ['/how', 'See how one step back works']])}`
+  const side = (run: Run) => { const c = run.certificate, tip = tipOf(c)!, who = name(tip.by), ms = moments(c, run.timeline); return `<article class="half ${slug(c.stamp)}"><p class="word">${c.stamp}</p><div class="plate"><h3>Before ${who} wrote it</h3>${ms[0].note ? `<p class="words">“${esc(ms[0].words!)}”</p><p>${who} had already been shown the result.</p>` : `<p class="words">Nothing.</p><p>${esc(ms[0].words!)}</p>`}${evidence(ms[0])}<p class="then">Then ${who} saved the tip, and Mara was shown it. Meko calls <b>${ms[1].call}</b> and <b>${ms[2].call}</b>.</p><a href="${link(run.hash)}">Open this certificate</a></div></article>` }
+  pair.innerHTML = `<h2>Same words, two stamps</h2><blockquote><p>“${esc(tipOf(r.certificate)!.text)}”</p><footer>Ravi and Jo each saved this exact sentence, in separate rooms. Reading it can’t tell you which is which. <b>Meko’s record can.</b></footer></blockquote><div class="halves">${side(r)}${side(j)}</div><p class="small">Recorded, not live: two real runs on local open-source Meko, 23 December 2026.</p>${actions([...(done.has('no-name') ? [] : [['no-name', 'Save a prediction without a name', true] as [string, string, boolean]]), ['next', at + 1 < index.tests.length ? 'Take the next ticket' : 'Back to the first ticket'], ['/how', 'See how one step back works']])}`
   await reveal(pair, 'both')
 }
 document.addEventListener('click', async e => {

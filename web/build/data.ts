@@ -2,6 +2,7 @@
 import { createHash } from 'node:crypto'
 import fs from 'node:fs'
 import type { Certificate, Index, Run } from '../src/types.ts'
+import { OFF } from '../src/words.ts'
 
 export const RUNS = new URL('../../runs/', import.meta.url)
 const read = (f: string) => JSON.parse(fs.readFileSync(new URL(f, RUNS), 'utf8'))
@@ -18,7 +19,6 @@ const NAMES: Record<string, string> = { 'manvith-main': 'magnolia-main', 'sudeep
 const as = (n: string) => NAMES[n] ?? n
 // Real stories about suicide, race, sexuality, harm to children or somebody's private life. Their stamps and calls are shown, their words are not.
 const QUIET = new Set(['194', '197', '200', '205', '207', '209', '213', '214', '221', '224', '230', '232', '233'])
-const OFF = 'Left off this page: a sensitive story.'
 export const scored: Scored[] = read('scored.json').list.map((s: any) => {
   const quiet = QUIET.has(s.test), c: Certificate = s.certificate, w = (t: string) => quiet ? OFF : t
   return {

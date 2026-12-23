@@ -6,7 +6,7 @@ const cards = { ravi: story.querySelector<HTMLElement>('.card.ravi')!, jo: story
 const ticks = { ravi: [...story.querySelectorAll<HTMLElement>('.rail .ravi li')], jo: [...story.querySelectorAll<HTMLElement>('.rail .jo li')] }
 if (calm) story.classList.add('still')
 else document.fonts.ready.then(() => {
-  story.classList.add('pinned'); const foils = { ravi: new Foil(cards.ravi, 46), jo: new Foil(cards.jo, 46) }
+  story.classList.add('pinned'); const foils = { ravi: new Foil(cards.ravi, 46, 'SHOWN BEFORE?'), jo: new Foil(cards.jo, 46, 'SHOWN BEFORE?') }
   const span = (p: number, a: number, b: number) => Math.max(0, Math.min(1, (p - a) / (b - a)))
   let eased = 0
   const move = () => {
