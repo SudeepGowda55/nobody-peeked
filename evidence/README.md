@@ -34,3 +34,16 @@ The printed scores of three tests we ran before the scored one. They come from a
 | [loose-notes.txt](older-tests/loose-notes.txt) | Matching loose notes with a model: 63 of 78, word matching 59 of 78 |
 
 The 33 of 40 beside the rerun is a rule we worked out afterwards. It is not in that output, and its files are not published.
+
+## The tip reader, asked again
+
+After the recording we put the same question from `core/reader.ts` to gpt-oss-120b again, for the ticket's four tips. The recording used it through Groq. These answers came through Bedrock, on 23 December 2026. All four tips do point at a headline, so "neither" is wrong each time.
+
+| Tip on test | Winner | one | two | neither | No answer in 30 s |
+|---|---|---|---|---|---|
+| 294 | two | 0 | 8 | 0 | 0 |
+| 332 | one | 15 | 0 | 3 | 2 |
+| 316 | two | 2 | 6 | 0 | 0 |
+| 381 | one | 8 | 0 | 0 | 0 |
+
+"One" or "two" both count as a hint, so the 2 answers of "one" on test 316 would not change a stamp. The 3 of "neither" would. `npm run record` stops when it gets one.
