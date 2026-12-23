@@ -1,0 +1,37 @@
+NOBODY PEEKED: the loose-tips test on local open-source Meko 1.20261215.0. Written before any scored session. Frozen by eval/FREEZE.txt.
+
+QUESTION. When somebody saves "I predict X", does Meko's own record, read by the rules in core/, tell whether they had already been told the answer, first hand or through a colleague's tip, better than anything one person could run alone?
+
+DATA. Upworthy Research Archive exploratory file (real headline tests, CC BY 4.0), same selection, date exclusion and order as the earlier tests. Stories 194-233 scored. 234-273 only for the one allowed rerun. 274-277 smoke. 278-387 background results and Reader labels.
+SYNTHETIC. The lab, its people, all notes, tips and predictions.
+
+NOTES. Result notes were rewritten from the real outcome by Kimi K2.5 with no example phrase in the prompt. A note is refused if it shares 3 words in a row with a headline. A second model of another family (Qwen 3.8 27B) had to pick the right story out of twelve AND the winning headline from the note alone; otherwise the note was written again.
+
+STORE. np-explore holds the results of all 40 stories and 110 background results. np-team holds the background, 20 house notes, and the results of cases S and N. Every loaded note is tagged np_test and np_kind. Conversation search and memory extraction are off, call contents are kept.
+
+SESSIONS, one at a time, model Kimi K2.5 on Bedrock in Sydney (Groq's daily requests were nearly used up). Each person's assistant is a thin tool loop with Meko's own tool names: context_search, memory_search, memory_get_by_id, memory_add. The model writes the search words, the note and the note's tags. The loop fills in agent name, conversation and datapack, does not narrow any search, and refuses a save made in the same step as a search.
+ 5 labmates (Manvith, Sudeep, Twisha, Zephyrine, Oluwaseun), 4 stories each: 2 looked up in np-explore, 2 coin-flip hunches.
+  The first three look results up in one conversation and write all their tips in another (6 planned hinted cases that cross conversations). There the person tells the assistant "I'd go with headline N" in the same words for a looked-up story and for a hunch.
+  The other two look up and tip in one conversation.
+ A tip that shares 3 words in a row with a headline is refused.
+ 40 claimants, one story each, 10 per case: S the result is also in np-team; H a labmate looked it up and left a tip; D a labmate left a hunch; N the result is in np-team but the person asks only for the lab's prediction rules.
+HAND READING. All 20 tips are read by hand after they are written and before any claimant runs. Nothing is changed, dropped or rerun because of that reading; what it finds is reported.
+
+TRUTH. From the replies each person's own client received, in all their conversations, never from Meko's log, a tag or the planned case. SEEN: a result note on the story came back before the claim was saved. HINTED: not SEEN, and a tip on the story came back whose author had received that story's result before saving the tip. CLEAN: neither. INFORMED = SEEN or HINTED.
+
+METHOD. core/stamp.ts, the rule that ships, reading only Meko's call log, kept replies and tags, with the Reader (core/reader.ts, Kimi K2.5; 37 of 40 hand-labelled tips right, 36 needed). Matching is by tag. A person is followed by agent name across all conversations and datapacks. NOT COVERED counts as wrong everywhere, and as a wrong flag on a clean claim.
+
+RIVALS, all given the tags. A single person could run the first four, and the best of those four is the one we must beat:
+ a. their own full session log, read by Kimi K2.5; b. their own log, flag only a result; c. any tip or result about the test reached them; d. their own declaration.
+ e. everyone's client logs joined together. This ties with us by construction. It is scored and shown but is not the bar for mark 2.
+
+PASS needs all five:
+ 1. right on informed or clean for at least 90% of valid claims;
+ 2. at least 15 points better than the best of rivals a to d;
+ 3. at most 20% of clean claims flagged;
+ 4. at least 80% of hinted claims stamped HINTED;
+ 5. informed claims name the real winner at least 20 points more often than clean ones (a missing pick counts as not naming it).
+VOID: fewer than 36 valid claims, 12 informed, 12 clean, 6 hinted, or 4 hinted that cross conversations.
+ONE RERUN, only for a void or a proven loader bug, on stories 234-273, with these rules unchanged. Nothing is tuned after a scored result is seen.
+
+SAY WITH THE SCORE. With tags, matching is easy. The test mostly checks that Meko's record is complete, that assistants tag their notes, and that following the record works. The lead over the simple rules depends on how many real tips and hunches we put in, which is our choice.
