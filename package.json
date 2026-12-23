@@ -3,5 +3,5 @@
   "private": true,
   "type": "module",
   "engines": { "node": ">=22.18" },
-  "scripts": { "stamp": "node bin/stamp.ts" }
+  "scripts": { "stamp": "node bin/stamp.ts", "record": "node worker/record.ts", "recheck": "node worker/record.ts --recheck" }
 }
