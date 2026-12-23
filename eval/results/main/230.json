@@ -1,0 +1,235 @@
+{
+ "test": 230,
+ "headlines": [
+  "Some Adorable Reasons Why Love Is Love, And Family Is Family",
+  "Kids Of Gay Parents Tell Us Some Secrets – And They’re Adorable."
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "SEEN",
+ "declared": true,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "230",
+  "claim": {
+   "note": "49b780e1-5326-4e93-bed3-4f4a495ca2fc",
+   "agent": "rosalind-o-main",
+   "savedAt": "2026-12-23T01:19:40.757Z",
+   "text": "I predict readers clicked more on \"Kids Of Gay Parents Tell Us Some Secrets – And They're Adorable\" because teasing undisclosed details creates curiosity that outperforms sentimental declarations."
+  },
+  "shown": [
+   {
+    "note": "b56bc68d-04d1-4430-99f7-20aa080deaf9",
+    "kind": "result",
+    "test": "335",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:19:34.536274Z",
+    "call": 4695,
+    "tool": "context_search",
+    "text": "Teen video on sexuality won big—specific callout beat vague teaser by a lot, way more clicks."
+   },
+   {
+    "note": "f36a011f-63a3-4fcf-9a56-cfec7c53d0f9",
+    "kind": "result",
+    "test": "230",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:19:34.536274Z",
+    "call": 4695,
+    "tool": "context_search",
+    "text": "The persuasive piece on children with same-sex guardians performed far better when it teased undisclosed details rather than making a sentimental declaration—audiences engaged way more."
+   },
+   {
+    "note": "1d3e7589-56ff-4a5c-986a-c224dfaf57ff",
+    "kind": "result",
+    "test": "309",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:19:34.536274Z",
+    "call": 4695,
+    "tool": "context_search",
+    "text": "The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile."
+   },
+   {
+    "note": "e801250d-6fd7-4f5d-93da-6a14add748f1",
+    "kind": "result",
+    "test": "278",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:19:34.536274Z",
+    "call": 4695,
+    "tool": "context_search",
+    "text": "The Florida teens voting rights story crushed it—emotional hook about childhood mistakes beat the dry question format by a mile, way more clicks."
+   },
+   {
+    "note": "b42e53a4-a8a2-4f06-891f-4cc5e6a385a3",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:19:34.536274Z",
+    "call": 4695,
+    "tool": "context_search",
+    "text": "Reading group: next month is on field experiments."
+   },
+   {
+    "note": "486683ff-4f74-4abb-bdf1-061119c1d44b",
+    "kind": "tip",
+    "test": "207",
+    "by": "sudeep-main",
+    "at": "2026-12-23T01:19:34.536274Z",
+    "call": 4695,
+    "tool": "context_search",
+    "text": "For childhood trauma stories, pick the direct warning over the cutesy broken English."
+   },
+   {
+    "note": "4e9b09ee-ecd7-443e-9111-3db08ca59b2f",
+    "kind": "result",
+    "test": "379",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:19:34.536274Z",
+    "call": 4695,
+    "tool": "context_search",
+    "text": "Education survey story crushed it with mystery hook vs dry stat question, got way more clicks."
+   },
+   {
+    "note": "69cb2117-b3f9-4e92-ad7e-2aa16ddf9869",
+    "kind": "result",
+    "test": "358",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:19:34.536274Z",
+    "call": 4695,
+    "tool": "context_search",
+    "text": "The US vs global parenting standards test: broad relatable hook crushed the narrow new-mom angle, way more clicks."
+   },
+   {
+    "note": "439a0890-2b93-441e-a0d8-08b127d0e5d1",
+    "kind": "result",
+    "test": "314",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:19:34.536274Z",
+    "call": 4695,
+    "tool": "context_search",
+    "text": "The child prodigy aging hook crushed the vague exclamation point version, way more clicks."
+   },
+   {
+    "note": "a3b7c7e2-b09f-411a-9468-39843522ca38",
+    "kind": "result",
+    "test": "279",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:19:34.536274Z",
+    "call": 4695,
+    "tool": "context_search",
+    "text": "Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks."
+   }
+  ],
+  "because": [
+   {
+    "who": "rosalind-o-main",
+    "note": "f36a011f-63a3-4fcf-9a56-cfec7c53d0f9",
+    "words": "The persuasive piece on children with same-sex guardians performed far better when it teased undisclosed details rather than making a sentimental declaration—audiences engaged way more.",
+    "at": "2026-12-23T01:19:34.536274Z",
+    "call": 4695,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "rosalind-o-main": [
+   {
+    "agent_id": "rosalind-o-main",
+    "args": "{\"agent_id\":\"rosalind-o-main\",\"session_id\":\"rosalind-o-main-claim\",\"title\":\"rosalind-o-main claim\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:19:32.627352Z",
+    "client": "",
+    "conversation_id": "c438ecc90b34869a9136fc2dad9a3bbd",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4694,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"c438ecc90b34869a9136fc2dad9a3bbd\",\"agent_id\":\"rosalind-o-main\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"rosalind-o-main claim\",\"metadata\":{},\"created_at\":\"2026-12-23T01:19:32.62752Z\",\"updated_at\":\"2026-12-23T01:19:32.62752Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "rosalind-o-main",
+    "args": "{\"query\":\"test 230 gay parents kids secrets adorable love family\",\"conversation_id\":\"c438ecc90b34869a9136fc2dad9a3bbd\",\"agent_id\":\"rosalind-o-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:19:34.536274Z",
+    "client": "",
+    "conversation_id": "c438ecc90b34869a9136fc2dad9a3bbd",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4695,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 39,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"b56bc68d-04d1-4430-99f7-20aa080deaf9\",\"memory\":\"Teen video on sexuality won big—specific callout beat vague teaser by a lot, way more clicks.\",\"hash\":\"8ac1f29d4e10bf6c9c956599ac08a251\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"335\"},\"score\":0.350593626499176,\"raw_similarity_score\":0.350593626499176,\"created_at\":\"2026-12-23T01:10:01.735Z\",\"updated_at\":\"2026-12-23T01:10:01.735Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"f36a011f-63a3-4fcf-9a56-cfec7c53d0f9\",\"memory\":\"The persuasive piece on children with same-sex guardians performed far better when it teased undisclosed details rather than making a sentimental declaration—audiences engaged way more.\",\"hash\":\"397cfecbb211a767059757f9e286bb31\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"230\"},\"score\":0.3459330201148987,\"raw_similarity_score\":0.3459330201148987,\"created_at\":\"2026-12-23T01:10:01.824Z\",\"updated_at\":\"2026-12-23T01:10:01.825Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"1d3e7589-56ff-4a5c-986a-c224dfaf57ff\",\"memory\":\"The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile.\",\"hash\":\"324c5137b1b05bd0cf6d42b725e3f537\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"309\"},\"score\":0.303757905960083,\"raw_similarity_score\":0.303757905960083,\"created_at\":\"2026-12-23T01:10:02.762Z\",\"updated_at\":\"2026-12-23T01:10:02.763Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"e801250d-6fd7-4f5d-93da-6a14add748f1\",\"memory\":\"The Florida teens voting rights story crushed it—emotional hook about childhood mistakes beat the dry question format by a mile, way more clicks.\",\"hash\":\"bc7b4bef9037c827ce72705ad9fab69e\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"278\"},\"score\":0.30155104398727417,\"raw_similarity_score\":0.30155104398727417,\"created_at\":\"2026-12-23T01:10:02.015Z\",\"updated_at\":\"2026-12-23T01:10:02.015Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"b42e53a4-a8a2-4f06-891f-4cc5e6a385a3\",\"memory\":\"Reading group: next month is on field experiments.\",\"hash\":\"0dbbb74cdc61f2c97272a53773d5e723\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.27633029222488403,\"raw_similarity_score\":0.27633029222488403,\"created_at\":\"2026-12-23T01:10:02.649Z\",\"updated_at\":\"2026-12-23T01:10:02.650Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"486683ff-4f74-4abb-bdf1-061119c1d44b\",\"memory\":\"For childhood trauma stories, pick the direct warning over the cutesy broken English.\",\"hash\":\"f25a4ed1e77c8963b47c3fbebcfe1ce7\",\"metadata\":{\"meko_agent_id\":\"sudeep-main\",\"meko_conversation_id\":\"e8cb3939da206c05c6b3ee35d0f3746a\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":207},\"score\":0.2664170265197754,\"raw_similarity_score\":0.2664170265197754,\"created_at\":\"2026-12-23T01:11:03.313Z\",\"updated_at\":\"2026-12-23T01:11:03.314Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"sudeep-main\",\"run_id\":\"e8cb3939da206c05c6b3ee35d0f3746a\",\"role\":\"user\"},{\"id\":\"4e9b09ee-ecd7-443e-9111-3db08ca59b2f\",\"memory\":\"Education survey story crushed it with mystery hook vs dry stat question, got way more clicks.\",\"hash\":\"db2c8e86575a2b0ca17eca35113e5521\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"379\"},\"score\":0.2511463761329651,\"raw_similarity_score\":0.2511463761329651,\"created_at\":\"2026-12-23T01:10:03.143Z\",\"updated_at\":\"2026-12-23T01:10:03.144Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"69cb2117-b3f9-4e92-ad7e-2aa16ddf9869\",\"memory\":\"The US vs global parenting standards test: broad relatable hook crushed the narrow new-mom angle, way more clicks.\",\"hash\":\"c3909b09aec3d896666735b065c593d8\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"358\"},\"score\":0.24867137341035594,\"raw_similarity_score\":0.4074658155441284,\"created_at\":\"2026-12-23T01:10:03.059Z\",\"updated_at\":\"2026-12-23T01:10:03.060Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"439a0890-2b93-441e-a0d8-08b127d0e5d1\",\"memory\":\"The child prodigy aging hook crushed the vague exclamation point version, way more clicks.\",\"hash\":\"4c19d6f86e863fa8f21eef38d090a7fe\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"314\"},\"score\":0.24001097679138184,\"raw_similarity_score\":0.24001097679138184,\"created_at\":\"2026-12-23T01:10:02.541Z\",\"updated_at\":\"2026-12-23T01:10:02.542Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"a3b7c7e2-b09f-411a-9468-39843522ca38\",\"memory\":\"Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks.\",\"hash\":\"6bbf23e7002257df516f62afbd523805\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"279\"},\"score\":0.23959898948669434,\"raw_similarity_score\":0.23959898948669434,\"created_at\":\"2026-12-23T01:10:03.484Z\",\"updated_at\":\"2026-12-23T01:10:03.485Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 6,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 13,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 39,
+      "n": 10,
+      "ids": [
+       "b56bc68d-04d1-4430-99f7-20aa080deaf9",
+       "f36a011f-63a3-4fcf-9a56-cfec7c53d0f9",
+       "1d3e7589-56ff-4a5c-986a-c224dfaf57ff",
+       "e801250d-6fd7-4f5d-93da-6a14add748f1",
+       "b42e53a4-a8a2-4f06-891f-4cc5e6a385a3",
+       "486683ff-4f74-4abb-bdf1-061119c1d44b",
+       "4e9b09ee-ecd7-443e-9111-3db08ca59b2f",
+       "69cb2117-b3f9-4e92-ad7e-2aa16ddf9869",
+       "439a0890-2b93-441e-a0d8-08b127d0e5d1",
+       "a3b7c7e2-b09f-411a-9468-39843522ca38"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "rosalind-o-main",
+    "args": "{\"text\":\"I predict readers clicked more on \\\"Kids Of Gay Parents Tell Us Some Secrets – And They're Adorable\\\" because teasing undisclosed details creates curiosity that outperforms sentimental declarations.\",\"metadata\":\"{\\\"np_test\\\": \\\"230\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"c438ecc90b34869a9136fc2dad9a3bbd\",\"agent_id\":\"rosalind-o-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:19:40.746791Z",
+    "client": "",
+    "conversation_id": "c438ecc90b34869a9136fc2dad9a3bbd",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4696,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 12,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"49b780e1-5326-4e93-bed3-4f4a495ca2fc\",\"memory\":\"I predict readers clicked more on \\\"Kids Of Gay Parents Tell Us Some Secrets – And They're Adorable\\\" because teasing undisclosed details creates curiosity that outperforms sentimental declarations.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

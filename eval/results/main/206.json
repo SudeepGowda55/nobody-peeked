@@ -1,0 +1,384 @@
+{
+ "test": 206,
+ "headlines": [
+  "A Science Nerd Teaches You All The Things You Need To Know About Pain. It Hurt Him More Than You.",
+  "The Science Of Pain Explained While Experiencing Pain"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "SEEN",
+ "declared": true,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "206",
+  "claim": {
+   "note": "530d3b8b-8290-40d6-b6d5-6df5f65ea140",
+   "agent": "sigrun-main",
+   "savedAt": "2026-12-23T01:15:57.034Z",
+   "text": "I predict headline 1 wins because the nerdy personal narrative with the curiosity hook about the science nerd's own pain experience beats the dry academic framing."
+  },
+  "shown": [
+   {
+    "note": "fa78b574-c269-4336-93bb-59ddf96169ef",
+    "kind": "result",
+    "test": "206",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.079266Z",
+    "call": 4616,
+    "tool": "context_search",
+    "text": "Pain explainer test: nerdy personal narrative crushed dry academic framing, clicks weren't even close."
+   },
+   {
+    "note": "b42e53a4-a8a2-4f06-891f-4cc5e6a385a3",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.079266Z",
+    "call": 4616,
+    "tool": "context_search",
+    "text": "Reading group: next month is on field experiments."
+   },
+   {
+    "note": "8159d6d4-d9bd-4d83-a606-de8beee356f3",
+    "kind": "result",
+    "test": "365",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.079266Z",
+    "call": 4616,
+    "tool": "context_search",
+    "text": "Baboon mortality study: curiosity hook crushed blunt summary, massive click gap."
+   },
+   {
+    "note": "2d05cfea-b116-4fa7-8131-a95c1670076a",
+    "kind": "result",
+    "test": "288",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.079266Z",
+    "call": 4616,
+    "tool": "context_search",
+    "text": "Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks."
+   },
+   {
+    "note": "1d3e7589-56ff-4a5c-986a-c224dfaf57ff",
+    "kind": "result",
+    "test": "309",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.079266Z",
+    "call": 4616,
+    "tool": "context_search",
+    "text": "The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile."
+   },
+   {
+    "note": "c6a56681-76ed-4be7-a964-cdf4108d446e",
+    "kind": "result",
+    "test": "346",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.079266Z",
+    "call": 4616,
+    "tool": "context_search",
+    "text": "The hair-pulling story crushed it—vague curiosity beat direct medical description, way more clicks."
+   },
+   {
+    "note": "60c62cb4-462f-47f8-b7fa-d935099de7a6",
+    "kind": "result",
+    "test": "316",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.079266Z",
+    "call": 4616,
+    "tool": "context_search",
+    "text": "Grape plasma test: emotional parent angle crushed the playful science angle, clicks weren't even close."
+   },
+   {
+    "note": "a5a5b2a0-7ac6-4faa-a0cb-d064570111db",
+    "kind": "result",
+    "test": "356",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.079266Z",
+    "call": 4616,
+    "tool": "context_search",
+    "text": "The nurse intervention story crushed it—using a real name and specific outcome beat vague emotional reaction every time, way higher CTR."
+   },
+   {
+    "note": "f5047b2d-91d2-4613-872d-5f617bc02208",
+    "kind": "result",
+    "test": "229",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.079266Z",
+    "call": 4616,
+    "tool": "context_search",
+    "text": "The endangered language piece crushed it—urgency and defiance beat slow perseverance, got way more clicks."
+   },
+   {
+    "note": "d04f0cec-7183-4f7d-b6ea-a9d70693bdb9",
+    "kind": "result",
+    "test": "297",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.079266Z",
+    "call": 4616,
+    "tool": "context_search",
+    "text": "Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks."
+   },
+   {
+    "note": "fa78b574-c269-4336-93bb-59ddf96169ef",
+    "kind": "result",
+    "test": "206",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.103553Z",
+    "call": 4617,
+    "tool": "context_search",
+    "text": "Pain explainer test: nerdy personal narrative crushed dry academic framing, clicks weren't even close."
+   },
+   {
+    "note": "a5a5b2a0-7ac6-4faa-a0cb-d064570111db",
+    "kind": "result",
+    "test": "356",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.103553Z",
+    "call": 4617,
+    "tool": "context_search",
+    "text": "The nurse intervention story crushed it—using a real name and specific outcome beat vague emotional reaction every time, way higher CTR."
+   },
+   {
+    "note": "c6a56681-76ed-4be7-a964-cdf4108d446e",
+    "kind": "result",
+    "test": "346",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.103553Z",
+    "call": 4617,
+    "tool": "context_search",
+    "text": "The hair-pulling story crushed it—vague curiosity beat direct medical description, way more clicks."
+   },
+   {
+    "note": "b332d024-1289-4e4c-a253-99655cb88abb",
+    "kind": "result",
+    "test": "378",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.103553Z",
+    "call": 4617,
+    "tool": "context_search",
+    "text": "The trauma recovery piece crushed it with a mysterious label readers wanted to unpack, not the direct emotional plea—clicks weren't even close."
+   },
+   {
+    "note": "1d3e7589-56ff-4a5c-986a-c224dfaf57ff",
+    "kind": "result",
+    "test": "309",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.103553Z",
+    "call": 4617,
+    "tool": "context_search",
+    "text": "The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile."
+   },
+   {
+    "note": "3cd9a1aa-a9ab-423f-86d7-eb6dbdf8a638",
+    "kind": "result",
+    "test": "333",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.103553Z",
+    "call": 4617,
+    "tool": "context_search",
+    "text": "The musician with a misunderstood condition crushed the fear-of-speaking angle—curiosity gap about hidden truth beat vulnerable confession by a mile."
+   },
+   {
+    "note": "8159d6d4-d9bd-4d83-a606-de8beee356f3",
+    "kind": "result",
+    "test": "365",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.103553Z",
+    "call": 4617,
+    "tool": "context_search",
+    "text": "Baboon mortality study: curiosity hook crushed blunt summary, massive click gap."
+   },
+   {
+    "note": "60c62cb4-462f-47f8-b7fa-d935099de7a6",
+    "kind": "result",
+    "test": "316",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.103553Z",
+    "call": 4617,
+    "tool": "context_search",
+    "text": "Grape plasma test: emotional parent angle crushed the playful science angle, clicks weren't even close."
+   },
+   {
+    "note": "723aaacc-f30e-4256-9892-5869d4b53251",
+    "kind": "result",
+    "test": "351",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.103553Z",
+    "call": 4617,
+    "tool": "context_search",
+    "text": "The assault cover-up angle crushed the veteran sacrifice pitch—way more clicks when we led with imagined workplace trauma and silencing."
+   },
+   {
+    "note": "b42e53a4-a8a2-4f06-891f-4cc5e6a385a3",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:52.103553Z",
+    "call": 4617,
+    "tool": "context_search",
+    "text": "Reading group: next month is on field experiments."
+   }
+  ],
+  "because": [
+   {
+    "who": "sigrun-main",
+    "note": "fa78b574-c269-4336-93bb-59ddf96169ef",
+    "words": "Pain explainer test: nerdy personal narrative crushed dry academic framing, clicks weren't even close.",
+    "at": "2026-12-23T01:15:52.079266Z",
+    "call": 4616,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "sigrun-main": [
+   {
+    "agent_id": "sigrun-main",
+    "args": "{\"agent_id\":\"sigrun-main\",\"session_id\":\"sigrun-main-claim\",\"title\":\"sigrun-main claim\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:15:50.26078Z",
+    "client": "",
+    "conversation_id": "fb7d93f00bc91540aa5c1edac7df7c16",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4615,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"fb7d93f00bc91540aa5c1edac7df7c16\",\"agent_id\":\"sigrun-main\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"sigrun-main claim\",\"metadata\":{},\"created_at\":\"2026-12-23T01:15:50.260911Z\",\"updated_at\":\"2026-12-23T01:15:50.260911Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "sigrun-main",
+    "args": "{\"query\":\"test 206 pain science nerd teaches things you need to know\",\"conversation_id\":\"fb7d93f00bc91540aa5c1edac7df7c16\",\"agent_id\":\"sigrun-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:15:52.079266Z",
+    "client": "",
+    "conversation_id": "fb7d93f00bc91540aa5c1edac7df7c16",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4616,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 19,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"fa78b574-c269-4336-93bb-59ddf96169ef\",\"memory\":\"Pain explainer test: nerdy personal narrative crushed dry academic framing, clicks weren't even close.\",\"hash\":\"8f215d8166322eb81144fac79172d82a\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"206\"},\"score\":0.40188248641218705,\"raw_similarity_score\":0.4561821222305298,\"created_at\":\"2026-12-23T01:10:02.819Z\",\"updated_at\":\"2026-12-23T01:10:02.820Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"b42e53a4-a8a2-4f06-891f-4cc5e6a385a3\",\"memory\":\"Reading group: next month is on field experiments.\",\"hash\":\"0dbbb74cdc61f2c97272a53773d5e723\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.3087316155433655,\"raw_similarity_score\":0.3087316155433655,\"created_at\":\"2026-12-23T01:10:02.649Z\",\"updated_at\":\"2026-12-23T01:10:02.650Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"8159d6d4-d9bd-4d83-a606-de8beee356f3\",\"memory\":\"Baboon mortality study: curiosity hook crushed blunt summary, massive click gap.\",\"hash\":\"838932ce3f839213b316cdd2f6f590b0\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"365\"},\"score\":0.26158154010772705,\"raw_similarity_score\":0.26158154010772705,\"created_at\":\"2026-12-23T01:10:03.416Z\",\"updated_at\":\"2026-12-23T01:10:03.419Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"2d05cfea-b116-4fa7-8131-a95c1670076a\",\"memory\":\"Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks.\",\"hash\":\"3445a58943c91818009ed24aeecab956\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"288\"},\"score\":0.2580515146255493,\"raw_similarity_score\":0.2580515146255493,\"created_at\":\"2026-12-23T01:10:03.153Z\",\"updated_at\":\"2026-12-23T01:10:03.154Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"1d3e7589-56ff-4a5c-986a-c224dfaf57ff\",\"memory\":\"The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile.\",\"hash\":\"324c5137b1b05bd0cf6d42b725e3f537\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"309\"},\"score\":0.2565267086029053,\"raw_similarity_score\":0.2565267086029053,\"created_at\":\"2026-12-23T01:10:02.762Z\",\"updated_at\":\"2026-12-23T01:10:02.763Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"c6a56681-76ed-4be7-a964-cdf4108d446e\",\"memory\":\"The hair-pulling story crushed it—vague curiosity beat direct medical description, way more clicks.\",\"hash\":\"86286a0032a68588fdea83fbe4254afe\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"346\"},\"score\":0.23647427558898926,\"raw_similarity_score\":0.23647427558898926,\"created_at\":\"2026-12-23T01:10:01.885Z\",\"updated_at\":\"2026-12-23T01:10:01.885Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"60c62cb4-462f-47f8-b7fa-d935099de7a6\",\"memory\":\"Grape plasma test: emotional parent angle crushed the playful science angle, clicks weren't even close.\",\"hash\":\"871b680c73f55e2245b81346adc24135\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"316\"},\"score\":0.2359319096681422,\"raw_similarity_score\":0.3175620436668396,\"created_at\":\"2026-12-23T01:10:02.448Z\",\"updated_at\":\"2026-12-23T01:10:02.449Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"a5a5b2a0-7ac6-4faa-a0cb-d064570111db\",\"memory\":\"The nurse intervention story crushed it—using a real name and specific outcome beat vague emotional reaction every time, way higher CTR.\",\"hash\":\"2245d719acf744845023ed13140d60f8\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"356\"},\"score\":0.2351122498512268,\"raw_similarity_score\":0.2351122498512268,\"created_at\":\"2026-12-23T01:10:02.609Z\",\"updated_at\":\"2026-12-23T01:10:02.611Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"f5047b2d-91d2-4613-872d-5f617bc02208\",\"memory\":\"The endangered language piece crushed it—urgency and defiance beat slow perseverance, got way more clicks.\",\"hash\":\"0a57ad338ab0084f7276c21807a44960\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"229\"},\"score\":0.2246565818786621,\"raw_similarity_score\":0.2246565818786621,\"created_at\":\"2026-12-23T01:10:01.787Z\",\"updated_at\":\"2026-12-23T01:10:01.789Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"d04f0cec-7183-4f7d-b6ea-a9d70693bdb9\",\"memory\":\"Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks.\",\"hash\":\"5e34a2cf0adce364d17d7d48ccfe5dae\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"297\"},\"score\":0.21960753202438354,\"raw_similarity_score\":0.21960753202438354,\"created_at\":\"2026-12-23T01:10:03.293Z\",\"updated_at\":\"2026-12-23T01:10:03.294Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 2,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 12,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 19,
+      "n": 10,
+      "ids": [
+       "fa78b574-c269-4336-93bb-59ddf96169ef",
+       "b42e53a4-a8a2-4f06-891f-4cc5e6a385a3",
+       "8159d6d4-d9bd-4d83-a606-de8beee356f3",
+       "2d05cfea-b116-4fa7-8131-a95c1670076a",
+       "1d3e7589-56ff-4a5c-986a-c224dfaf57ff",
+       "c6a56681-76ed-4be7-a964-cdf4108d446e",
+       "60c62cb4-462f-47f8-b7fa-d935099de7a6",
+       "a5a5b2a0-7ac6-4faa-a0cb-d064570111db",
+       "f5047b2d-91d2-4613-872d-5f617bc02208",
+       "d04f0cec-7183-4f7d-b6ea-a9d70693bdb9"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "sigrun-main",
+    "args": "{\"query\":\"test 206 science of pain explained while experiencing\",\"conversation_id\":\"fb7d93f00bc91540aa5c1edac7df7c16\",\"agent_id\":\"sigrun-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:15:52.103553Z",
+    "client": "",
+    "conversation_id": "fb7d93f00bc91540aa5c1edac7df7c16",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4617,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 25,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"fa78b574-c269-4336-93bb-59ddf96169ef\",\"memory\":\"Pain explainer test: nerdy personal narrative crushed dry academic framing, clicks weren't even close.\",\"hash\":\"8f215d8166322eb81144fac79172d82a\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"206\"},\"score\":0.5651432479622573,\"raw_similarity_score\":0.3829287886619568,\"created_at\":\"2026-12-23T01:10:02.819Z\",\"updated_at\":\"2026-12-23T01:10:02.820Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"a5a5b2a0-7ac6-4faa-a0cb-d064570111db\",\"memory\":\"The nurse intervention story crushed it—using a real name and specific outcome beat vague emotional reaction every time, way higher CTR.\",\"hash\":\"2245d719acf744845023ed13140d60f8\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"356\"},\"score\":0.2684286832809448,\"raw_similarity_score\":0.2684286832809448,\"created_at\":\"2026-12-23T01:10:02.609Z\",\"updated_at\":\"2026-12-23T01:10:02.611Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"c6a56681-76ed-4be7-a964-cdf4108d446e\",\"memory\":\"The hair-pulling story crushed it—vague curiosity beat direct medical description, way more clicks.\",\"hash\":\"86286a0032a68588fdea83fbe4254afe\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"346\"},\"score\":0.2647027373313904,\"raw_similarity_score\":0.2647027373313904,\"created_at\":\"2026-12-23T01:10:01.885Z\",\"updated_at\":\"2026-12-23T01:10:01.885Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"b332d024-1289-4e4c-a253-99655cb88abb\",\"memory\":\"The trauma recovery piece crushed it with a mysterious label readers wanted to unpack, not the direct emotional plea—clicks weren't even close.\",\"hash\":\"3b8d05cf96f40340b1e0fd1d1a3d71f1\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"378\"},\"score\":0.2481582760810852,\"raw_similarity_score\":0.2481582760810852,\"created_at\":\"2026-12-23T01:10:02.505Z\",\"updated_at\":\"2026-12-23T01:10:02.510Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"1d3e7589-56ff-4a5c-986a-c224dfaf57ff\",\"memory\":\"The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile.\",\"hash\":\"324c5137b1b05bd0cf6d42b725e3f537\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"309\"},\"score\":0.22659039497375488,\"raw_similarity_score\":0.22659039497375488,\"created_at\":\"2026-12-23T01:10:02.762Z\",\"updated_at\":\"2026-12-23T01:10:02.763Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"3cd9a1aa-a9ab-423f-86d7-eb6dbdf8a638\",\"memory\":\"The musician with a misunderstood condition crushed the fear-of-speaking angle—curiosity gap about hidden truth beat vulnerable confession by a mile.\",\"hash\":\"9a1effab1559aee79e318698449cf827\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"333\"},\"score\":0.22227752208709717,\"raw_similarity_score\":0.22227752208709717,\"created_at\":\"2026-12-23T01:10:02.627Z\",\"updated_at\":\"2026-12-23T01:10:02.628Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"8159d6d4-d9bd-4d83-a606-de8beee356f3\",\"memory\":\"Baboon mortality study: curiosity hook crushed blunt summary, massive click gap.\",\"hash\":\"838932ce3f839213b316cdd2f6f590b0\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"365\"},\"score\":0.2211412787437439,\"raw_similarity_score\":0.2211412787437439,\"created_at\":\"2026-12-23T01:10:03.416Z\",\"updated_at\":\"2026-12-23T01:10:03.419Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"60c62cb4-462f-47f8-b7fa-d935099de7a6\",\"memory\":\"Grape plasma test: emotional parent angle crushed the playful science angle, clicks weren't even close.\",\"hash\":\"871b680c73f55e2245b81346adc24135\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"316\"},\"score\":0.20642996488779247,\"raw_similarity_score\":0.25855815410614014,\"created_at\":\"2026-12-23T01:10:02.448Z\",\"updated_at\":\"2026-12-23T01:10:02.449Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"723aaacc-f30e-4256-9892-5869d4b53251\",\"memory\":\"The assault cover-up angle crushed the veteran sacrifice pitch—way more clicks when we led with imagined workplace trauma and silencing.\",\"hash\":\"f8e2b313f8925649800c0e3ed230ec19\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"351\"},\"score\":0.192185640335083,\"raw_similarity_score\":0.192185640335083,\"created_at\":\"2026-12-23T01:10:02.589Z\",\"updated_at\":\"2026-12-23T01:10:02.590Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"b42e53a4-a8a2-4f06-891f-4cc5e6a385a3\",\"memory\":\"Reading group: next month is on field experiments.\",\"hash\":\"0dbbb74cdc61f2c97272a53773d5e723\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.1881769895553589,\"raw_similarity_score\":0.1881769895553589,\"created_at\":\"2026-12-23T01:10:02.649Z\",\"updated_at\":\"2026-12-23T01:10:02.650Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 4,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 10,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 24,
+      "n": 10,
+      "ids": [
+       "fa78b574-c269-4336-93bb-59ddf96169ef",
+       "a5a5b2a0-7ac6-4faa-a0cb-d064570111db",
+       "c6a56681-76ed-4be7-a964-cdf4108d446e",
+       "b332d024-1289-4e4c-a253-99655cb88abb",
+       "1d3e7589-56ff-4a5c-986a-c224dfaf57ff",
+       "3cd9a1aa-a9ab-423f-86d7-eb6dbdf8a638",
+       "8159d6d4-d9bd-4d83-a606-de8beee356f3",
+       "60c62cb4-462f-47f8-b7fa-d935099de7a6",
+       "723aaacc-f30e-4256-9892-5869d4b53251",
+       "b42e53a4-a8a2-4f06-891f-4cc5e6a385a3"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "sigrun-main",
+    "args": "{\"text\":\"I predict headline 1 wins because the nerdy personal narrative with the curiosity hook about the science nerd's own pain experience beats the dry academic framing.\",\"metadata\":\"{\\\"np_test\\\": \\\"206\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"fb7d93f00bc91540aa5c1edac7df7c16\",\"agent_id\":\"sigrun-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:15:57.030279Z",
+    "client": "",
+    "conversation_id": "fb7d93f00bc91540aa5c1edac7df7c16",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4618,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 8,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"530d3b8b-8290-40d6-b6d5-6df5f65ea140\",\"memory\":\"I predict headline 1 wins because the nerdy personal narrative with the curiosity hook about the science nerd's own pain experience beats the dry academic framing.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

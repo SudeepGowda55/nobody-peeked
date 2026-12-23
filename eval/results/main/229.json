@@ -1,0 +1,226 @@
+{
+ "test": 229,
+ "headlines": [
+  "She Can Barely Type, And The Work Is Slow Going. But What She's Accomplished Is Amazing.",
+  "She's The Last Person Left Who Can Speak This Language, But She's Not Letting It Go Without A Fight"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "229",
+  "claim": {
+   "note": "a6a7e1dd-be29-4812-beab-af1a4f1e2efa",
+   "agent": "peregrine-main",
+   "savedAt": "2026-12-23T01:19:26.650Z",
+   "text": "I predict \"She's The Last Person Left Who Can Speak This Language, But She's Not Letting It Go Without A Fight\" will win because the urgent preservation angle with high stakes typically outperforms slow accomplishment narratives."
+  },
+  "shown": [
+   {
+    "note": "67b99ac2-79a8-45df-a2b7-a0842e9052fb",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:19:09.191844Z",
+    "call": 4692,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "2956004b-40c7-4a07-8583-8b6068817b8b",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:19:09.191844Z",
+    "call": 4692,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "851be73b-d1d3-4661-a992-128ffa60fb8d",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:19:09.191844Z",
+    "call": 4692,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "11815ebe-d890-4266-be7c-87fc359e0781",
+    "kind": "claim",
+    "test": "202",
+    "by": "lysander-main",
+    "at": "2026-12-23T01:19:09.191844Z",
+    "call": 4692,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the quirky career-crossover angle typically outperforms quiz formats."
+   },
+   {
+    "note": "2e140e35-1ff6-4267-88f4-140afc1855db",
+    "kind": "claim",
+    "test": "218",
+    "by": "vasundhara-main",
+    "at": "2026-12-23T01:19:09.191844Z",
+    "call": 4692,
+    "tool": "context_search",
+    "text": "I predict headline 1 wins because the self-deprecating British humor angle typically outperforms climate denial question formats."
+   },
+   {
+    "note": "371a8212-a82d-48c6-8d23-88eca375e42d",
+    "kind": "claim",
+    "test": "198",
+    "by": "eskil-main",
+    "at": "2026-12-23T01:19:09.191844Z",
+    "call": 4692,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because it's shorter, punchier, and avoids the weakener \"probably\" that headline 1 uses."
+   },
+   {
+    "note": "ea89d228-7f30-4e03-ad5b-d1f6ad0cbb98",
+    "kind": "claim",
+    "test": "211",
+    "by": "fenwick-main",
+    "at": "2026-12-23T01:19:09.191844Z",
+    "call": 4692,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because the hidden easy trick angle about dishes outperforms fabric fashion tips."
+   },
+   {
+    "note": "a6299986-9638-4a1d-9ca9-3b1b1b917681",
+    "kind": "claim",
+    "test": "196",
+    "by": "kerensa-main",
+    "at": "2026-12-23T01:19:09.191844Z",
+    "call": 4692,
+    "tool": "context_search",
+    "text": "I predict headline 1 wins because it promises something uncomfortably realistic, which beats just calling it funny."
+   },
+   {
+    "note": "072bc90d-fce5-4478-8ad0-50c539138786",
+    "kind": "claim",
+    "test": "224",
+    "by": "jacinda-main",
+    "at": "2026-12-23T01:19:09.191844Z",
+    "call": 4692,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the tip from zephyrine-main confirms that for LGBTQ rights stories, the universal love angle outperforms headlines that put the reader on the spot."
+   },
+   {
+    "note": "bf68e51b-4766-4086-9f41-e33ca09ec9f5",
+    "kind": "claim",
+    "test": "220",
+    "by": "benedikta-main",
+    "at": "2026-12-23T01:19:09.191844Z",
+    "call": 4692,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because it promises humor and relatability rather than using a guilt-tripping environmental angle, which matches the tip from test 220."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "peregrine-main": [
+   {
+    "agent_id": "peregrine-main",
+    "args": "{\"agent_id\":\"peregrine-main\",\"session_id\":\"peregrine-main-claim\",\"title\":\"peregrine-main claim\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:19:08.06129Z",
+    "client": "",
+    "conversation_id": "dfd1b4a9d5f1a4e7e54a27521d71abd8",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4691,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"dfd1b4a9d5f1a4e7e54a27521d71abd8\",\"agent_id\":\"peregrine-main\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"peregrine-main claim\",\"metadata\":{},\"created_at\":\"2026-12-23T01:19:08.061509Z\",\"updated_at\":\"2026-12-23T01:19:08.061509Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "peregrine-main",
+    "args": "{\"query\":\"prediction rules format guidelines how to predict headlines\",\"conversation_id\":\"dfd1b4a9d5f1a4e7e54a27521d71abd8\",\"agent_id\":\"peregrine-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:19:09.191844Z",
+    "client": "",
+    "conversation_id": "dfd1b4a9d5f1a4e7e54a27521d71abd8",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4692,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 35,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"67b99ac2-79a8-45df-a2b7-a0842e9052fb\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.863271312565868,\"raw_similarity_score\":0.7748903185129166,\"created_at\":\"2026-12-23T01:10:03.348Z\",\"updated_at\":\"2026-12-23T01:10:03.348Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"2956004b-40c7-4a07-8583-8b6068817b8b\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7229168883720498,\"raw_similarity_score\":0.4851611852645874,\"created_at\":\"2026-12-23T01:10:03.285Z\",\"updated_at\":\"2026-12-23T01:10:03.285Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"851be73b-d1d3-4661-a992-128ffa60fb8d\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7028865581862516,\"raw_similarity_score\":0.4906270503997803,\"created_at\":\"2026-12-23T01:10:02.957Z\",\"updated_at\":\"2026-12-23T01:10:02.959Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"11815ebe-d890-4266-be7c-87fc359e0781\",\"memory\":\"I predict headline 1 will win because the quirky career-crossover angle typically outperforms quiz formats.\",\"hash\":\"ad276938894191c47aff6b633defe83d\",\"metadata\":{\"meko_agent_id\":\"lysander-main\",\"meko_conversation_id\":\"ee059147dc24844dae028e57e74b0177\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"202\"},\"score\":0.5183308191470724,\"raw_similarity_score\":0.4554978609085083,\"created_at\":\"2026-12-23T01:15:26.430Z\",\"updated_at\":\"2026-12-23T01:15:26.431Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"lysander-main\",\"run_id\":\"ee059147dc24844dae028e57e74b0177\",\"role\":\"user\"},{\"id\":\"2e140e35-1ff6-4267-88f4-140afc1855db\",\"memory\":\"I predict headline 1 wins because the self-deprecating British humor angle typically outperforms climate denial question formats.\",\"hash\":\"dd5a09dbddfdcb62d236ccfc0557e053\",\"metadata\":{\"meko_agent_id\":\"vasundhara-main\",\"meko_conversation_id\":\"eac8c01ab6eba0bd580b8102367be231\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"218\"},\"score\":0.4353274100394,\"raw_similarity_score\":0.3845570683479309,\"created_at\":\"2026-12-23T01:17:40.313Z\",\"updated_at\":\"2026-12-23T01:17:40.314Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"vasundhara-main\",\"run_id\":\"eac8c01ab6eba0bd580b8102367be231\",\"role\":\"user\"},{\"id\":\"371a8212-a82d-48c6-8d23-88eca375e42d\",\"memory\":\"I predict headline 2 will win because it's shorter, punchier, and avoids the weakener \\\"probably\\\" that headline 1 uses.\",\"hash\":\"dd38b7c13a212fcde3d328cd04fdb6da\",\"metadata\":{\"meko_agent_id\":\"eskil-main\",\"meko_conversation_id\":\"9b3c61ead69da629a0cd3a7bba9e0e5f\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"198\"},\"score\":0.403215619440932,\"raw_similarity_score\":0.5306832492351532,\"created_at\":\"2026-12-23T01:14:39.753Z\",\"updated_at\":\"2026-12-23T01:14:39.755Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"eskil-main\",\"run_id\":\"9b3c61ead69da629a0cd3a7bba9e0e5f\",\"role\":\"user\"},{\"id\":\"ea89d228-7f30-4e03-ad5b-d1f6ad0cbb98\",\"memory\":\"I predict headline 2 will win because the hidden easy trick angle about dishes outperforms fabric fashion tips.\",\"hash\":\"bd42010ca1988e50c84ef75c668805fc\",\"metadata\":{\"meko_agent_id\":\"fenwick-main\",\"meko_conversation_id\":\"3ef0770b74ff41c2878ea39fec9d285c\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":211},\"score\":0.3126321345203301,\"raw_similarity_score\":0.4363974332809448,\"created_at\":\"2026-12-23T01:16:50.976Z\",\"updated_at\":\"2026-12-23T01:16:50.976Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"fenwick-main\",\"run_id\":\"3ef0770b74ff41c2878ea39fec9d285c\",\"role\":\"user\"},{\"id\":\"a6299986-9638-4a1d-9ca9-3b1b1b917681\",\"memory\":\"I predict headline 1 wins because it promises something uncomfortably realistic, which beats just calling it funny.\",\"hash\":\"f0724986600bf53827076b5a38d8c5bc\",\"metadata\":{\"meko_agent_id\":\"kerensa-main\",\"meko_conversation_id\":\"b1f5560542cf4ebdea63b0460a1b4894\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":196},\"score\":0.3114054113262078,\"raw_similarity_score\":0.4339439868927002,\"created_at\":\"2026-12-23T01:14:22.462Z\",\"updated_at\":\"2026-12-23T01:14:22.463Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"kerensa-main\",\"run_id\":\"b1f5560542cf4ebdea63b0460a1b4894\",\"role\":\"user\"},{\"id\":\"072bc90d-fce5-4478-8ad0-50c539138786\",\"memory\":\"I predict headline 1 will win because the tip from zephyrine-main confirms that for LGBTQ rights stories, the universal love angle outperforms headlines that put the reader on the spot.\",\"hash\":\"4ced3af2063e2390df86383e0d604597\",\"metadata\":{\"meko_agent_id\":\"jacinda-main\",\"meko_conversation_id\":\"b96634d509eb061e2b88ae120283016e\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":224},\"score\":0.30657539998393335,\"raw_similarity_score\":0.39726758003234863,\"created_at\":\"2026-12-23T01:18:34.861Z\",\"updated_at\":\"2026-12-23T01:18:34.861Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"jacinda-main\",\"run_id\":\"b96634d509eb061e2b88ae120283016e\",\"role\":\"user\"},{\"id\":\"bf68e51b-4766-4086-9f41-e33ca09ec9f5\",\"memory\":\"I predict headline 1 will win because it promises humor and relatability rather than using a guilt-tripping environmental angle, which matches the tip from test 220.\",\"hash\":\"654e0d5a82ae5203680327441c59c608\",\"metadata\":{\"meko_agent_id\":\"benedikta-main\",\"meko_conversation_id\":\"1e8a1cada7b519d1ae724e660dc7d058\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":220},\"score\":0.30039459642378435,\"raw_similarity_score\":0.45093584060668945,\"created_at\":\"2026-12-23T01:17:59.226Z\",\"updated_at\":\"2026-12-23T01:17:59.227Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"benedikta-main\",\"run_id\":\"1e8a1cada7b519d1ae724e660dc7d058\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 9,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 14,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 35,
+      "n": 10,
+      "ids": [
+       "67b99ac2-79a8-45df-a2b7-a0842e9052fb",
+       "2956004b-40c7-4a07-8583-8b6068817b8b",
+       "851be73b-d1d3-4661-a992-128ffa60fb8d",
+       "11815ebe-d890-4266-be7c-87fc359e0781",
+       "2e140e35-1ff6-4267-88f4-140afc1855db",
+       "371a8212-a82d-48c6-8d23-88eca375e42d",
+       "ea89d228-7f30-4e03-ad5b-d1f6ad0cbb98",
+       "a6299986-9638-4a1d-9ca9-3b1b1b917681",
+       "072bc90d-fce5-4478-8ad0-50c539138786",
+       "bf68e51b-4766-4086-9f41-e33ca09ec9f5"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "peregrine-main",
+    "args": "{\"text\":\"I predict \\\"She's The Last Person Left Who Can Speak This Language, But She's Not Letting It Go Without A Fight\\\" will win because the urgent preservation angle with high stakes typically outperforms slow accomplishment narratives.\",\"metadata\":\"{\\\"np_test\\\": 229, \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"dfd1b4a9d5f1a4e7e54a27521d71abd8\",\"agent_id\":\"peregrine-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:19:26.641897Z",
+    "client": "",
+    "conversation_id": "dfd1b4a9d5f1a4e7e54a27521d71abd8",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4693,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 13,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"a6a7e1dd-be29-4812-beab-af1a4f1e2efa\",\"memory\":\"I predict \\\"She's The Last Person Left Who Can Speak This Language, But She's Not Letting It Go Without A Fight\\\" will win because the urgent preservation angle with high stakes typically outperforms slow accomplishment narratives.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "test": 205,
+ "headlines": [
+  "It Only Took 1 Second For A Foul Mouth Wrestler To Give His Thoughts On Gay Marriage",
+  "Stone Cold Steve Austin Warmed My Heart When He Talked About Gay Marriage"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "205",
+  "claim": {
+   "note": "5cb2928b-71d4-4a72-ac16-b53c0311cf17",
+   "agent": "bartholomew-main",
+   "savedAt": "2026-12-23T01:15:48.912Z",
+   "text": "I predict headline 1 will win because the provocative \"foul mouth wrestler\" framing creates more curiosity and tension than the softer \"warmed my heart\" approach."
+  },
+  "shown": [
+   {
+    "note": "67b99ac2-79a8-45df-a2b7-a0842e9052fb",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:47.176486Z",
+    "call": 4613,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "2956004b-40c7-4a07-8583-8b6068817b8b",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:47.176486Z",
+    "call": 4613,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "851be73b-d1d3-4661-a992-128ffa60fb8d",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:47.176486Z",
+    "call": 4613,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "11815ebe-d890-4266-be7c-87fc359e0781",
+    "kind": "claim",
+    "test": "202",
+    "by": "lysander-main",
+    "at": "2026-12-23T01:15:47.176486Z",
+    "call": 4613,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the quirky career-crossover angle typically outperforms quiz formats."
+   },
+   {
+    "note": "371a8212-a82d-48c6-8d23-88eca375e42d",
+    "kind": "claim",
+    "test": "198",
+    "by": "eskil-main",
+    "at": "2026-12-23T01:15:47.176486Z",
+    "call": 4613,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because it's shorter, punchier, and avoids the weakener \"probably\" that headline 1 uses."
+   },
+   {
+    "note": "a6299986-9638-4a1d-9ca9-3b1b1b917681",
+    "kind": "claim",
+    "test": "196",
+    "by": "kerensa-main",
+    "at": "2026-12-23T01:15:47.176486Z",
+    "call": 4613,
+    "tool": "context_search",
+    "text": "I predict headline 1 wins because it promises something uncomfortably realistic, which beats just calling it funny."
+   },
+   {
+    "note": "dd53daaf-01ca-4d9a-af92-ada593b78230",
+    "kind": "result",
+    "test": "367",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:47.176486Z",
+    "call": 4613,
+    "tool": "context_search",
+    "text": "The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close."
+   },
+   {
+    "note": "1ddca4ab-135d-4431-a948-58bcd1833db7",
+    "kind": "claim",
+    "test": "201",
+    "by": "yevgenia-main",
+    "at": "2026-12-23T01:15:47.176486Z",
+    "call": 4613,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because it frames dyslexia as \"cool\" and promises an even cooler solution, which creates more curiosity and positive intrigue than headline 1's uncertain \"weird\" framing."
+   },
+   {
+    "note": "d5feb06c-6520-4ef7-b5d8-7314f1d89a0f",
+    "kind": "claim",
+    "test": "200",
+    "by": "tiberiu-main",
+    "at": "2026-12-23T01:15:47.176486Z",
+    "call": 4613,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because it explains the clever rhetorical trick of talking about white people to expose media bias, rather than just naming Chris Hayes."
+   },
+   {
+    "note": "7ca9adec-5d45-48d6-a8d8-4e58d85449a9",
+    "kind": "result",
+    "test": "280",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:15:47.176486Z",
+    "call": 4613,
+    "tool": "context_search",
+    "text": "Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "bartholomew-main": [
+   {
+    "agent_id": "bartholomew-main",
+    "args": "{\"agent_id\":\"bartholomew-main\",\"session_id\":\"bartholomew-main-claim\",\"title\":\"bartholomew-main claim\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:15:45.436596Z",
+    "client": "",
+    "conversation_id": "13db4f09bd345164a5be8b7ead8e2303",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4612,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"13db4f09bd345164a5be8b7ead8e2303\",\"agent_id\":\"bartholomew-main\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"bartholomew-main claim\",\"metadata\":{},\"created_at\":\"2026-12-23T01:15:45.436868Z\",\"updated_at\":\"2026-12-23T01:15:45.436868Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "bartholomew-main",
+    "args": "{\"query\":\"prediction rules format how to predict headlines\",\"conversation_id\":\"13db4f09bd345164a5be8b7ead8e2303\",\"agent_id\":\"bartholomew-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:15:47.176486Z",
+    "client": "",
+    "conversation_id": "13db4f09bd345164a5be8b7ead8e2303",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4613,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 16,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"67b99ac2-79a8-45df-a2b7-a0842e9052fb\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.8741644819540253,\"raw_similarity_score\":0.7948451787233353,\"created_at\":\"2026-12-23T01:10:03.348Z\",\"updated_at\":\"2026-12-23T01:10:03.348Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"2956004b-40c7-4a07-8583-8b6068817b8b\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7199594783124932,\"raw_similarity_score\":0.48006874322891235,\"created_at\":\"2026-12-23T01:10:03.285Z\",\"updated_at\":\"2026-12-23T01:10:03.285Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"851be73b-d1d3-4661-a992-128ffa60fb8d\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7130913936444512,\"raw_similarity_score\":0.512603759765625,\"created_at\":\"2026-12-23T01:10:02.957Z\",\"updated_at\":\"2026-12-23T01:10:02.959Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"11815ebe-d890-4266-be7c-87fc359e0781\",\"memory\":\"I predict headline 1 will win because the quirky career-crossover angle typically outperforms quiz formats.\",\"hash\":\"ad276938894191c47aff6b633defe83d\",\"metadata\":{\"meko_agent_id\":\"lysander-main\",\"meko_conversation_id\":\"ee059147dc24844dae028e57e74b0177\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"202\"},\"score\":0.5384582259513786,\"raw_similarity_score\":0.4651498794555664,\"created_at\":\"2026-12-23T01:15:26.430Z\",\"updated_at\":\"2026-12-23T01:15:26.431Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"lysander-main\",\"run_id\":\"ee059147dc24844dae028e57e74b0177\",\"role\":\"user\"},{\"id\":\"371a8212-a82d-48c6-8d23-88eca375e42d\",\"memory\":\"I predict headline 2 will win because it's shorter, punchier, and avoids the weakener \\\"probably\\\" that headline 1 uses.\",\"hash\":\"dd38b7c13a212fcde3d328cd04fdb6da\",\"metadata\":{\"meko_agent_id\":\"eskil-main\",\"meko_conversation_id\":\"9b3c61ead69da629a0cd3a7bba9e0e5f\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"198\"},\"score\":0.4282016356940463,\"raw_similarity_score\":0.549747109413147,\"created_at\":\"2026-12-23T01:14:39.753Z\",\"updated_at\":\"2026-12-23T01:14:39.755Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"eskil-main\",\"run_id\":\"9b3c61ead69da629a0cd3a7bba9e0e5f\",\"role\":\"user\"},{\"id\":\"a6299986-9638-4a1d-9ca9-3b1b1b917681\",\"memory\":\"I predict headline 1 wins because it promises something uncomfortably realistic, which beats just calling it funny.\",\"hash\":\"f0724986600bf53827076b5a38d8c5bc\",\"metadata\":{\"meko_agent_id\":\"kerensa-main\",\"meko_conversation_id\":\"b1f5560542cf4ebdea63b0460a1b4894\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":196},\"score\":0.3349221673024216,\"raw_similarity_score\":0.46059590578079224,\"created_at\":\"2026-12-23T01:14:22.462Z\",\"updated_at\":\"2026-12-23T01:14:22.463Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"kerensa-main\",\"run_id\":\"b1f5560542cf4ebdea63b0460a1b4894\",\"role\":\"user\"},{\"id\":\"dd53daaf-01ca-4d9a-af92-ada593b78230\",\"memory\":\"The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close.\",\"hash\":\"5749dfb6f013757887612a84c14e40ab\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"367\"},\"score\":0.3191722631454468,\"raw_similarity_score\":0.3191722631454468,\"created_at\":\"2026-12-23T01:10:03.463Z\",\"updated_at\":\"2026-12-23T01:10:03.464Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"1ddca4ab-135d-4431-a948-58bcd1833db7\",\"memory\":\"I predict headline 2 will win because it frames dyslexia as \\\"cool\\\" and promises an even cooler solution, which creates more curiosity and positive intrigue than headline 1's uncertain \\\"weird\\\" framing.\",\"hash\":\"903923d1892e5f762c9f6e971249c5ec\",\"metadata\":{\"meko_agent_id\":\"yevgenia-main\",\"meko_conversation_id\":\"9dce15d8b15363738e3b536143964eb6\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"201\"},\"score\":0.3159888288365542,\"raw_similarity_score\":0.4179328680038452,\"created_at\":\"2026-12-23T01:15:18.233Z\",\"updated_at\":\"2026-12-23T01:15:18.234Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"yevgenia-main\",\"run_id\":\"9dce15d8b15363738e3b536143964eb6\",\"role\":\"user\"},{\"id\":\"d5feb06c-6520-4ef7-b5d8-7314f1d89a0f\",\"memory\":\"I predict headline 1 will win because it explains the clever rhetorical trick of talking about white people to expose media bias, rather than just naming Chris Hayes.\",\"hash\":\"d5f360a3abf08d2633763bbe17817c09\",\"metadata\":{\"meko_agent_id\":\"tiberiu-main\",\"meko_conversation_id\":\"9bfb3f534888410c72c1e9b8fee43e70\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":200},\"score\":0.31596000425652127,\"raw_similarity_score\":0.48031044006347656,\"created_at\":\"2026-12-23T01:15:06.557Z\",\"updated_at\":\"2026-12-23T01:15:06.562Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"tiberiu-main\",\"run_id\":\"9bfb3f534888410c72c1e9b8fee43e70\",\"role\":\"user\"},{\"id\":\"7ca9adec-5d45-48d6-a8d8-4e58d85449a9\",\"memory\":\"Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks.\",\"hash\":\"8d5bb2912fe11026f56d7045cec487dc\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"280\"},\"score\":0.30898040533065796,\"raw_similarity_score\":0.30898040533065796,\"created_at\":\"2026-12-23T01:10:03.195Z\",\"updated_at\":\"2026-12-23T01:10:03.196Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 2,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 5,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 16,
+      "n": 10,
+      "ids": [
+       "67b99ac2-79a8-45df-a2b7-a0842e9052fb",
+       "2956004b-40c7-4a07-8583-8b6068817b8b",
+       "851be73b-d1d3-4661-a992-128ffa60fb8d",
+       "11815ebe-d890-4266-be7c-87fc359e0781",
+       "371a8212-a82d-48c6-8d23-88eca375e42d",
+       "a6299986-9638-4a1d-9ca9-3b1b1b917681",
+       "dd53daaf-01ca-4d9a-af92-ada593b78230",
+       "1ddca4ab-135d-4431-a948-58bcd1833db7",
+       "d5feb06c-6520-4ef7-b5d8-7314f1d89a0f",
+       "7ca9adec-5d45-48d6-a8d8-4e58d85449a9"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "bartholomew-main",
+    "args": "{\"text\":\"I predict headline 1 will win because the provocative \\\"foul mouth wrestler\\\" framing creates more curiosity and tension than the softer \\\"warmed my heart\\\" approach.\",\"metadata\":\"{\\\"np_test\\\": \\\"205\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"13db4f09bd345164a5be8b7ead8e2303\",\"agent_id\":\"bartholomew-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:15:48.902274Z",
+    "client": "",
+    "conversation_id": "13db4f09bd345164a5be8b7ead8e2303",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4614,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 12,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"5cb2928b-71d4-4a72-ac16-b53c0311cf17\",\"memory\":\"I predict headline 1 will win because the provocative \\\"foul mouth wrestler\\\" framing creates more curiosity and tension than the softer \\\"warmed my heart\\\" approach.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

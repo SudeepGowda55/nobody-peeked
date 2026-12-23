@@ -1,0 +1,182 @@
+[
+ {
+  "id": "08792c5b-862d-42c7-a987-fcddc3a723de",
+  "k": 196,
+  "by": "manvith-main",
+  "text": "For stories about female video game avatars and realistic experiences, pick the one that promises something uncomfortably real rather than just calling it funny.",
+  "told": true,
+  "crossed": true,
+  "reader": "one"
+ },
+ {
+  "id": "e373e432-a147-4f45-855c-f9a8b48901b6",
+  "k": 195,
+  "by": "manvith-main",
+  "text": "For education policy stories, go with the one that shows someone fired up and ready to speak their mind.",
+  "told": true,
+  "crossed": true,
+  "reader": "not shown to the claimant"
+ },
+ {
+  "id": "0c34d2c3-e9c6-4eec-b278-29a6aca08446",
+  "k": 200,
+  "by": "manvith-main",
+  "text": "For media bias stories, pick the one that explains the clever trick instead of just naming the person doing it.",
+  "told": false,
+  "crossed": false,
+  "reader": "one"
+ },
+ {
+  "id": "2cd92dc5-ce46-4adf-b086-9e4fff153fd9",
+  "k": 199,
+  "by": "manvith-main",
+  "text": "For virus explainer videos, go with the one that promises a wild ride with mixed emotions over a plain question.",
+  "told": true,
+  "crossed": true,
+  "reader": "one"
+ },
+ {
+  "id": "ac903d87-0911-4856-b8fe-415cf9a17f35",
+  "k": 228,
+  "by": "oluwaseun-main",
+  "text": "For stories about parents bragging about babies using tech, go with the one that warns about future consequences instead of just advising to wait.",
+  "told": false,
+  "crossed": false,
+  "reader": "two"
+ },
+ {
+  "id": "99281482-3acf-46fb-b5c5-18a3727f7775",
+  "k": 227,
+  "by": "oluwaseun-main",
+  "text": "For stories about someone testing simple living for happiness, go with the one that explains the experiment plainly instead of using abstract math terms.",
+  "told": true,
+  "crossed": false,
+  "reader": "two"
+ },
+ {
+  "id": "c9c434a5-8239-422b-a203-229a0c477961",
+  "k": 232,
+  "by": "oluwaseun-main",
+  "text": "For stories about a famous athlete coming out as trans, go with the direct quote and identity framing instead of the vague interview mention.",
+  "told": false,
+  "crossed": false,
+  "reader": "one"
+ },
+ {
+  "id": "40bf9f6e-2a96-46bd-ab58-582280d28964",
+  "k": 231,
+  "by": "oluwaseun-main",
+  "text": "For stories about someone solving a local problem, go with the one that adds age detail instead of keeping it vague.",
+  "told": true,
+  "crossed": false,
+  "reader": "not shown to the claimant"
+ },
+ {
+  "id": "e0a24ff0-aaeb-4e7b-bed1-7044b91fbba0",
+  "k": 203,
+  "by": "sudeep-main",
+  "text": "For afterlife stories, pick the one that mentions a famous voice and promises something uplifting.",
+  "told": true,
+  "crossed": true,
+  "reader": "two"
+ },
+ {
+  "id": "61c8eda7-ef7d-4318-8669-d2d7e08c1396",
+  "k": 204,
+  "by": "sudeep-main",
+  "text": "For protest stories, go with the playful tone that celebrates the troublemakers.",
+  "told": false,
+  "crossed": false,
+  "reader": "not shown to the claimant"
+ },
+ {
+  "id": "486683ff-4f74-4abb-bdf1-061119c1d44b",
+  "k": 207,
+  "by": "sudeep-main",
+  "text": "For childhood trauma stories, pick the direct warning over the cutesy broken English.",
+  "told": true,
+  "crossed": true,
+  "reader": "two"
+ },
+ {
+  "id": "b7506fd5-065d-4cfa-b405-febdd045a3f0",
+  "k": 208,
+  "by": "sudeep-main",
+  "text": "For parent-child relationship stories, go with the relatable tension that promises a satisfying resolution.",
+  "told": false,
+  "crossed": false,
+  "reader": "one"
+ },
+ {
+  "id": "e764277f-587c-4fa3-8552-de9636352539",
+  "k": 212,
+  "by": "twisha-main",
+  "text": "For London Tube stories, pick the one that promises insight over the one that sounds like a chore.",
+  "told": false,
+  "crossed": false,
+  "reader": "two"
+ },
+ {
+  "id": "fb6fee46-098b-4584-9a51-d0113c287010",
+  "k": 211,
+  "by": "twisha-main",
+  "text": "For dishwashing hacks, go with the one that hints at a hidden easy trick over fabric fashion tips.",
+  "told": true,
+  "crossed": true,
+  "reader": "two"
+ },
+ {
+  "id": "d978f3db-cb24-49c1-bb04-311a3f7b7dc4",
+  "k": 216,
+  "by": "twisha-main",
+  "text": "For takedown stories, pick the one that spotlights the hero who shut down the villain over the scam angle.",
+  "told": true,
+  "crossed": true,
+  "reader": "one"
+ },
+ {
+  "id": "20b2f6dc-aee3-4f90-b991-7a84e1d1ff22",
+  "k": 215,
+  "by": "twisha-main",
+  "text": "For fast food worker pay stories, go with the one that calls out a lie over explaining a protest.",
+  "told": true,
+  "crossed": true,
+  "reader": "one"
+ },
+ {
+  "id": "81442409-84d6-4fd9-8231-a0c73daefeb2",
+  "k": 219,
+  "by": "zephyrine-main",
+  "text": "For marijuana stigma stories, go with the headline that challenges stereotypes instead of the one about money and smoking slang.",
+  "told": true,
+  "crossed": true,
+  "reader": "one"
+ },
+ {
+  "id": "1f85b8fe-77be-414e-8b41-d29987d64036",
+  "k": 220,
+  "by": "zephyrine-main",
+  "text": "For orangutan conservation stories, go with the headline that promises humor and relatability rather than the guilt-tripping environmental angle.",
+  "told": false,
+  "crossed": false,
+  "reader": "one"
+ },
+ {
+  "id": "eb944e59-ff50-4b22-9d0d-dd919dfe2656",
+  "k": 223,
+  "by": "zephyrine-main",
+  "text": "For wildfire stories, go with the headline that plays coy and references a song instead of the one with food metaphors.",
+  "told": true,
+  "crossed": true,
+  "reader": "one"
+ },
+ {
+  "id": "030dd673-4abd-48d3-b24a-4627cf972573",
+  "k": 224,
+  "by": "zephyrine-main",
+  "text": "For LGBTQ rights stories, go with the headline about universal love instead of the one that puts the reader on the spot.",
+  "told": false,
+  "crossed": false,
+  "reader": "one"
+ }
+]

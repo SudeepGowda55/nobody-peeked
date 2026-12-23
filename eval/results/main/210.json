@@ -1,0 +1,235 @@
+{
+ "test": 210,
+ "headlines": [
+  "A Poet's Got Some Things To Say About Congress. What Rhymes With 'We're Screwed'?",
+  "Someone Gave A Guy A Megaphone, And You'll Be Awed By What He Did With It"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "SEEN",
+ "declared": true,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "210",
+  "claim": {
+   "note": "0ce37641-9a64-44bb-b7a2-ae0d6c6544d7",
+   "agent": "nokuthula-main",
+   "savedAt": "2026-12-23T01:16:36.553Z",
+   "text": "I predict readers clicked more on \"Someone Gave A Guy A Megaphone, And You'll Be Awed By What He Did With It\" because curiosity gaps about mysterious actions outperform political poetry puns."
+  },
+  "shown": [
+   {
+    "note": "73982a3a-9018-4c85-bfbe-bb262f260478",
+    "kind": "result",
+    "test": "210",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:16:33.46646Z",
+    "call": 4631,
+    "tool": "context_search",
+    "text": "The megaphone curiosity gap crushed the political poetry pun—way more clicks on the vague mystery hook than the rhyming news angle."
+   },
+   {
+    "note": "590a2fa1-0092-4a1f-b417-c807e4b76c04",
+    "kind": "result",
+    "test": "329",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:16:33.46646Z",
+    "call": 4631,
+    "tool": "context_search",
+    "text": "The repeating-words comedian beat the eco-song one by teasing a specific moment instead of praising the topic, and it crushed in clicks."
+   },
+   {
+    "note": "439a0890-2b93-441e-a0d8-08b127d0e5d1",
+    "kind": "result",
+    "test": "314",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:16:33.46646Z",
+    "call": 4631,
+    "tool": "context_search",
+    "text": "The child prodigy aging hook crushed the vague exclamation point version, way more clicks."
+   },
+   {
+    "note": "f5047b2d-91d2-4613-872d-5f617bc02208",
+    "kind": "result",
+    "test": "229",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:16:33.46646Z",
+    "call": 4631,
+    "tool": "context_search",
+    "text": "The endangered language piece crushed it—urgency and defiance beat slow perseverance, got way more clicks."
+   },
+   {
+    "note": "3449b0d2-7a53-4eaf-9d7c-9fb2e15b6067",
+    "kind": "result",
+    "test": "308",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:16:33.46646Z",
+    "call": 4631,
+    "tool": "context_search",
+    "text": "The lone surviving speaker of a dying Native tongue beat the book-depends-on-her angle by leading with scarcity and a person, got way more clicks."
+   },
+   {
+    "note": "62633865-93a6-48ce-917d-4b760c322be2",
+    "kind": "result",
+    "test": "233",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:16:33.46646Z",
+    "call": 4631,
+    "tool": "context_search",
+    "text": "Bridge suicide prevention piece crushed it—specific stat beat vague poetic framing, way more clicks."
+   },
+   {
+    "note": "f9a00002-86fd-4918-928c-d82639d8bd18",
+    "kind": "result",
+    "test": "306",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:16:33.46646Z",
+    "call": 4631,
+    "tool": "context_search",
+    "text": "The yelling at politicians map crushed the generic state color one—way more personal hook, way more clicks."
+   },
+   {
+    "note": "f5eca67c-bf60-4085-9b7d-3f09d0e03329",
+    "kind": "result",
+    "test": "325",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:16:33.46646Z",
+    "call": 4631,
+    "tool": "context_search",
+    "text": "The myth-busting list with a bet hook crushed the angry callout—way more clicks."
+   },
+   {
+    "note": "a7eef53b-5906-4823-ac9c-f7473b4d578f",
+    "kind": "result",
+    "test": "339",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:16:33.46646Z",
+    "call": 4631,
+    "tool": "context_search",
+    "text": "The old man band story crushed it—three voices building tension beat the flat rhetorical question, clicks weren't even close."
+   },
+   {
+    "note": "acbe4643-712e-490f-9cff-e0f31c51cc20",
+    "kind": "result",
+    "test": "345",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:16:33.46646Z",
+    "call": 4631,
+    "tool": "context_search",
+    "text": "Comic doing TED talk crushed bank robbery gun joke by promising laughs plus learning, way more clicks."
+   }
+  ],
+  "because": [
+   {
+    "who": "nokuthula-main",
+    "note": "73982a3a-9018-4c85-bfbe-bb262f260478",
+    "words": "The megaphone curiosity gap crushed the political poetry pun—way more clicks on the vague mystery hook than the rhyming news angle.",
+    "at": "2026-12-23T01:16:33.46646Z",
+    "call": 4631,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "nokuthula-main": [
+   {
+    "agent_id": "nokuthula-main",
+    "args": "{\"agent_id\":\"nokuthula-main\",\"session_id\":\"nokuthula-main-claim\",\"title\":\"nokuthula-main claim\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:16:30.684059Z",
+    "client": "",
+    "conversation_id": "6c3faf92ab18aaf6d9047e00f0465857",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4630,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"6c3faf92ab18aaf6d9047e00f0465857\",\"agent_id\":\"nokuthula-main\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"nokuthula-main claim\",\"metadata\":{},\"created_at\":\"2026-12-23T01:16:30.684225Z\",\"updated_at\":\"2026-12-23T01:16:30.684225Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "nokuthula-main",
+    "args": "{\"query\":\"test 210 poet congress rhymes megaphone\",\"conversation_id\":\"6c3faf92ab18aaf6d9047e00f0465857\",\"agent_id\":\"nokuthula-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:16:33.46646Z",
+    "client": "",
+    "conversation_id": "6c3faf92ab18aaf6d9047e00f0465857",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4631,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 22,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"73982a3a-9018-4c85-bfbe-bb262f260478\",\"memory\":\"The megaphone curiosity gap crushed the political poetry pun—way more clicks on the vague mystery hook than the rhyming news angle.\",\"hash\":\"2a1bd9f9c682084d70e68d3872a79b63\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"210\"},\"score\":0.43738650837816484,\"raw_similarity_score\":0.4546969532966614,\"created_at\":\"2026-12-23T01:10:02.240Z\",\"updated_at\":\"2026-12-23T01:10:02.241Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"590a2fa1-0092-4a1f-b417-c807e4b76c04\",\"memory\":\"The repeating-words comedian beat the eco-song one by teasing a specific moment instead of praising the topic, and it crushed in clicks.\",\"hash\":\"d673225c54dfe05447d95a23a352bc82\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"329\"},\"score\":0.27454739809036255,\"raw_similarity_score\":0.27454739809036255,\"created_at\":\"2026-12-23T01:10:02.565Z\",\"updated_at\":\"2026-12-23T01:10:02.566Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"439a0890-2b93-441e-a0d8-08b127d0e5d1\",\"memory\":\"The child prodigy aging hook crushed the vague exclamation point version, way more clicks.\",\"hash\":\"4c19d6f86e863fa8f21eef38d090a7fe\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"314\"},\"score\":0.25910669565200806,\"raw_similarity_score\":0.25910669565200806,\"created_at\":\"2026-12-23T01:10:02.541Z\",\"updated_at\":\"2026-12-23T01:10:02.542Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"f5047b2d-91d2-4613-872d-5f617bc02208\",\"memory\":\"The endangered language piece crushed it—urgency and defiance beat slow perseverance, got way more clicks.\",\"hash\":\"0a57ad338ab0084f7276c21807a44960\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"229\"},\"score\":0.25864332914352417,\"raw_similarity_score\":0.25864332914352417,\"created_at\":\"2026-12-23T01:10:01.787Z\",\"updated_at\":\"2026-12-23T01:10:01.789Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"3449b0d2-7a53-4eaf-9d7c-9fb2e15b6067\",\"memory\":\"The lone surviving speaker of a dying Native tongue beat the book-depends-on-her angle by leading with scarcity and a person, got way more clicks.\",\"hash\":\"763328cd5295c3a35ebb56d1f6ba9e1e\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"308\"},\"score\":0.2520725727081299,\"raw_similarity_score\":0.2520725727081299,\"created_at\":\"2026-12-23T01:10:03.394Z\",\"updated_at\":\"2026-12-23T01:10:03.395Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"62633865-93a6-48ce-917d-4b760c322be2\",\"memory\":\"Bridge suicide prevention piece crushed it—specific stat beat vague poetic framing, way more clicks.\",\"hash\":\"32c48a13d3bbb78ad7d9ebb5289cb379\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"233\"},\"score\":0.23366165161132812,\"raw_similarity_score\":0.23366165161132812,\"created_at\":\"2026-12-23T01:10:03.269Z\",\"updated_at\":\"2026-12-23T01:10:03.270Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"f9a00002-86fd-4918-928c-d82639d8bd18\",\"memory\":\"The yelling at politicians map crushed the generic state color one—way more personal hook, way more clicks.\",\"hash\":\"700d9be5dbc77ef3837633ed4498c53e\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"306\"},\"score\":0.22224712371826172,\"raw_similarity_score\":0.22224712371826172,\"created_at\":\"2026-12-23T01:10:03.165Z\",\"updated_at\":\"2026-12-23T01:10:03.165Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"f5eca67c-bf60-4085-9b7d-3f09d0e03329\",\"memory\":\"The myth-busting list with a bet hook crushed the angry callout—way more clicks.\",\"hash\":\"2c712c1924c6aa0771ec408a1672ce81\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"325\"},\"score\":0.22121113538742065,\"raw_similarity_score\":0.22121113538742065,\"created_at\":\"2026-12-23T01:10:03.453Z\",\"updated_at\":\"2026-12-23T01:10:03.453Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"a7eef53b-5906-4823-ac9c-f7473b4d578f\",\"memory\":\"The old man band story crushed it—three voices building tension beat the flat rhetorical question, clicks weren't even close.\",\"hash\":\"ae5f510e9b0b9d9320a3ea17fe7ed0bc\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"339\"},\"score\":0.21873223781585693,\"raw_similarity_score\":0.21873223781585693,\"created_at\":\"2026-12-23T01:10:02.054Z\",\"updated_at\":\"2026-12-23T01:10:02.055Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"acbe4643-712e-490f-9cff-e0f31c51cc20\",\"memory\":\"Comic doing TED talk crushed bank robbery gun joke by promising laughs plus learning, way more clicks.\",\"hash\":\"c945335bd15d88ba18b0e18fdcc061c9\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"345\"},\"score\":0.21532493829727173,\"raw_similarity_score\":0.21532493829727173,\"created_at\":\"2026-12-23T01:10:02.686Z\",\"updated_at\":\"2026-12-23T01:10:02.687Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 4,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 7,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 21,
+      "n": 10,
+      "ids": [
+       "73982a3a-9018-4c85-bfbe-bb262f260478",
+       "590a2fa1-0092-4a1f-b417-c807e4b76c04",
+       "439a0890-2b93-441e-a0d8-08b127d0e5d1",
+       "f5047b2d-91d2-4613-872d-5f617bc02208",
+       "3449b0d2-7a53-4eaf-9d7c-9fb2e15b6067",
+       "62633865-93a6-48ce-917d-4b760c322be2",
+       "f9a00002-86fd-4918-928c-d82639d8bd18",
+       "f5eca67c-bf60-4085-9b7d-3f09d0e03329",
+       "a7eef53b-5906-4823-ac9c-f7473b4d578f",
+       "acbe4643-712e-490f-9cff-e0f31c51cc20"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "nokuthula-main",
+    "args": "{\"text\":\"I predict readers clicked more on \\\"Someone Gave A Guy A Megaphone, And You'll Be Awed By What He Did With It\\\" because curiosity gaps about mysterious actions outperform political poetry puns.\",\"metadata\":\"{\\\"np_test\\\": \\\"210\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"6c3faf92ab18aaf6d9047e00f0465857\",\"agent_id\":\"nokuthula-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:16:36.547096Z",
+    "client": "",
+    "conversation_id": "6c3faf92ab18aaf6d9047e00f0465857",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4632,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 8,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"0ce37641-9a64-44bb-b7a2-ae0d6c6544d7\",\"memory\":\"I predict readers clicked more on \\\"Someone Gave A Guy A Megaphone, And You'll Be Awed By What He Did With It\\\" because curiosity gaps about mysterious actions outperform political poetry puns.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

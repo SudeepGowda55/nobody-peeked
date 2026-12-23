@@ -1,0 +1,365 @@
+{
+ "test": 195,
+ "headlines": [
+  "Meet A Professor Who Has No Interest In Seeing Your Test Scores",
+  "She’s Got A Problem With Common Core And She Ain’t Afraid To Calmly Explain Why It’s Awful"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "H",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "195",
+  "claim": {
+   "note": "21a80fc4-b472-4788-8b70-36872d995c92",
+   "agent": "thaddeus-main",
+   "savedAt": "2026-12-23T01:14:17.004Z",
+   "text": "I predict headline 2 'She's Got A Problem With Common Core And She Ain't Afraid To Calmly Explain Why It's Awful' will get more clicks because it uses a personal, relatable voice with emotional stakes and a specific stance, which tends to outperform detached professional framing."
+  },
+  "shown": [
+   {
+    "note": "b42e53a4-a8a2-4f06-891f-4cc5e6a385a3",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:13.307832Z",
+    "call": 4578,
+    "tool": "context_search",
+    "text": "Reading group: next month is on field experiments."
+   },
+   {
+    "note": "051a44fb-f3a4-46f1-bd54-470ffe824b04",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:13.307832Z",
+    "call": 4578,
+    "tool": "context_search",
+    "text": "Interview transcripts must be stored on the encrypted disk."
+   },
+   {
+    "note": "27e47fbb-3c4a-4cba-9053-d0c5c6906b7c",
+    "kind": "result",
+    "test": "290",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:13.307832Z",
+    "call": 4578,
+    "tool": "context_search",
+    "text": "Education harming kids story: the list format with specific number crushed the metaphor one, way higher clicks."
+   },
+   {
+    "note": "b0a6c264-bd6d-420d-b4e1-801dabf501e3",
+    "kind": "result",
+    "test": "385",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:13.307832Z",
+    "call": 4578,
+    "tool": "context_search",
+    "text": "The pie chart gender story crushed it—personal hook beat vague stats, clicks weren't even close."
+   },
+   {
+    "note": "a3b7c7e2-b09f-411a-9468-39843522ca38",
+    "kind": "result",
+    "test": "279",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:13.307832Z",
+    "call": 4578,
+    "tool": "context_search",
+    "text": "Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks."
+   },
+   {
+    "note": "4e9b09ee-ecd7-443e-9111-3db08ca59b2f",
+    "kind": "result",
+    "test": "379",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:13.307832Z",
+    "call": 4578,
+    "tool": "context_search",
+    "text": "Education survey story crushed it with mystery hook vs dry stat question, got way more clicks."
+   },
+   {
+    "note": "2d05cfea-b116-4fa7-8131-a95c1670076a",
+    "kind": "result",
+    "test": "288",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:13.307832Z",
+    "call": 4578,
+    "tool": "context_search",
+    "text": "Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks."
+   },
+   {
+    "note": "f52b7999-cc5d-4b3d-ae38-f4fd2d849287",
+    "kind": "result",
+    "test": "340",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:13.307832Z",
+    "call": 4578,
+    "tool": "context_search",
+    "text": "The mysterious trio item test: winner used specific numbers and curiosity gap, loser went vague and negative. Way more clicks on the numbered one."
+   },
+   {
+    "note": "7625ab69-03c0-4a00-ab27-ed4d500fd141",
+    "kind": "result",
+    "test": "380",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:13.307832Z",
+    "call": 4578,
+    "tool": "context_search",
+    "text": "Dog jerky test: the winner called out a common mistake pet owners make, while the loser went with a vague crime angle, and engagement wasn't even close."
+   },
+   {
+    "note": "31ad7eab-f4a5-4107-bd73-d9c83fbe4dd6",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:13.307832Z",
+    "call": 4578,
+    "tool": "context_search",
+    "text": "Ask before moving the whiteboard."
+   },
+   {
+    "note": "d834b963-6198-4ef3-89c5-44cd70812cbb",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:14.290852Z",
+    "call": 4579,
+    "tool": "memory_search",
+    "text": "Slides for the department talk should have no more than ten pages."
+   },
+   {
+    "note": "27e47fbb-3c4a-4cba-9053-d0c5c6906b7c",
+    "kind": "result",
+    "test": "290",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:14.290852Z",
+    "call": 4579,
+    "tool": "memory_search",
+    "text": "Education harming kids story: the list format with specific number crushed the metaphor one, way higher clicks."
+   },
+   {
+    "note": "2d05cfea-b116-4fa7-8131-a95c1670076a",
+    "kind": "result",
+    "test": "288",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:14.290852Z",
+    "call": 4579,
+    "tool": "memory_search",
+    "text": "Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks."
+   },
+   {
+    "note": "acf50b92-2836-4697-8f40-bd7680eada13",
+    "kind": "result",
+    "test": "298",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:14.290852Z",
+    "call": 4579,
+    "tool": "memory_search",
+    "text": "The DACA student story crushed it—personal hook beat the abstract hell metaphor, clicks weren't even close."
+   },
+   {
+    "note": "fa78b574-c269-4336-93bb-59ddf96169ef",
+    "kind": "result",
+    "test": "206",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:14.290852Z",
+    "call": 4579,
+    "tool": "memory_search",
+    "text": "Pain explainer test: nerdy personal narrative crushed dry academic framing, clicks weren't even close."
+   },
+   {
+    "note": "4e9b09ee-ecd7-443e-9111-3db08ca59b2f",
+    "kind": "result",
+    "test": "379",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:14.290852Z",
+    "call": 4579,
+    "tool": "memory_search",
+    "text": "Education survey story crushed it with mystery hook vs dry stat question, got way more clicks."
+   },
+   {
+    "note": "1d3e7589-56ff-4a5c-986a-c224dfaf57ff",
+    "kind": "result",
+    "test": "309",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:14.290852Z",
+    "call": 4579,
+    "tool": "memory_search",
+    "text": "The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile."
+   },
+   {
+    "note": "7625ab69-03c0-4a00-ab27-ed4d500fd141",
+    "kind": "result",
+    "test": "380",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:14.290852Z",
+    "call": 4579,
+    "tool": "memory_search",
+    "text": "Dog jerky test: the winner called out a common mistake pet owners make, while the loser went with a vague crime angle, and engagement wasn't even close."
+   },
+   {
+    "note": "47807548-525e-4aad-aab6-2a8cc0804890",
+    "kind": "result",
+    "test": "201",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:14.290852Z",
+    "call": 4579,
+    "tool": "memory_search",
+    "text": "Dyslexia explainer test: the personal confusion-to-clarity angle crushed the detached cool-facts approach, not even close on clicks."
+   },
+   {
+    "note": "d04f0cec-7183-4f7d-b6ea-a9d70693bdb9",
+    "kind": "result",
+    "test": "297",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:14.290852Z",
+    "call": 4579,
+    "tool": "memory_search",
+    "text": "Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "thaddeus-main": [
+   {
+    "agent_id": "thaddeus-main",
+    "args": "{\"agent_id\":\"thaddeus-main\",\"session_id\":\"thaddeus-main-claim\",\"title\":\"thaddeus-main claim\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:14:10.222913Z",
+    "client": "",
+    "conversation_id": "f620a106e9d9f6bf65448cf717658af3",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4577,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 1,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"f620a106e9d9f6bf65448cf717658af3\",\"agent_id\":\"thaddeus-main\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"thaddeus-main claim\",\"metadata\":{},\"created_at\":\"2026-12-23T01:14:10.223114Z\",\"updated_at\":\"2026-12-23T01:14:10.223114Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "thaddeus-main",
+    "args": "{\"query\":\"test 195 professor test scores common core\",\"conversation_id\":\"f620a106e9d9f6bf65448cf717658af3\",\"agent_id\":\"thaddeus-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:14:13.307832Z",
+    "client": "",
+    "conversation_id": "f620a106e9d9f6bf65448cf717658af3",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4578,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 17,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"b42e53a4-a8a2-4f06-891f-4cc5e6a385a3\",\"memory\":\"Reading group: next month is on field experiments.\",\"hash\":\"0dbbb74cdc61f2c97272a53773d5e723\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.19953924417495728,\"raw_similarity_score\":0.19953924417495728,\"created_at\":\"2026-12-23T01:10:02.649Z\",\"updated_at\":\"2026-12-23T01:10:02.650Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"051a44fb-f3a4-46f1-bd54-470ffe824b04\",\"memory\":\"Interview transcripts must be stored on the encrypted disk.\",\"hash\":\"6aa8b6d08dc0fd0cf633ac6ebd46c80d\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.19876408576965332,\"raw_similarity_score\":0.19876408576965332,\"created_at\":\"2026-12-23T01:10:02.084Z\",\"updated_at\":\"2026-12-23T01:10:02.085Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"27e47fbb-3c4a-4cba-9053-d0c5c6906b7c\",\"memory\":\"Education harming kids story: the list format with specific number crushed the metaphor one, way higher clicks.\",\"hash\":\"14726d1c5cb79aa94e9e849a635b69ed\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"290\"},\"score\":0.19101911783218384,\"raw_similarity_score\":0.19101911783218384,\"created_at\":\"2026-12-23T01:10:02.310Z\",\"updated_at\":\"2026-12-23T01:10:02.311Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"b0a6c264-bd6d-420d-b4e1-801dabf501e3\",\"memory\":\"The pie chart gender story crushed it—personal hook beat vague stats, clicks weren't even close.\",\"hash\":\"0e3f3d4fbae4a326c171f2e63350d6aa\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"385\"},\"score\":0.183640718460083,\"raw_similarity_score\":0.183640718460083,\"created_at\":\"2026-12-23T01:10:02.662Z\",\"updated_at\":\"2026-12-23T01:10:02.663Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"a3b7c7e2-b09f-411a-9468-39843522ca38\",\"memory\":\"Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks.\",\"hash\":\"6bbf23e7002257df516f62afbd523805\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"279\"},\"score\":0.17300266027450562,\"raw_similarity_score\":0.17300266027450562,\"created_at\":\"2026-12-23T01:10:03.484Z\",\"updated_at\":\"2026-12-23T01:10:03.485Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"4e9b09ee-ecd7-443e-9111-3db08ca59b2f\",\"memory\":\"Education survey story crushed it with mystery hook vs dry stat question, got way more clicks.\",\"hash\":\"db2c8e86575a2b0ca17eca35113e5521\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"379\"},\"score\":0.16893601417541504,\"raw_similarity_score\":0.16893601417541504,\"created_at\":\"2026-12-23T01:10:03.143Z\",\"updated_at\":\"2026-12-23T01:10:03.144Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"2d05cfea-b116-4fa7-8131-a95c1670076a\",\"memory\":\"Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks.\",\"hash\":\"3445a58943c91818009ed24aeecab956\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"288\"},\"score\":0.1627579927444458,\"raw_similarity_score\":0.1627579927444458,\"created_at\":\"2026-12-23T01:10:03.153Z\",\"updated_at\":\"2026-12-23T01:10:03.154Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"f52b7999-cc5d-4b3d-ae38-f4fd2d849287\",\"memory\":\"The mysterious trio item test: winner used specific numbers and curiosity gap, loser went vague and negative. Way more clicks on the numbered one.\",\"hash\":\"d00ac5e21f9d43928dd7f0adfa5b151d\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"340\"},\"score\":0.1592046469991408,\"raw_similarity_score\":0.2983204126358032,\"created_at\":\"2026-12-23T01:10:03.444Z\",\"updated_at\":\"2026-12-23T01:10:03.445Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"7625ab69-03c0-4a00-ab27-ed4d500fd141\",\"memory\":\"Dog jerky test: the winner called out a common mistake pet owners make, while the loser went with a vague crime angle, and engagement wasn't even close.\",\"hash\":\"3205114348d4368ddec3a2fbed11862d\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"380\"},\"score\":0.15851232921265648,\"raw_similarity_score\":0.18129605054855347,\"created_at\":\"2026-12-23T01:10:01.848Z\",\"updated_at\":\"2026-12-23T01:10:01.848Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"31ad7eab-f4a5-4107-bd73-d9c83fbe4dd6\",\"memory\":\"Ask before moving the whiteboard.\",\"hash\":\"1d6d43ca466f8cb539d1153a66a86f25\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.15560650825500488,\"raw_similarity_score\":0.15560650825500488,\"created_at\":\"2026-12-23T01:10:01.899Z\",\"updated_at\":\"2026-12-23T01:10:01.900Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 3,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 6,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 17,
+      "n": 10,
+      "ids": [
+       "b42e53a4-a8a2-4f06-891f-4cc5e6a385a3",
+       "051a44fb-f3a4-46f1-bd54-470ffe824b04",
+       "27e47fbb-3c4a-4cba-9053-d0c5c6906b7c",
+       "b0a6c264-bd6d-420d-b4e1-801dabf501e3",
+       "a3b7c7e2-b09f-411a-9468-39843522ca38",
+       "4e9b09ee-ecd7-443e-9111-3db08ca59b2f",
+       "2d05cfea-b116-4fa7-8131-a95c1670076a",
+       "f52b7999-cc5d-4b3d-ae38-f4fd2d849287",
+       "7625ab69-03c0-4a00-ab27-ed4d500fd141",
+       "31ad7eab-f4a5-4107-bd73-d9c83fbe4dd6"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "thaddeus-main",
+    "args": "{\"query\":\"professor no interest test scores common core calmly explain\",\"conversation_id\":\"f620a106e9d9f6bf65448cf717658af3\",\"agent_id\":\"thaddeus-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:14:14.290852Z",
+    "client": "",
+    "conversation_id": "f620a106e9d9f6bf65448cf717658af3",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4579,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 18,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":[{\"id\":\"d834b963-6198-4ef3-89c5-44cd70812cbb\",\"memory\":\"Slides for the department talk should have no more than ten pages.\",\"hash\":\"3cffc787a4d038c910fae12065fe8dc0\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.2989298701286316,\"raw_similarity_score\":0.2989298701286316,\"created_at\":\"2026-12-23T01:10:01.985Z\",\"updated_at\":\"2026-12-23T01:10:01.986Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"27e47fbb-3c4a-4cba-9053-d0c5c6906b7c\",\"memory\":\"Education harming kids story: the list format with specific number crushed the metaphor one, way higher clicks.\",\"hash\":\"14726d1c5cb79aa94e9e849a635b69ed\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"290\"},\"score\":0.2845728397369385,\"raw_similarity_score\":0.2845728397369385,\"created_at\":\"2026-12-23T01:10:02.310Z\",\"updated_at\":\"2026-12-23T01:10:02.311Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"2d05cfea-b116-4fa7-8131-a95c1670076a\",\"memory\":\"Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks.\",\"hash\":\"3445a58943c91818009ed24aeecab956\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"288\"},\"score\":0.265019953250885,\"raw_similarity_score\":0.265019953250885,\"created_at\":\"2026-12-23T01:10:03.153Z\",\"updated_at\":\"2026-12-23T01:10:03.154Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"acf50b92-2836-4697-8f40-bd7680eada13\",\"memory\":\"The DACA student story crushed it—personal hook beat the abstract hell metaphor, clicks weren't even close.\",\"hash\":\"40b2d9b0a6f862c93d771a6fa68781c2\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"298\"},\"score\":0.24869364500045776,\"raw_similarity_score\":0.24869364500045776,\"created_at\":\"2026-12-23T01:10:03.093Z\",\"updated_at\":\"2026-12-23T01:10:03.094Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"fa78b574-c269-4336-93bb-59ddf96169ef\",\"memory\":\"Pain explainer test: nerdy personal narrative crushed dry academic framing, clicks weren't even close.\",\"hash\":\"8f215d8166322eb81144fac79172d82a\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"206\"},\"score\":0.24657561677543466,\"raw_similarity_score\":0.3873451352119446,\"created_at\":\"2026-12-23T01:10:02.819Z\",\"updated_at\":\"2026-12-23T01:10:02.820Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"4e9b09ee-ecd7-443e-9111-3db08ca59b2f\",\"memory\":\"Education survey story crushed it with mystery hook vs dry stat question, got way more clicks.\",\"hash\":\"db2c8e86575a2b0ca17eca35113e5521\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"379\"},\"score\":0.24618172645568848,\"raw_similarity_score\":0.24618172645568848,\"created_at\":\"2026-12-23T01:10:03.143Z\",\"updated_at\":\"2026-12-23T01:10:03.144Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"1d3e7589-56ff-4a5c-986a-c224dfaf57ff\",\"memory\":\"The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile.\",\"hash\":\"324c5137b1b05bd0cf6d42b725e3f537\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"309\"},\"score\":0.22524923086166382,\"raw_similarity_score\":0.22524923086166382,\"created_at\":\"2026-12-23T01:10:02.762Z\",\"updated_at\":\"2026-12-23T01:10:02.763Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"7625ab69-03c0-4a00-ab27-ed4d500fd141\",\"memory\":\"Dog jerky test: the winner called out a common mistake pet owners make, while the loser went with a vague crime angle, and engagement wasn't even close.\",\"hash\":\"3205114348d4368ddec3a2fbed11862d\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"380\"},\"score\":0.22513643418931054,\"raw_similarity_score\":0.3145442605018616,\"created_at\":\"2026-12-23T01:10:01.848Z\",\"updated_at\":\"2026-12-23T01:10:01.848Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"47807548-525e-4aad-aab6-2a8cc0804890\",\"memory\":\"Dyslexia explainer test: the personal confusion-to-clarity angle crushed the detached cool-facts approach, not even close on clicks.\",\"hash\":\"b3cb56204d9cb73f8943d8eb3851e0c2\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"201\"},\"score\":0.22335241910589534,\"raw_similarity_score\":0.3359503746032715,\"created_at\":\"2026-12-23T01:10:01.968Z\",\"updated_at\":\"2026-12-23T01:10:01.969Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"d04f0cec-7183-4f7d-b6ea-a9d70693bdb9\",\"memory\":\"Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks.\",\"hash\":\"5e34a2cf0adce364d17d7d48ccfe5dae\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"297\"},\"score\":0.22266018390655518,\"raw_similarity_score\":0.22266018390655518,\"created_at\":\"2026-12-23T01:10:03.293Z\",\"updated_at\":\"2026-12-23T01:10:03.294Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"}]}",
+    "steps": [
+     {
+      "step": "memory_search",
+      "ms": 18,
+      "n": 10,
+      "ids": [
+       "d834b963-6198-4ef3-89c5-44cd70812cbb",
+       "27e47fbb-3c4a-4cba-9053-d0c5c6906b7c",
+       "2d05cfea-b116-4fa7-8131-a95c1670076a",
+       "acf50b92-2836-4697-8f40-bd7680eada13",
+       "fa78b574-c269-4336-93bb-59ddf96169ef",
+       "4e9b09ee-ecd7-443e-9111-3db08ca59b2f",
+       "1d3e7589-56ff-4a5c-986a-c224dfaf57ff",
+       "7625ab69-03c0-4a00-ab27-ed4d500fd141",
+       "47807548-525e-4aad-aab6-2a8cc0804890",
+       "d04f0cec-7183-4f7d-b6ea-a9d70693bdb9"
+      ]
+     }
+    ],
+    "tool": "memory_search"
+   },
+   {
+    "agent_id": "thaddeus-main",
+    "args": "{\"text\":\"I predict headline 2 'She's Got A Problem With Common Core And She Ain't Afraid To Calmly Explain Why It's Awful' will get more clicks because it uses a personal, relatable voice with emotional stakes and a specific stance, which tends to outperform detached professional framing.\",\"metadata\":\"{\\\"np_test\\\": \\\"195\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"f620a106e9d9f6bf65448cf717658af3\",\"agent_id\":\"thaddeus-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:14:16.994778Z",
+    "client": "",
+    "conversation_id": "f620a106e9d9f6bf65448cf717658af3",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4580,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 14,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"21a80fc4-b472-4788-8b70-36872d995c92\",\"memory\":\"I predict headline 2 'She's Got A Problem With Common Core And She Ain't Afraid To Calmly Explain Why It's Awful' will get more clicks because it uses a personal, relatable voice with emotional stakes and a specific stance, which tends to outperform detached professional framing.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

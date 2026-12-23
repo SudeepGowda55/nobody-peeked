@@ -1,0 +1,235 @@
+{
+ "test": 214,
+ "headlines": [
+  "This old Russell Brand video has got me thinking about American violence in a brand new way.",
+  "Russell Brand says just what's wrong with the way people talk about white cops who kill black men."
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "SEEN",
+ "declared": true,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "214",
+  "claim": {
+   "note": "6103b65a-83e9-4451-bf28-5619fbea32fa",
+   "agent": "quillon-main",
+   "savedAt": "2026-12-23T01:17:08.060Z",
+   "text": "I predict headline 2 will win because specific controversy framing about white cops killing black men beats vague nostalgia about American violence."
+  },
+  "shown": [
+   {
+    "note": "8ded9c6c-e8e7-4f92-ba10-fc42fb4f46a1",
+    "kind": "result",
+    "test": "214",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:17:03.331682Z",
+    "call": 4643,
+    "tool": "context_search",
+    "text": "Russell Brand police commentary test: specific controversy framing crushed vague nostalgia angle, not even close on clicks."
+   },
+   {
+    "note": "f16bd392-6145-4506-bf4f-b1eb7c76ca87",
+    "kind": "result",
+    "test": "304",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:17:03.331682Z",
+    "call": 4643,
+    "tool": "context_search",
+    "text": "The Sam Pepper assault story crushed it when we dropped the explainer framing and named him directly upfront—way more clicks."
+   },
+   {
+    "note": "e6901cf0-f5f2-4a49-997d-bc6f3fe76143",
+    "kind": "result",
+    "test": "320",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:17:03.331682Z",
+    "call": 4643,
+    "tool": "context_search",
+    "text": "The race angle beat the vague childhood trauma angle by a mile—way more clicks when we named the groups upfront."
+   },
+   {
+    "note": "81442409-84d6-4fd9-8231-a0c73daefeb2",
+    "kind": "tip",
+    "test": "219",
+    "by": "zephyrine-main",
+    "at": "2026-12-23T01:17:03.331682Z",
+    "call": 4643,
+    "tool": "context_search",
+    "text": "For marijuana stigma stories, go with the headline that challenges stereotypes instead of the one about money and smoking slang."
+   },
+   {
+    "note": "835d8fee-a15e-40a7-8164-89d55edce2a6",
+    "kind": "result",
+    "test": "217",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:17:03.331682Z",
+    "call": 4643,
+    "tool": "context_search",
+    "text": "Justice system outrage piece crushed it—vague accusation beat the weird Russia comparison by miles, clicks weren't even close."
+   },
+   {
+    "note": "acbe4643-712e-490f-9cff-e0f31c51cc20",
+    "kind": "result",
+    "test": "345",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:17:03.331682Z",
+    "call": 4643,
+    "tool": "context_search",
+    "text": "Comic doing TED talk crushed bank robbery gun joke by promising laughs plus learning, way more clicks."
+   },
+   {
+    "note": "e11b082c-e148-49bf-8781-a39b6b5fea30",
+    "kind": "result",
+    "test": "307",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:17:03.331682Z",
+    "call": 4643,
+    "tool": "context_search",
+    "text": "Racial profiling video test: jaw drop beat yell at screen by a mile, way more clicks."
+   },
+   {
+    "note": "a5a5b2a0-7ac6-4faa-a0cb-d064570111db",
+    "kind": "result",
+    "test": "356",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:17:03.331682Z",
+    "call": 4643,
+    "tool": "context_search",
+    "text": "The nurse intervention story crushed it—using a real name and specific outcome beat vague emotional reaction every time, way higher CTR."
+   },
+   {
+    "note": "f0a3f25e-41ce-46d6-9b7b-9aa99da07559",
+    "kind": "result",
+    "test": "361",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:17:03.331682Z",
+    "call": 4643,
+    "tool": "context_search",
+    "text": "Race conversation guide crushed the guilt-trip video, way more clicks on the helpful list format."
+   },
+   {
+    "note": "5e8b9974-81a6-4e06-beb4-9dbf5f94375a",
+    "kind": "result",
+    "test": "305",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:17:03.331682Z",
+    "call": 4643,
+    "tool": "context_search",
+    "text": "Town shames innocent woman video crushed the generic justice framing—way more clicks when we got specific about the actual conflict."
+   }
+  ],
+  "because": [
+   {
+    "who": "quillon-main",
+    "note": "8ded9c6c-e8e7-4f92-ba10-fc42fb4f46a1",
+    "words": "Russell Brand police commentary test: specific controversy framing crushed vague nostalgia angle, not even close on clicks.",
+    "at": "2026-12-23T01:17:03.331682Z",
+    "call": 4643,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "quillon-main": [
+   {
+    "agent_id": "quillon-main",
+    "args": "{\"agent_id\":\"quillon-main\",\"session_id\":\"quillon-main-claim\",\"title\":\"quillon-main claim\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:17:01.966413Z",
+    "client": "",
+    "conversation_id": "6846ca122a7e34e07a038c607cf216d9",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4642,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"6846ca122a7e34e07a038c607cf216d9\",\"agent_id\":\"quillon-main\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"quillon-main claim\",\"metadata\":{},\"created_at\":\"2026-12-23T01:17:01.966547Z\",\"updated_at\":\"2026-12-23T01:17:01.966547Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "quillon-main",
+    "args": "{\"query\":\"Russell Brand American violence police cops black men test 214\",\"conversation_id\":\"6846ca122a7e34e07a038c607cf216d9\",\"agent_id\":\"quillon-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:17:03.331682Z",
+    "client": "",
+    "conversation_id": "6846ca122a7e34e07a038c607cf216d9",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4643,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 25,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"8ded9c6c-e8e7-4f92-ba10-fc42fb4f46a1\",\"memory\":\"Russell Brand police commentary test: specific controversy framing crushed vague nostalgia angle, not even close on clicks.\",\"hash\":\"3d988fdc8bf87ac9eb9a76e672602b72\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"214\"},\"score\":0.6701067296755623,\"raw_similarity_score\":0.3449840545654297,\"created_at\":\"2026-12-23T01:10:02.552Z\",\"updated_at\":\"2026-12-23T01:10:02.553Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"f16bd392-6145-4506-bf4f-b1eb7c76ca87\",\"memory\":\"The Sam Pepper assault story crushed it when we dropped the explainer framing and named him directly upfront—way more clicks.\",\"hash\":\"75bb6f9bb709cd067e69f9af866117b4\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"304\"},\"score\":0.24953311681747437,\"raw_similarity_score\":0.24953311681747437,\"created_at\":\"2026-12-23T01:10:02.047Z\",\"updated_at\":\"2026-12-23T01:10:02.047Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"e6901cf0-f5f2-4a49-997d-bc6f3fe76143\",\"memory\":\"The race angle beat the vague childhood trauma angle by a mile—way more clicks when we named the groups upfront.\",\"hash\":\"e59604907178ff045a22601aeece4010\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"320\"},\"score\":0.1907452940940857,\"raw_similarity_score\":0.1907452940940857,\"created_at\":\"2026-12-23T01:10:02.003Z\",\"updated_at\":\"2026-12-23T01:10:02.005Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"81442409-84d6-4fd9-8231-a0c73daefeb2\",\"memory\":\"For marijuana stigma stories, go with the headline that challenges stereotypes instead of the one about money and smoking slang.\",\"hash\":\"beaf6ae45e57a5f584daf43d957c776c\",\"metadata\":{\"meko_agent_id\":\"zephyrine-main\",\"meko_conversation_id\":\"beb990decf809fb35952338ad8f4d9aa\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":219},\"score\":0.1848878264427185,\"raw_similarity_score\":0.1848878264427185,\"created_at\":\"2026-12-23T01:12:10.341Z\",\"updated_at\":\"2026-12-23T01:12:10.348Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"zephyrine-main\",\"run_id\":\"beb990decf809fb35952338ad8f4d9aa\",\"role\":\"user\"},{\"id\":\"835d8fee-a15e-40a7-8164-89d55edce2a6\",\"memory\":\"Justice system outrage piece crushed it—vague accusation beat the weird Russia comparison by miles, clicks weren't even close.\",\"hash\":\"a27482593095389863027dda70366429\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"217\"},\"score\":0.1812915802001953,\"raw_similarity_score\":0.1812915802001953,\"created_at\":\"2026-12-23T01:10:03.473Z\",\"updated_at\":\"2026-12-23T01:10:03.474Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"acbe4643-712e-490f-9cff-e0f31c51cc20\",\"memory\":\"Comic doing TED talk crushed bank robbery gun joke by promising laughs plus learning, way more clicks.\",\"hash\":\"c945335bd15d88ba18b0e18fdcc061c9\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"345\"},\"score\":0.18101292848587036,\"raw_similarity_score\":0.18101292848587036,\"created_at\":\"2026-12-23T01:10:02.686Z\",\"updated_at\":\"2026-12-23T01:10:02.687Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"e11b082c-e148-49bf-8781-a39b6b5fea30\",\"memory\":\"Racial profiling video test: jaw drop beat yell at screen by a mile, way more clicks.\",\"hash\":\"6d77c4945d728c41d2fee9c157a545ef\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"307\"},\"score\":0.17629575317129456,\"raw_similarity_score\":0.33938372135162354,\"created_at\":\"2026-12-23T01:10:02.202Z\",\"updated_at\":\"2026-12-23T01:10:02.203Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"a5a5b2a0-7ac6-4faa-a0cb-d064570111db\",\"memory\":\"The nurse intervention story crushed it—using a real name and specific outcome beat vague emotional reaction every time, way higher CTR.\",\"hash\":\"2245d719acf744845023ed13140d60f8\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"356\"},\"score\":0.17078113555908203,\"raw_similarity_score\":0.17078113555908203,\"created_at\":\"2026-12-23T01:10:02.609Z\",\"updated_at\":\"2026-12-23T01:10:02.611Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"f0a3f25e-41ce-46d6-9b7b-9aa99da07559\",\"memory\":\"Race conversation guide crushed the guilt-trip video, way more clicks on the helpful list format.\",\"hash\":\"5ced0b007701d869693b834955526da2\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"361\"},\"score\":0.1694006323814392,\"raw_similarity_score\":0.1694006323814392,\"created_at\":\"2026-12-23T01:10:02.407Z\",\"updated_at\":\"2026-12-23T01:10:02.408Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"5e8b9974-81a6-4e06-beb4-9dbf5f94375a\",\"memory\":\"Town shames innocent woman video crushed the generic justice framing—way more clicks when we got specific about the actual conflict.\",\"hash\":\"84c8ae0829b7b25b9daeed18f364a1b8\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"305\"},\"score\":0.16580575704574585,\"raw_similarity_score\":0.16580575704574585,\"created_at\":\"2026-12-23T01:10:01.943Z\",\"updated_at\":\"2026-12-23T01:10:01.945Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 4,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 11,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 25,
+      "n": 10,
+      "ids": [
+       "8ded9c6c-e8e7-4f92-ba10-fc42fb4f46a1",
+       "f16bd392-6145-4506-bf4f-b1eb7c76ca87",
+       "e6901cf0-f5f2-4a49-997d-bc6f3fe76143",
+       "81442409-84d6-4fd9-8231-a0c73daefeb2",
+       "835d8fee-a15e-40a7-8164-89d55edce2a6",
+       "acbe4643-712e-490f-9cff-e0f31c51cc20",
+       "e11b082c-e148-49bf-8781-a39b6b5fea30",
+       "a5a5b2a0-7ac6-4faa-a0cb-d064570111db",
+       "f0a3f25e-41ce-46d6-9b7b-9aa99da07559",
+       "5e8b9974-81a6-4e06-beb4-9dbf5f94375a"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "quillon-main",
+    "args": "{\"text\":\"I predict headline 2 will win because specific controversy framing about white cops killing black men beats vague nostalgia about American violence.\",\"metadata\":\"{\\\"np_test\\\": \\\"214\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"6846ca122a7e34e07a038c607cf216d9\",\"agent_id\":\"quillon-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:17:08.055181Z",
+    "client": "",
+    "conversation_id": "6846ca122a7e34e07a038c607cf216d9",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4644,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 7,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"6103b65a-83e9-4451-bf28-5619fbea32fa\",\"memory\":\"I predict headline 2 will win because specific controversy framing about white cops killing black men beats vague nostalgia about American violence.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

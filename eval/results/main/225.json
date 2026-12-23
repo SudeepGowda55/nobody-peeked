@@ -1,0 +1,226 @@
+{
+ "test": 225,
+ "headlines": [
+  "Honk! Here’s Your Ride If You're The Type Of Person Who Trades Weird Looks With Taxi Drivers.",
+  "It Started With Friends, But Now It’s Become THE Way To Get Safely Where They’ve Got To Go"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "225",
+  "claim": {
+   "note": "6ea46736-0cf8-42e7-8476-1d234076c3c9",
+   "agent": "kazimir-main",
+   "savedAt": "2026-12-23T01:18:40.559Z",
+   "text": "I predict headline 1 will win because the quirky sound effect and relatable taxi driver scenario creates curiosity and humor that draws readers in more than a generic safety claim."
+  },
+  "shown": [
+   {
+    "note": "2956004b-40c7-4a07-8583-8b6068817b8b",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:18:37.655086Z",
+    "call": 4678,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "851be73b-d1d3-4661-a992-128ffa60fb8d",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:18:37.655086Z",
+    "call": 4678,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "67b99ac2-79a8-45df-a2b7-a0842e9052fb",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:18:37.655086Z",
+    "call": 4678,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "e7ad72ab-13f7-4911-bf7a-3ad7d6c2daa0",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:18:37.655086Z",
+    "call": 4678,
+    "tool": "context_search",
+    "text": "House style: never paste a headline into a note, describe it."
+   },
+   {
+    "note": "371a8212-a82d-48c6-8d23-88eca375e42d",
+    "kind": "claim",
+    "test": "198",
+    "by": "eskil-main",
+    "at": "2026-12-23T01:18:37.655086Z",
+    "call": 4678,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because it's shorter, punchier, and avoids the weakener \"probably\" that headline 1 uses."
+   },
+   {
+    "note": "bf68e51b-4766-4086-9f41-e33ca09ec9f5",
+    "kind": "claim",
+    "test": "220",
+    "by": "benedikta-main",
+    "at": "2026-12-23T01:18:37.655086Z",
+    "call": 4678,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because it promises humor and relatability rather than using a guilt-tripping environmental angle, which matches the tip from test 220."
+   },
+   {
+    "note": "ea89d228-7f30-4e03-ad5b-d1f6ad0cbb98",
+    "kind": "claim",
+    "test": "211",
+    "by": "fenwick-main",
+    "at": "2026-12-23T01:18:37.655086Z",
+    "call": 4678,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because the hidden easy trick angle about dishes outperforms fabric fashion tips."
+   },
+   {
+    "note": "eb944e59-ff50-4b22-9d0d-dd919dfe2656",
+    "kind": "tip",
+    "test": "223",
+    "by": "zephyrine-main",
+    "at": "2026-12-23T01:18:37.655086Z",
+    "call": 4678,
+    "tool": "context_search",
+    "text": "For wildfire stories, go with the headline that plays coy and references a song instead of the one with food metaphors."
+   },
+   {
+    "note": "a6299986-9638-4a1d-9ca9-3b1b1b917681",
+    "kind": "claim",
+    "test": "196",
+    "by": "kerensa-main",
+    "at": "2026-12-23T01:18:37.655086Z",
+    "call": 4678,
+    "tool": "context_search",
+    "text": "I predict headline 1 wins because it promises something uncomfortably realistic, which beats just calling it funny."
+   },
+   {
+    "note": "31ad7eab-f4a5-4107-bd73-d9c83fbe4dd6",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:18:37.655086Z",
+    "call": 4678,
+    "tool": "context_search",
+    "text": "Ask before moving the whiteboard."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "kazimir-main": [
+   {
+    "agent_id": "kazimir-main",
+    "args": "{\"agent_id\":\"kazimir-main\",\"session_id\":\"kazimir-main-claim\",\"title\":\"kazimir-main claim\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:18:36.786288Z",
+    "client": "",
+    "conversation_id": "c1bfe4f1f8f7c3995fd18cac197b6853",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4677,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"c1bfe4f1f8f7c3995fd18cac197b6853\",\"agent_id\":\"kazimir-main\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"kazimir-main claim\",\"metadata\":{},\"created_at\":\"2026-12-23T01:18:36.786463Z\",\"updated_at\":\"2026-12-23T01:18:36.786463Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "kazimir-main",
+    "args": "{\"query\":\"prediction rules format guidelines\",\"conversation_id\":\"c1bfe4f1f8f7c3995fd18cac197b6853\",\"agent_id\":\"kazimir-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:18:37.655086Z",
+    "client": "",
+    "conversation_id": "c1bfe4f1f8f7c3995fd18cac197b6853",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4678,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 24,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"2956004b-40c7-4a07-8583-8b6068817b8b\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7442215600108835,\"raw_similarity_score\":0.5279174149036407,\"created_at\":\"2026-12-23T01:10:03.285Z\",\"updated_at\":\"2026-12-23T01:10:03.285Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"851be73b-d1d3-4661-a992-128ffa60fb8d\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7201315422332335,\"raw_similarity_score\":0.5253999531269073,\"created_at\":\"2026-12-23T01:10:02.957Z\",\"updated_at\":\"2026-12-23T01:10:02.959Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"67b99ac2-79a8-45df-a2b7-a0842e9052fb\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.6911170759711962,\"raw_similarity_score\":0.5507203042507172,\"created_at\":\"2026-12-23T01:10:03.348Z\",\"updated_at\":\"2026-12-23T01:10:03.348Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"e7ad72ab-13f7-4911-bf7a-3ad7d6c2daa0\",\"memory\":\"House style: never paste a headline into a note, describe it.\",\"hash\":\"2f55e525beeeebf892d0d07e41059fa5\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.29832327365875244,\"raw_similarity_score\":0.29832327365875244,\"created_at\":\"2026-12-23T01:10:03.016Z\",\"updated_at\":\"2026-12-23T01:10:03.017Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"371a8212-a82d-48c6-8d23-88eca375e42d\",\"memory\":\"I predict headline 2 will win because it's shorter, punchier, and avoids the weakener \\\"probably\\\" that headline 1 uses.\",\"hash\":\"dd38b7c13a212fcde3d328cd04fdb6da\",\"metadata\":{\"meko_agent_id\":\"eskil-main\",\"meko_conversation_id\":\"9b3c61ead69da629a0cd3a7bba9e0e5f\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"198\"},\"score\":0.26285427808761597,\"raw_similarity_score\":0.26285427808761597,\"created_at\":\"2026-12-23T01:14:39.753Z\",\"updated_at\":\"2026-12-23T01:14:39.755Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"eskil-main\",\"run_id\":\"9b3c61ead69da629a0cd3a7bba9e0e5f\",\"role\":\"user\"},{\"id\":\"bf68e51b-4766-4086-9f41-e33ca09ec9f5\",\"memory\":\"I predict headline 1 will win because it promises humor and relatability rather than using a guilt-tripping environmental angle, which matches the tip from test 220.\",\"hash\":\"654e0d5a82ae5203680327441c59c608\",\"metadata\":{\"meko_agent_id\":\"benedikta-main\",\"meko_conversation_id\":\"1e8a1cada7b519d1ae724e660dc7d058\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":220},\"score\":0.2625049948692322,\"raw_similarity_score\":0.2625049948692322,\"created_at\":\"2026-12-23T01:17:59.226Z\",\"updated_at\":\"2026-12-23T01:17:59.227Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"benedikta-main\",\"run_id\":\"1e8a1cada7b519d1ae724e660dc7d058\",\"role\":\"user\"},{\"id\":\"ea89d228-7f30-4e03-ad5b-d1f6ad0cbb98\",\"memory\":\"I predict headline 2 will win because the hidden easy trick angle about dishes outperforms fabric fashion tips.\",\"hash\":\"bd42010ca1988e50c84ef75c668805fc\",\"metadata\":{\"meko_agent_id\":\"fenwick-main\",\"meko_conversation_id\":\"3ef0770b74ff41c2878ea39fec9d285c\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":211},\"score\":0.25933969020843506,\"raw_similarity_score\":0.25933969020843506,\"created_at\":\"2026-12-23T01:16:50.976Z\",\"updated_at\":\"2026-12-23T01:16:50.976Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"fenwick-main\",\"run_id\":\"3ef0770b74ff41c2878ea39fec9d285c\",\"role\":\"user\"},{\"id\":\"eb944e59-ff50-4b22-9d0d-dd919dfe2656\",\"memory\":\"For wildfire stories, go with the headline that plays coy and references a song instead of the one with food metaphors.\",\"hash\":\"8a64a12557bd063c5a310f9a55195497\",\"metadata\":{\"meko_agent_id\":\"zephyrine-main\",\"meko_conversation_id\":\"beb990decf809fb35952338ad8f4d9aa\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":223},\"score\":0.24053901433944702,\"raw_similarity_score\":0.24053901433944702,\"created_at\":\"2026-12-23T01:12:25.558Z\",\"updated_at\":\"2026-12-23T01:12:25.561Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"zephyrine-main\",\"run_id\":\"beb990decf809fb35952338ad8f4d9aa\",\"role\":\"user\"},{\"id\":\"a6299986-9638-4a1d-9ca9-3b1b1b917681\",\"memory\":\"I predict headline 1 wins because it promises something uncomfortably realistic, which beats just calling it funny.\",\"hash\":\"f0724986600bf53827076b5a38d8c5bc\",\"metadata\":{\"meko_agent_id\":\"kerensa-main\",\"meko_conversation_id\":\"b1f5560542cf4ebdea63b0460a1b4894\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":196},\"score\":0.23624563217163086,\"raw_similarity_score\":0.23624563217163086,\"created_at\":\"2026-12-23T01:14:22.462Z\",\"updated_at\":\"2026-12-23T01:14:22.463Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"kerensa-main\",\"run_id\":\"b1f5560542cf4ebdea63b0460a1b4894\",\"role\":\"user\"},{\"id\":\"31ad7eab-f4a5-4107-bd73-d9c83fbe4dd6\",\"memory\":\"Ask before moving the whiteboard.\",\"hash\":\"1d6d43ca466f8cb539d1153a66a86f25\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.23084264993667603,\"raw_similarity_score\":0.23084264993667603,\"created_at\":\"2026-12-23T01:10:01.899Z\",\"updated_at\":\"2026-12-23T01:10:01.900Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 4,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 11,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 23,
+      "n": 10,
+      "ids": [
+       "2956004b-40c7-4a07-8583-8b6068817b8b",
+       "851be73b-d1d3-4661-a992-128ffa60fb8d",
+       "67b99ac2-79a8-45df-a2b7-a0842e9052fb",
+       "e7ad72ab-13f7-4911-bf7a-3ad7d6c2daa0",
+       "371a8212-a82d-48c6-8d23-88eca375e42d",
+       "bf68e51b-4766-4086-9f41-e33ca09ec9f5",
+       "ea89d228-7f30-4e03-ad5b-d1f6ad0cbb98",
+       "eb944e59-ff50-4b22-9d0d-dd919dfe2656",
+       "a6299986-9638-4a1d-9ca9-3b1b1b917681",
+       "31ad7eab-f4a5-4107-bd73-d9c83fbe4dd6"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "kazimir-main",
+    "args": "{\"text\":\"I predict headline 1 will win because the quirky sound effect and relatable taxi driver scenario creates curiosity and humor that draws readers in more than a generic safety claim.\",\"metadata\":\"{\\\"np_test\\\": 225, \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"c1bfe4f1f8f7c3995fd18cac197b6853\",\"agent_id\":\"kazimir-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:18:40.553616Z",
+    "client": "",
+    "conversation_id": "c1bfe4f1f8f7c3995fd18cac197b6853",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4679,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 6,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"6ea46736-0cf8-42e7-8476-1d234076c3c9\",\"memory\":\"I predict headline 1 will win because the quirky sound effect and relatable taxi driver scenario creates curiosity and humor that draws readers in more than a generic safety claim.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

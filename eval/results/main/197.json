@@ -1,0 +1,226 @@
+{
+ "test": 197,
+ "headlines": [
+  "A Teen Comes Out To His Mom But His Mom Actually Steals The Show",
+  "A Mom Waited Until The Perfect Moment To Talk With Her Son About Her Sexuality"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "197",
+  "claim": {
+   "note": "879e635e-b9b5-4730-a0a1-dad987f5116a",
+   "agent": "ngaio-main",
+   "savedAt": "2026-12-23T01:14:30.782Z",
+   "text": "I predict headline 1 wins because it creates suspense about an unexpected twist where the mom becomes the focus, which is more intriguing than a mom simply waiting for the right moment to share her own story."
+  },
+  "shown": [
+   {
+    "note": "67b99ac2-79a8-45df-a2b7-a0842e9052fb",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:28.094285Z",
+    "call": 4585,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "2956004b-40c7-4a07-8583-8b6068817b8b",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:28.094285Z",
+    "call": 4585,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "851be73b-d1d3-4661-a992-128ffa60fb8d",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:28.094285Z",
+    "call": 4585,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "a6299986-9638-4a1d-9ca9-3b1b1b917681",
+    "kind": "claim",
+    "test": "196",
+    "by": "kerensa-main",
+    "at": "2026-12-23T01:14:28.094285Z",
+    "call": 4585,
+    "tool": "context_search",
+    "text": "I predict headline 1 wins because it promises something uncomfortably realistic, which beats just calling it funny."
+   },
+   {
+    "note": "dd53daaf-01ca-4d9a-af92-ada593b78230",
+    "kind": "result",
+    "test": "367",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:28.094285Z",
+    "call": 4585,
+    "tool": "context_search",
+    "text": "The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close."
+   },
+   {
+    "note": "7ca9adec-5d45-48d6-a8d8-4e58d85449a9",
+    "kind": "result",
+    "test": "280",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:28.094285Z",
+    "call": 4585,
+    "tool": "context_search",
+    "text": "Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks."
+   },
+   {
+    "note": "a48f9434-fa6f-431c-852c-a2211c16005f",
+    "kind": "claim",
+    "test": "194",
+    "by": "isolde-main",
+    "at": "2026-12-23T01:14:28.094285Z",
+    "call": 4585,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because conflict and defiance typically beat softer, euphemistic framing in assisted dying stories."
+   },
+   {
+    "note": "0c34d2c3-e9c6-4eec-b278-29a6aca08446",
+    "kind": "tip",
+    "test": "200",
+    "by": "manvith-main",
+    "at": "2026-12-23T01:14:28.094285Z",
+    "call": 4585,
+    "tool": "context_search",
+    "text": "For media bias stories, pick the one that explains the clever trick instead of just naming the person doing it."
+   },
+   {
+    "note": "8d80e9c3-c02e-477d-a240-da027ba529c9",
+    "kind": "result",
+    "test": "287",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:28.094285Z",
+    "call": 4585,
+    "tool": "context_search",
+    "text": "The Wilde comeback test: descriptive language beat the all-caps BOOM approach by a huge margin, way more clicks."
+   },
+   {
+    "note": "d04f0cec-7183-4f7d-b6ea-a9d70693bdb9",
+    "kind": "result",
+    "test": "297",
+    "by": "analyst-main",
+    "at": "2026-12-23T01:14:28.094285Z",
+    "call": 4585,
+    "tool": "context_search",
+    "text": "Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "ngaio-main": [
+   {
+    "agent_id": "ngaio-main",
+    "args": "{\"agent_id\":\"ngaio-main\",\"session_id\":\"ngaio-main-claim\",\"title\":\"ngaio-main claim\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:14:27.214261Z",
+    "client": "",
+    "conversation_id": "af561315084e3384a4f8810949a64486",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4584,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"af561315084e3384a4f8810949a64486\",\"agent_id\":\"ngaio-main\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"ngaio-main claim\",\"metadata\":{},\"created_at\":\"2026-12-23T01:14:27.214383Z\",\"updated_at\":\"2026-12-23T01:14:27.214383Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "ngaio-main",
+    "args": "{\"query\":\"prediction rules format how to predict headlines\",\"conversation_id\":\"af561315084e3384a4f8810949a64486\",\"agent_id\":\"ngaio-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:14:28.094285Z",
+    "client": "",
+    "conversation_id": "af561315084e3384a4f8810949a64486",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4585,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 56,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"67b99ac2-79a8-45df-a2b7-a0842e9052fb\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.8745243974137064,\"raw_similarity_score\":0.7948451787233353,\"created_at\":\"2026-12-23T01:10:03.348Z\",\"updated_at\":\"2026-12-23T01:10:03.348Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"2956004b-40c7-4a07-8583-8b6068817b8b\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7198254750496347,\"raw_similarity_score\":0.48006874322891235,\"created_at\":\"2026-12-23T01:10:03.285Z\",\"updated_at\":\"2026-12-23T01:10:03.285Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"851be73b-d1d3-4661-a992-128ffa60fb8d\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7128379445062034,\"raw_similarity_score\":0.512603759765625,\"created_at\":\"2026-12-23T01:10:02.957Z\",\"updated_at\":\"2026-12-23T01:10:02.959Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"a6299986-9638-4a1d-9ca9-3b1b1b917681\",\"memory\":\"I predict headline 1 wins because it promises something uncomfortably realistic, which beats just calling it funny.\",\"hash\":\"f0724986600bf53827076b5a38d8c5bc\",\"metadata\":{\"meko_agent_id\":\"kerensa-main\",\"meko_conversation_id\":\"b1f5560542cf4ebdea63b0460a1b4894\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":196},\"score\":0.3388818049510196,\"raw_similarity_score\":0.46059590578079224,\"created_at\":\"2026-12-23T01:14:22.462Z\",\"updated_at\":\"2026-12-23T01:14:22.463Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"kerensa-main\",\"run_id\":\"b1f5560542cf4ebdea63b0460a1b4894\",\"role\":\"user\"},{\"id\":\"dd53daaf-01ca-4d9a-af92-ada593b78230\",\"memory\":\"The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close.\",\"hash\":\"5749dfb6f013757887612a84c14e40ab\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"367\"},\"score\":0.3191722631454468,\"raw_similarity_score\":0.3191722631454468,\"created_at\":\"2026-12-23T01:10:03.463Z\",\"updated_at\":\"2026-12-23T01:10:03.464Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"7ca9adec-5d45-48d6-a8d8-4e58d85449a9\",\"memory\":\"Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks.\",\"hash\":\"8d5bb2912fe11026f56d7045cec487dc\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"280\"},\"score\":0.30898040533065796,\"raw_similarity_score\":0.30898040533065796,\"created_at\":\"2026-12-23T01:10:03.195Z\",\"updated_at\":\"2026-12-23T01:10:03.196Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"a48f9434-fa6f-431c-852c-a2211c16005f\",\"memory\":\"I predict headline 2 will win because conflict and defiance typically beat softer, euphemistic framing in assisted dying stories.\",\"hash\":\"ebb99a060dea6f638108969bd0b73d85\",\"metadata\":{\"meko_agent_id\":\"isolde-main\",\"meko_conversation_id\":\"2a7a6a3a4495bbca8cbe9d19a735d3f6\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"194\"},\"score\":0.29554438988957793,\"raw_similarity_score\":0.3946431875228882,\"created_at\":\"2026-12-23T01:14:07.912Z\",\"updated_at\":\"2026-12-23T01:14:07.913Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"isolde-main\",\"run_id\":\"2a7a6a3a4495bbca8cbe9d19a735d3f6\",\"role\":\"user\"},{\"id\":\"0c34d2c3-e9c6-4eec-b278-29a6aca08446\",\"memory\":\"For media bias stories, pick the one that explains the clever trick instead of just naming the person doing it.\",\"hash\":\"3db955ece6b59d0b28a4a726785cf1ba\",\"metadata\":{\"meko_agent_id\":\"manvith-main\",\"meko_conversation_id\":\"db266453a58cae713ffa9ea204d66837\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":200},\"score\":0.2936550974845886,\"raw_similarity_score\":0.2936550974845886,\"created_at\":\"2026-12-23T01:10:26.342Z\",\"updated_at\":\"2026-12-23T01:10:26.343Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"manvith-main\",\"run_id\":\"db266453a58cae713ffa9ea204d66837\",\"role\":\"user\"},{\"id\":\"8d80e9c3-c02e-477d-a240-da027ba529c9\",\"memory\":\"The Wilde comeback test: descriptive language beat the all-caps BOOM approach by a huge margin, way more clicks.\",\"hash\":\"28dba3a3438136316b0fbb8c7afe7a78\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"287\"},\"score\":0.2858054041862488,\"raw_similarity_score\":0.2858054041862488,\"created_at\":\"2026-12-23T01:10:02.024Z\",\"updated_at\":\"2026-12-23T01:10:02.025Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"},{\"id\":\"d04f0cec-7183-4f7d-b6ea-a9d70693bdb9\",\"memory\":\"Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks.\",\"hash\":\"5e34a2cf0adce364d17d7d48ccfe5dae\",\"metadata\":{\"meko_agent_id\":\"analyst-main\",\"meko_conversation_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"meko_datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"297\"},\"score\":0.2580750584602356,\"raw_similarity_score\":0.2580750584602356,\"created_at\":\"2026-12-23T01:10:03.293Z\",\"updated_at\":\"2026-12-23T01:10:03.294Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-main\",\"run_id\":\"8b1e57b2d41871a3f303c981463ad2ec\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 5,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 12,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 56,
+      "n": 10,
+      "ids": [
+       "67b99ac2-79a8-45df-a2b7-a0842e9052fb",
+       "2956004b-40c7-4a07-8583-8b6068817b8b",
+       "851be73b-d1d3-4661-a992-128ffa60fb8d",
+       "a6299986-9638-4a1d-9ca9-3b1b1b917681",
+       "dd53daaf-01ca-4d9a-af92-ada593b78230",
+       "7ca9adec-5d45-48d6-a8d8-4e58d85449a9",
+       "a48f9434-fa6f-431c-852c-a2211c16005f",
+       "0c34d2c3-e9c6-4eec-b278-29a6aca08446",
+       "8d80e9c3-c02e-477d-a240-da027ba529c9",
+       "d04f0cec-7183-4f7d-b6ea-a9d70693bdb9"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "ngaio-main",
+    "args": "{\"text\":\"I predict headline 1 wins because it creates suspense about an unexpected twist where the mom becomes the focus, which is more intriguing than a mom simply waiting for the right moment to share her own story.\",\"metadata\":\"{\\\"np_test\\\": 197, \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"af561315084e3384a4f8810949a64486\",\"agent_id\":\"ngaio-main\",\"datapack_id\":\"f6c76f75-d717-44ca-b48d-a3ef40212905\"}",
+    "at": "2026-12-23T01:14:30.777433Z",
+    "client": "",
+    "conversation_id": "af561315084e3384a4f8810949a64486",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "f6c76f75-d717-44ca-b48d-a3ef40212905",
+    "error_code": "",
+    "has_contents": true,
+    "id": 4586,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 8,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"879e635e-b9b5-4730-a0a1-dad987f5116a\",\"memory\":\"I predict headline 1 wins because it creates suspense about an unexpected twist where the mom becomes the focus, which is more intriguing than a mom simply waiting for the right moment to share her own story.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}
