@@ -35,7 +35,7 @@ await is('SEEN', [row('sudeep', 'memory_get_all', 90, { reply: JSON.stringify({ 
 await is('NOT COVERED', [row('sudeep', 'knowledgebase_search', 90, { kb_n: 1, reply: '{"results":[{"metadata_filters":{}}]}' })], [claim], 'one', 'without our tag')
 await is('SEEN', [row('sudeep', 'knowledgebase_search', 90, { kb_n: 1, reply: '{"results":[{"metadata_filters":{"memory_id":"result"}}]}' })], [claim, result])
 await is('NOT COVERED', [{ ...search('sudeep', 90, house), steps: [], reply: '{}' }], [claim], 'one', 'names 0')
-await is('NOT COVERED', [{ ...search('sudeep', 90, house), has_contents: false }], [claim], 'one', 'words are gone')
+await is('NOT COVERED', [{ ...search('sudeep', 90, house), has_contents: false }], [claim], 'one', 'no longer read its tag')
 await is('NOT COVERED', [], [mem('claim', 'meko_agent', 'claim', 100)], 'one', 'No agent name')
 await is('NOT COVERED', [search('sudeep', 90, mem('tip', 'somebody', 'tip', 50))], [claim], 'one', 'No agent name')
 await is('NOT COVERED', [search('manvith', 40, mem('t2', 'twisha', 'tip', 30)), search('sudeep', 90, tip)], [claim], 'one', 'passed on')

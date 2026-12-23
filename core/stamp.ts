@@ -99,7 +99,7 @@ export class Registrar {
     }
     for (const id of ids) {
       const asShown = full.has(id) ? note(full.get(id)) : undefined, n = asShown ?? await this.lookup(id, r.datapack_id)
-      if (!n) gap(`Note ${id} was shown, and both the note and the words are gone.`)
+      if (!n) gap(`Note ${id} was shown, and we can no longer read its tag.`)
       else if (!tagged(n)) gap(`Note ${id} was shown without our tag, so we can't say what it is about.`)
       else {
         if (!asShown && ms(n.updatedAt) > end) gap(`Note ${id} was edited after it was shown, and the words as shown are gone.`)
