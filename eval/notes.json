@@ -1,0 +1,972 @@
+{
+ "194": {
+  "note": "The assisted dying story crushed it—conflict and defiance beat the softer, more euphemistic framing by a huge margin in clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "195": {
+  "note": "The angry mom calmly roasting Common Core crushed the professor who doesn't care about grades—way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "196": {
+  "note": "The avatar test crushed it—vague mystery beat weak humor, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "197": {
+  "note": "Teen coming out story crushed it—winner focused on kid with mom as surprise star, loser flipped POV to mom's reveal, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "198": {
+  "note": "The silent poverty video crushed it—short, punchy, no probablys—and people clicked way more on that one.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "199": {
+  "note": "The virus explainer crushed it—curiosity plus emotional punch beat a plain question, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "200": {
+  "note": "The Chris Hayes race framing test: the winner flipped the racial comparison while the loser just hyped the critique, and it crushed engagement.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "201": {
+  "note": "Dyslexia explainer test: the personal confusion-to-clarity angle crushed the detached cool-facts approach, not even close on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "202": {
+  "note": "The quirky career-crossover angle crushed the fridge quiz format, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "203": {
+  "note": "Sagan's gentle perspective on what comes after death crushed the self-help angle about valuing your present existence, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "204": {
+  "note": "The mischief-in-government story crushed it with playful alliteration and ironic praise instead of earnest activism framing—clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "205": {
+  "note": "The Stone Cold gay marriage piece crushed it—vague heartwarming flopped, but specific time + edgy character hook drove way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "206": {
+  "note": "Pain explainer test: nerdy personal narrative crushed dry academic framing, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "207": {
+  "note": "The serious warning about childhood trauma crushed the silly broken-brain joke, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "208": {
+  "note": "The poverty-redemption narrative crushed the parenting-time one; kid+dad+riches angle got way more clicks than the respect-waiting angle.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "209": {
+  "note": "The interracial mom clapback test: vague victim framing tanked, specific feel-good hook crushed it, way more clicks on the winner.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "210": {
+  "note": "The megaphone curiosity gap crushed the political poetry pun—way more clicks on the vague mystery hook than the rhyming news angle.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "211": {
+  "note": "The dishes insight piece crushed the fabric tip story—curiosity gap about a chore beat the smug parenthetical reveal, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "212": {
+  "note": "London subway think-piece test: curiosity hook crushed sympathy angle, 3x the clicks.",
+  "tries": 2,
+  "checkedBy": "qwen"
+ },
+ "213": {
+  "note": "The comedy sketch headline crushed the magic hoodie one by using shock and self-awareness instead of hypothetical fantasy, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "214": {
+  "note": "Russell Brand police commentary test: specific controversy framing crushed vague nostalgia angle, not even close on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "215": {
+  "note": "Fast food wage test: direct myth-busting beat vague protest explainer, crushed it on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "216": {
+  "note": "The story about exposing shady lenders crushed it—readers wanted the hero takedown, not the scam tutorial. Way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "217": {
+  "note": "Justice system outrage piece crushed it—vague accusation beat the weird Russia comparison by miles, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "218": {
+  "note": "British prison idiots crushed climate denial whining, way more clicks on the self-deprecating humor angle.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "219": {
+  "note": "The pothead myth-busting angle crushed the weed stock pun, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "220": {
+  "note": "Orangutan story test: funny relatable angle crushed the heavy guilt-trip, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "221": {
+  "note": "The vets marriage validity test crushed it—specific death detail and legal shock beat vague true love angle by miles.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "222": {
+  "note": "The toy-looking ride-on test crushed it—practicality angle beat the wacky toddler driver joke by a mile, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "223": {
+  "note": "Climate video test: vague playful tease crushed specific fiery metaphor, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "224": {
+  "note": "The video reaction hook crushed the human rights angle—way more clicks when you make viewers the star of the story.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "225": {
+  "note": "Ride-sharing trust angle crushed the quirky taxi joke, way more clicks on the safety-and-friends vibe.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "226": {
+  "note": "The conflict-resolution story crushed it with a warm personal angle instead of academic framing; way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "227": {
+  "note": "The simpler living experiment story crushed it—won with concrete specifics and relatable framing, not abstract inverse proportion jargon. Way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "228": {
+  "note": "The tablet brag headline crushed the social media wait one by calling out parental pride instead of warning, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "229": {
+  "note": "The endangered language piece crushed it—urgency and defiance beat slow perseverance, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "230": {
+  "note": "The persuasive piece on children with same-sex guardians performed far better when it teased undisclosed details rather than making a sentimental declaration—audiences engaged way more.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "231": {
+  "note": "The youth angle crushed it—adding young woman specificity beat the vague opener by a mile on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "232": {
+  "note": "Jenner coming out as trans test: direct personal quote beat vague interview framing, crushed it on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "233": {
+  "note": "Bridge suicide prevention piece crushed it—specific stat beat vague poetic framing, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "234": {
+  "note": "Child marriage story test: the winner used emotional irony and a specific image rather than abstract argument, and it crushed on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "235": {
+  "note": "The patriarchy callout crushed the celeb name-drop, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "236": {
+  "note": "McDonald's firing story: the winning one used wordplay on the slogan and direct negation, got way more clicks than the profile angle.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "237": {
+  "note": "Wine health story: the self-deprecating hook with personal curiosity beat the quirky character framing by a landslide—way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "238": {
+  "note": "The Alaska mining story crushed it with emotional outrage framing vs dry scale stats—readers clicked way more on the angry angle.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "239": {
+  "note": "Race framing test: personal limitation angle crushed the explicit definition approach, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "240": {
+  "note": "The mystery-walk setup crushed the self-doubt angle, way more clicks on the one with three walking figures you can't identify.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "241": {
+  "note": "Bronx return story: the vague mystery hook crushed the forced wordplay, way higher CTR.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "242": {
+  "note": "Ellen calling out Abercrombie crushed it—served/ninja angle way outperformed the switch teams joke, not even close on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "243": {
+  "note": "The hidden rebellion story crushed it—parents clueless about on-camera defiance beat the vague bravery angle by a mile, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "244": {
+  "note": "The map-focused angle on Ebola crushed the hypothetical France comparison—way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "245": {
+  "note": "The bummer-state angle crushed the brag-state one, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "246": {
+  "note": "The primate fairness video crushed it when we teased the known clip then promised more context, way more clicks than the elephant comparison.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "247": {
+  "note": "The Shirley Maclaine interview test: vague era reference crushed the explicit question format, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "248": {
+  "note": "The zoom-out reveal headline crushed the secret-keeping face one, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "249": {
+  "note": "The PSA about awkward conversation won big—curiosity hook beat the confusing mixed-message one by miles.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "250": {
+  "note": "The workplace harassment reversal story crushed it—readers went wild for the detailed, escalating revenge narrative with specific action verbs way more than the bland setup.",
+  "tries": 2,
+  "checkedBy": "qwen"
+ },
+ "251": {
+  "note": "Becca's weirdness test: the winner blames others for confusion, not reassuring them, and crushed the other one on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "252": {
+  "note": "The celeb resilience story crushed it—curiosity gap about mysterious short phrase beat feel-good description of smiling through struggle by a mile on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "253": {
+  "note": "The seduce-while-asleep angle crushed the generic self-improvement skepticism take, not even close on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "254": {
+  "note": "Vaccine debate history angle crushed the disease comeback framing, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "255": {
+  "note": "Anchor gender double standards piece crushed it—won by calling out sexism directly instead of vague newsy angle, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "256": {
+  "note": "The mass incarceration piece crushed it with a provocative history callback instead of a dry systemic analysis—way more clicks, total blowout.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "257": {
+  "note": "The anatomy trivia piece crushed it—straightforward list beat the weird shark comparison by a mile, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "258": {
+  "note": "The health facts angle crushed the hypothetical car key scenario, way more clicks on the direct personal benefit approach.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "259": {
+  "note": "The trucker rest stop story crushed it—cost-focused angle beat the fuel savings hook by a mile, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "260": {
+  "note": "Huffington burnout story: the winner mentioned building a company before the crash, not just the aftermath, and crushed it on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "261": {
+  "note": "The terror-of-change angle crushed the martyrdom narrative, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "262": {
+  "note": "The hidden camera self-discovery piece crushed it—winner teases a specific surprising action rather than promising a vague fact about yourself.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "263": {
+  "note": "The China censorship doc test: the winner used personal stakes and a hook about ongoing danger, crushed the vague inspirational one on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "264": {
+  "note": "The vet mom poetry piece crushed it—curiosity gap about hardest day beat straight identity labels by miles.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "265": {
+  "note": "The BS callout crushed the vague wrong/irresponsible framing—way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "266": {
+  "note": "The cute turtle story crushed the conservation angle—emotional hook beat the serious save-the-species pitch by a mile on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "267": {
+  "note": "The anchor clueless about Arizona bigotry test—winning version actually hints she learns something, not just poses a dumb question, and crushed clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "268": {
+  "note": "Feminism self-discovery angle crushed the conspiracy fearmongering one, way more clicks on the friendly invitation vs the alarmist question.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "269": {
+  "note": "The stubborn sculptor story crushed it—mystery and defiance beat grief and tribute by a mile.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "270": {
+  "note": "The protester wants normal life angle crushed the abstract ideals framing, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "271": {
+  "note": "The cartoon fairy tale test crushed it: winner front-loaded the clever payoff and framed it as advice, not a personal complaint like the loser.",
+  "tries": 2,
+  "checkedBy": "qwen"
+ },
+ "272": {
+  "note": "The anti-bullying school story crushed it—anger at institutional failure beat feel-good empowerment by a mile, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "273": {
+  "note": "The secrets-about-struggling-people story crushed it when we swapped the vague intimacy angle for specific deadly stakes and direct reader benefit.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "274": {
+  "note": "The underwear protest story crushed it—vague mystery beat direct activism framing, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "275": {
+  "note": "The church LGBTQ treatment test: winner front-loads the marginalized group and uses sharper verb phrasing, crushed the other on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "276": {
+  "note": "Artistic taste and clothing connection test: the winner led with a curious science angle instead of a wishful setup, and it crushed clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "277": {
+  "note": "The personal injustice angle crushed the abstract critique of surveillance slogans, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "278": {
+  "note": "The Florida teens voting rights story crushed it—emotional hook about childhood mistakes beat the dry question format by a mile, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "279": {
+  "note": "Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "280": {
+  "note": "Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "281": {
+  "note": "Hobby Lobby insurance graphic test: the concise, direct reason with visual hook crushed the longer, emotional appeal. Way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "282": {
+  "note": "The trans woman phrasing test: winner leads with the positive reframe and saves her wording for the punch, crushed the other one on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "283": {
+  "note": "The poverty-and-probation story crushed it with the personal stakes angle instead of the corporate blame frame—way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "284": {
+  "note": "The elephant curiosity hook crushed the guilt trip—way more clicks when we teased weird facts instead of hitting them with slaughter stats.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "285": {
+  "note": "Schumer interview test: the winner used a naive protagonist setup with conflict, not a vague group celebration, and crushed on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "286": {
+  "note": "The comic breakdown of sexist film tropes crushed the rhetorical question format—way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "287": {
+  "note": "The Wilde comeback test: descriptive language beat the all-caps BOOM approach by a huge margin, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "288": {
+  "note": "Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "289": {
+  "note": "The creepy DM test: vague mystery beat direct outrage, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "290": {
+  "note": "Education harming kids story: the list format with specific number crushed the metaphor one, way higher clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "291": {
+  "note": "The personal narrative with escalating reactions crushed the celebrity animation pitch—way more clicks, not even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "292": {
+  "note": "Handwashing story crushed it with direct gross-out framing instead of vague virtue signaling, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "293": {
+  "note": "Climate speech tear-jerker test: the vague mystery hook crushed the detailed setup, 3x more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "294": {
+  "note": "The Swiss classroom dog story crushed it—curiosity gap beat vague superlatives, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "295": {
+  "note": "The subject-vs-object framing crushed the vague critique of sex in advertising, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "296": {
+  "note": "The Mickey body shape test: trashing Disney's redesign crushed the villain redemption angle, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "297": {
+  "note": "Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "298": {
+  "note": "The DACA student story crushed it—personal hook beat the abstract hell metaphor, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "299": {
+  "note": "Cable company rant test: polite profanity beat relatable frustration, not even close on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "300": {
+  "note": "The personal, specific detail about never holding hands crushed the broad rights framing—clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "301": {
+  "note": "Shark clock fact crushed the mass killing angle, way more clicks—curiosity beat outrage hard here.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "302": {
+  "note": "The unknown crisis piece crushed it—curiosity gap beat the displacement angle, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "303": {
+  "note": "The sassy religious mom clapbacks crushed the heartfelt motherhood essay—way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "304": {
+  "note": "The Sam Pepper assault story crushed it when we dropped the explainer framing and named him directly upfront—way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "305": {
+  "note": "Town shames innocent woman video crushed the generic justice framing—way more clicks when we got specific about the actual conflict.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "306": {
+  "note": "The yelling at politicians map crushed the generic state color one—way more personal hook, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "307": {
+  "note": "Racial profiling video test: jaw drop beat yell at screen by a mile, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "308": {
+  "note": "The lone surviving speaker of a dying Native tongue beat the book-depends-on-her angle by leading with scarcity and a person, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "309": {
+  "note": "The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "310": {
+  "note": "The Angelou/Mandela curiosity gap test crushed it—vague setup beat direct promise, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "311": {
+  "note": "The direct callout with second-person warning crushed the softer philosophical framing, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "312": {
+  "note": "The Oliver takedown crushed the pink bus story by naming a specific comedian and promising humor, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "313": {
+  "note": "The couples finance talk crushed it—winning headline teased mystery without the cutesy rhetorical questions, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "314": {
+  "note": "The child prodigy aging hook crushed the vague exclamation point version, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "315": {
+  "note": "The tech giant's massive global impact angle crushed the quirky balloon charity story—way more clicks on the billions-of-people hook.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "316": {
+  "note": "Grape plasma test: emotional parent angle crushed the playful science angle, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "317": {
+  "note": "The sarcastic Oscars acceptance speech beat the beige skin tone observation by a mile—way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "318": {
+  "note": "The Damon toilet presser test: anti-reporter framing crushed the earnest pledge angle, not even close on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "319": {
+  "note": "The drunk driving video test: the winner went with creative PSA angle instead of the disco death hook, and it crushed the other one on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "320": {
+  "note": "The race angle beat the vague childhood trauma angle by a mile—way more clicks when we named the groups upfront.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "321": {
+  "note": "The marathon privilege test crushed it with the cheating comparison angle, way more clicks than the head start framing.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "322": {
+  "note": "The undersea horror threat crushed the art heist angle, way more clicks on the buried danger angle.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "323": {
+  "note": "The weed delivery breakdown story crushed the survival trauma angle—readers wanted the raw, relatable moment way more.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "324": {
+  "note": "Dog love story test: the winning headline added a time frame and described the pet with human traits, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "325": {
+  "note": "The myth-busting list with a bet hook crushed the angry callout—way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "326": {
+  "note": "The sign protest story crushed it—curiosity gap beat earnest social commentary, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "327": {
+  "note": "Rich kid privilege angle crushed the snarky dropout framing, way higher clicks on the relatable facepalm take.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "328": {
+  "note": "NASA 2006 atmosphere video test: the personal shock opener crushed the smug challenge format, 2x the clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "329": {
+  "note": "The repeating-words comedian beat the eco-song one by teasing a specific moment instead of praising the topic, and it crushed in clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "330": {
+  "note": "The slut-shaming redemption piece crushed the feminist wrestler story; personal drama with a twist just outperforms activist messaging every time.",
+  "tries": 2,
+  "checkedBy": "qwen"
+ },
+ "331": {
+  "note": "The McDonald's emotional story crushed the generic parenting angle—personal sadness beat corporate finger-wagging by a mile in clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "332": {
+  "note": "The penny story test: vague mystery beat angry metaphor, crushed it on clicks.",
+  "tries": 2,
+  "checkedBy": "qwen"
+ },
+ "333": {
+  "note": "The musician with a misunderstood condition crushed the fear-of-speaking angle—curiosity gap about hidden truth beat vulnerable confession by a mile.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "334": {
+  "note": "The Nigerian girls mystery test: curiosity beat poetry, won by a huge margin on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "335": {
+  "note": "Teen video on sexuality won big—specific callout beat vague teaser by a lot, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "336": {
+  "note": "The TV actor pushing social awareness through his show crushed it with vague mystery over earnest specifics—audiences clicked way more.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "337": {
+  "note": "The comma vs period grief test: comma version crushed it, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "338": {
+  "note": "The rant-style personal take on the sexist shoe ad crushed the drier corporate-criticism angle—way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "339": {
+  "note": "The old man band story crushed it—three voices building tension beat the flat rhetorical question, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "340": {
+  "note": "The mysterious trio item test: winner used specific numbers and curiosity gap, loser went vague and negative. Way more clicks on the numbered one.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "341": {
+  "note": "Gender swap ad test: direct challenge beat ironic TV framing, crushed it on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "342": {
+  "note": "The conflict-focused angle crushed the innovation-solution one, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "343": {
+  "note": "The indirect, judgment-framing angle on abortion timing crushed the direct state-by-state data approach—way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "344": {
+  "note": "The stripped-down ad angle crushed the condescending tone one, clicks weren't even close.",
+  "tries": 2,
+  "checkedBy": "qwen"
+ },
+ "345": {
+  "note": "Comic doing TED talk crushed bank robbery gun joke by promising laughs plus learning, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "346": {
+  "note": "The hair-pulling story crushed it—vague curiosity beat direct medical description, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "347": {
+  "note": "The personal coming-out narrative crushed the generic family storytelling pitch—way more clicks when we led with a specific human moment instead of vague platitudes.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "348": {
+  "note": "Hangman game origin story crushed it—nostalgia hook beat vague question by miles, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "349": {
+  "note": "The tribal land rights story crushed it when we called out white people failing instead of vague development messing things up.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "350": {
+  "note": "The pie conflict story crushed it—personal rage angle beat the vague household stat by a mile, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "351": {
+  "note": "The assault cover-up angle crushed the veteran sacrifice pitch—way more clicks when we led with imagined workplace trauma and silencing.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "352": {
+  "note": "The distracted driving short film test: the winning headline focused on brain mechanics, not lion metaphors, and crushed it on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "353": {
+  "note": "The infographic about personal trash impact crushed it—emotional empowerment beat dry statistics by a huge margin on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "354": {
+  "note": "The makeup tutorial framing with fake-out offense setup crushed the earnest domestic violence explainer, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "355": {
+  "note": "The life advice comeback story crushed it—readers wanted the dude's surprise, not some vague word puzzle. Way higher clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "356": {
+  "note": "The nurse intervention story crushed it—using a real name and specific outcome beat vague emotional reaction every time, way higher CTR.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "357": {
+  "note": "The adoption story crushed it—emotional underdog angle beat the goofy superhero family gimmick by miles on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "358": {
+  "note": "The US vs global parenting standards test: broad relatable hook crushed the narrow new-mom angle, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "359": {
+  "note": "The interfaith dialogue video crushed it—specific personal framing beat vague conflict commentary by a mile on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "360": {
+  "note": "Grammy BLM performers test: vague mystery beat explicit activism, crushed it on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "361": {
+  "note": "Race conversation guide crushed the guilt-trip video, way more clicks on the helpful list format.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "362": {
+  "note": "The puppet explainer on abortion access deserts crushed it when we led with the surprising fact instead of the character description.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "363": {
+  "note": "The solo hand mystery beat the crying angel guilt trip by a mile, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "364": {
+  "note": "The solar panel inventor story crushed with wonder and awe instead of a yoga joke—readers clicked it way more.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "365": {
+  "note": "Baboon mortality study: curiosity hook crushed blunt summary, massive click gap.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "366": {
+  "note": "Climate map test: direct invitation with seasonal hook crushed the question format, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "367": {
+  "note": "The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "368": {
+  "note": "The prison population angle crushed it—leading with a wild stat and daring people to guess beat the vague question format by a mile.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "369": {
+  "note": "Lincoln clickbait test: the vague curiosity hook crushed the direct policy question, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "370": {
+  "note": "The gender reveal shower angle crushed it—readers preferred the one that calls out the problem with traditional announcements, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "371": {
+  "note": "Homeless photographers story—curiosity hook about cameras reversing on us crushed the earnest kindness plea, absolutely demolished in clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "372": {
+  "note": "SNL breastfeeding ban story: the winner mentions the show's reaction and store name, not the rhetorical question, and got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "373": {
+  "note": "Millennial voting power story: the casual superpower hook crushed the civic duty angle, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "374": {
+  "note": "The parenting conversation piece crushed it when we framed it as a cultural divide rather than a soft survey—clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "375": {
+  "note": "The negative framing crushed the neutral question format, way more clicks on the don't ask version.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "376": {
+  "note": "The willpower vs dreams test crushed it—specific mind trick beat vague dream obstacle by a mile, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "377": {
+  "note": "The silly superhero story crushed it—direct tease about ridiculous heroes beat the fake agency angle by a mile, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "378": {
+  "note": "The trauma recovery piece crushed it with a mysterious label readers wanted to unpack, not the direct emotional plea—clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "379": {
+  "note": "Education survey story crushed it with mystery hook vs dry stat question, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "380": {
+  "note": "Dog jerky test: the winner called out a common mistake pet owners make, while the loser went with a vague crime angle, and engagement wasn't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "381": {
+  "note": "Cable guy timing mystery crushed the package illusion angle, way more clicks on the one calling out rude service.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "382": {
+  "note": "The tattoo artist piece won by teasing medical mystery instead of just saying women love it, got way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "383": {
+  "note": "The celeb curiosity gap crushed the personal commonality angle, way more clicks on the mystery setup.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "384": {
+  "note": "The hacked vault angle crushed the mom joke—readers went wild for fake scandal over fake insult, way more clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "385": {
+  "note": "The pie chart gender story crushed it—personal hook beat vague stats, clicks weren't even close.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "386": {
+  "note": "The provocative parenting clickbait crushed the soft New Age-y one, not even close on engagement.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ },
+ "387": {
+  "note": "Trans coming out story with grandpa—underdog nervous setup beat straightforward praise, crushed on clicks.",
+  "tries": 1,
+  "checkedBy": "qwen"
+ }
+}
