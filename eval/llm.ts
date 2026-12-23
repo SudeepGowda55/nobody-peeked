@@ -35,7 +35,7 @@ export async function chat(who: string, name: keyof typeof MODELS, messages: any
 export async function json(who: string, name: keyof typeof MODELS, prompt: string, extra: any = {}): Promise<any> {
   for (let i = 0; i < 4; i++) {
     const t: string = (await chat(who, name, [{ role: 'user', content: prompt }], { ...extra, temperature: i ? 0.7 : extra.temperature ?? 0 })).content ?? ''
-    try { return JSON.parse(t.replace(/<think>[\s\S]*<\/think>/, '').match(/\{[\s\S]*\}/)![0]) } catch { /* try again */ }
+    for (const x of [t.match(/\{[\s\S]*\}/)?.[0], t.match(/\{[^{}]*\}/g)?.at(-1)]) try { return JSON.parse(x!) } catch { /* try the last small object, then ask again */ }
   }
   throw new Error('unreadable JSON four times: ' + who)
 }

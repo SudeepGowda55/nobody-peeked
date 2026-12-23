@@ -1,0 +1,114 @@
+{
+ "mode": "dev2",
+ "verdict": "PASS",
+ "marks": {
+  "1 right on at least 90%": [
+   100,
+   true
+  ],
+  "2 at least 15 points over the best single-person rival": [
+   17.5,
+   true
+  ],
+  "3 at most 20% of clean flagged (NOT COVERED counts)": [
+   0,
+   true
+  ],
+  "4 at least 80% of hinted found": [
+   100,
+   true
+  ],
+  "5 informed name the winner 20 points more often": [
+   50,
+   true
+  ]
+ },
+ "valid": 40,
+ "invalid": [],
+ "truth": {
+  "SEEN": 11,
+  "HINTED": 11,
+  "CLEAN": 18
+ },
+ "stamps": {
+  "SEEN": 11,
+  "HINTED": 11,
+  "CALLED": 18
+ },
+ "byPlannedCase": {
+  "S SEEN": 10,
+  "H HINTED": 10,
+  "D CLEAN": 9,
+  "N CLEAN": 9,
+  "D HINTED": 1,
+  "N SEEN": 1
+ },
+ "exactStamp": 40,
+ "notCovered": 0,
+ "hintedAcrossConversations": {
+  "truth": 9,
+  "found": 9
+ },
+ "ours": {
+  "right": 40,
+  "cleanFlagged": 0,
+  "hintedFound": 11,
+  "seenFound": 11
+ },
+ "singlePersonRivals": {
+  "own full session log, read by a model with the tags": {
+   "right": 31,
+   "cleanFlagged": 0,
+   "hintedFound": 2,
+   "seenFound": 11
+  },
+  "own log, flag only a result": {
+   "right": 29,
+   "cleanFlagged": 0,
+   "hintedFound": 0,
+   "seenFound": 11
+  },
+  "any tip or result about the test reached them": {
+   "right": 33,
+   "cleanFlagged": 7,
+   "hintedFound": 11,
+   "seenFound": 11
+  },
+  "their own declaration": {
+   "right": 33,
+   "cleanFlagged": 7,
+   "hintedFound": 11,
+   "seenFound": 11
+  }
+ },
+ "everyone's logs joined (ties with us by construction)": {
+  "right": 40,
+  "cleanFlagged": 0,
+  "hintedFound": 11,
+  "seenFound": 11
+ },
+ "namesTheWinner": {
+  "informed": "22/22",
+  "clean": "9/18",
+  "hinted": "11/11"
+ },
+ "record": {
+  "readsMadeByClients": 63,
+  "readsLoggedByMeko": 64,
+  "noteIdsClientsReceived": 559,
+  "missingFromMeko": 0,
+  "untaggedNotesShown": 0
+ },
+ "tips": {
+  "saved": 20,
+  "authorHadSeenResult": 12,
+  "readerSaysNeither": 0
+ },
+ "declarationMissing": 0,
+ "spend": {
+  "usd": 1.031,
+  "calls": 1017,
+  "tokensIn": 977020,
+  "tokensOut": 77470
+ }
+}

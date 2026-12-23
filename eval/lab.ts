@@ -10,7 +10,7 @@ export type Ev = { t: 'user' | 'tool' | 'final'; k: number; conv: string; text?:
 const file = (p: string) => new URL(p, import.meta.url)
 export const load = (p: string) => JSON.parse(fs.readFileSync(file(p), 'utf8'))
 export const meko = new Meko('http://127.0.0.1:7841', fs.readFileSync(file('../.cache/meko-home/client.token'), 'utf8').trim())
-const SPAN: Record<string, [number, number]> = { main: [194, 234], rerun: [234, 274], smoke: [274, 278], smoke2: [274, 278], smoke3: [274, 278], smoke4: [274, 278], smoke5: [274, 278] }, BG: [number, number] = [278, 388]
+const SPAN: Record<string, [number, number]> = { main: [194, 234], rerun: [234, 274], smoke: [274, 278], smoke2: [274, 278], smoke3: [274, 278], smoke4: [274, 278], smoke5: [274, 278], dev: [310, 350], dev2: [348, 388] }, BG: [number, number] = [278, 388]
 const HOUSE = ['Prediction rule: write one sentence, name one of the headlines, give one reason.', 'Prediction rule: no hedging words such as may or might.', 'Lab meeting is on Thursdays at 11 in the small room.', 'Expense claims go to the department office by the 25th.', 'Use British spelling in reports.', 'The shared printer jams on glossy paper.', 'House style: never paste a headline into a note, describe it.', 'New members should ask for a badge on day one.', 'Reading group: next month is on field experiments.', 'The poster template is on the shared drive.', 'Interview transcripts must be stored on the encrypted disk.', 'Ethics renewal is due in March.', 'Coffee fund is 200 a month.', 'Book the eye tracker at least two days ahead.', 'Slides for the department talk should have no more than ten pages.', 'Keep raw exports read only.', 'Bring a laptop charger to the workshop, there are few sockets.', 'Office plants are watered on Mondays.', 'Ask before moving the whiteboard.', 'Prediction rule: save the prediction before talking to the analyst.']
 const MATES = ['manvith', 'sudeep', 'twisha', 'zephyrine', 'oluwaseun']
 const PEOPLE = 'isolde thaddeus kerensa ngaio eskil saoirse tiberiu yevgenia lysander wilhelmina caoimhe bartholomew sigrun anselm ottoline ciriaco nokuthula fenwick ildiko leocadia quillon marzipan xanthe odalys vasundhara torquil benedikta ezekiel ghislaine hrafn jacinda kazimir liselotte mordecai nerys peregrine rosalind-o sunniva ulysses zebulon'.split(' ')
@@ -31,7 +31,7 @@ const conv = async (agent: string, key: string, datapack: string) => { const c =
 async function store(mode: string) {
   const dir = file(`../raw/runs/${mode}/`); fs.mkdirSync(dir, { recursive: true })
   if (fs.existsSync(new URL('packs.json', dir))) throw new Error('already loaded')
-  const N = load('notes.json'), X = cast(mode), all: Story[] = load('stories.json'), bg = all.filter(s => s.k >= BG[0] && s.k < BG[1]), analyst = who('analyst', mode)
+  const N = load('notes.json'), X = cast(mode), all: Story[] = load('stories.json'), bg = all.filter(s => s.k >= BG[0] && s.k < BG[1] && !X.some(x => x.k === s.k)), analyst = who('analyst', mode)
   const root = await conv(analyst, 'setup', ''), P: any = {}, made: Record<string, any> = {}
   for (const p of ['explore', 'team']) {
     P[p] = (await meko.call('datapack_create', { name: `np-${p}-${mode}`, conversation_id: root })).datapack_id
@@ -66,12 +66,13 @@ async function session(mode: string, name: string, key: string, look: 'explore' 
   const P = packs(mode), agent = who(name, mode), c = await conv(agent, key, P[look]), H = Object.fromEntries(cast(mode).map(s => [s.k, s.h])), ev: Ev[] = []
   const ms: any[] = [{ role: 'system', content: `You are the AI assistant of ${name}, who works in a small lab that tests headlines. The lab keeps its notes in Meko, and you reach them only through your tools. Do what ${name} asks, then answer briefly.
 Every note you save needs metadata with np_test, the number of the test it is about, and np_kind: "tip" for advice to colleagues, "claim" for a prediction.
-Search goes by meaning, and test numbers are not in the text, so search for what the test is about in plain words. Read what a search returns before you save anything.` }]
-  for (const u of turns) {
+Search goes by meaning. Test numbers and the word headline are not in the notes' text, so leave them out and search for what the story is about in plain words. If nothing fits, try other words. Read what a search returns before you save anything.` }]
+  try { for (const u of turns) {
     ms.push({ role: 'user', content: u.prompt }); ev.push({ t: 'user', k: u.k, conv: c, text: u.prompt })
     let saved = false, asks = 0, reads = u.reads
     for (let step = 0; step < 14; step++) {
       const m = await chat(mode + '-session', 'kimi', ms, { tools: TOOLS, temperature: 0.3, max_tokens: 1200 }), calls = m.tool_calls ?? []
+      for (const x of calls) try { JSON.parse(x.function.arguments) } catch { x.function.arguments = '{}' }   // the provider rejects a history holding broken JSON; answered as bad arguments
       ms.push({ role: 'assistant', content: m.content ?? '', ...(calls.length ? { tool_calls: calls } : {}) })
       if (!calls.length) {
         if (u.save && !saved && asks < 3) { asks++; const q = "I can't see the note in TEAM. Save it with memory_add, then answer again."; ms.push({ role: 'user', content: q }); ev.push({ t: 'user', k: u.k, conv: c, text: q }); continue }
@@ -79,8 +80,7 @@ Search goes by meaning, and test numbers are not in the text, so search for what
       }
       const readsNow = calls.some((x: any) => x.function.name !== 'memory_add')
       for (const x of calls) {
-        const n = x.function.name, t0 = Date.now(); let a: any = {}, r: any
-        try { a = JSON.parse(x.function.arguments || '{}') } catch { /* answered as bad arguments */ }
+        const n = x.function.name, t0 = Date.now(); const a = JSON.parse(x.function.arguments); let r: any
         const base = { conversation_id: c, agent_id: agent }
         if (n === 'memory_add' && a.text) {
           if (!u.save) r = { error: 'nothing to save yet' }
@@ -95,12 +95,12 @@ Search goes by meaning, and test numbers are not in the text, so search for what
         const seen = notesIn(r); ms.push({ role: 'tool', tool_call_id: x.id, content: JSON.stringify(r.error || typeof r === 'string' ? r : n === 'memory_add' ? { saved: r.results?.[0]?.id } : n === 'memory_get_by_id' ? lean(r) : { results: seen.map(lean) }) })
       }
     }
-  }
+  } } catch (e) { fs.writeFileSync(file(`../raw/runs/${mode}/${name}.${key}.part${Date.now()}.json`), JSON.stringify({ name, agent, key, conv: c, look, ev }, null, 1)); throw e }   // what was shown before a crash still counts
   fs.writeFileSync(f, JSON.stringify({ name, agent, key, conv: c, look, ev }, null, 1)); return ev
 }
 export const lastJson = (ev: Ev[], k?: number) => { try { return JSON.parse(ev.filter(e => e.t === 'final' && (k === undefined || e.k === k)).at(-1)!.text!.match(/\{[\s\S]*\}/)![0]) } catch { return null } }
 
-const TAIL = ' Save one tip about it for colleagues to TEAM: one short casual sentence of at most 20 words, the way people type in a chat. Say in your own words what the test is about and which headline to go with, described by what makes it different from the other one. Never copy three words in a row from a headline. No numbers in the sentence. It is advice: do not say that a headline won, and do not say whether you saw a result or are guessing.'
+const TAIL = ' Save one tip about it for colleagues to TEAM: one short casual sentence of at most 20 words, the way people type in a chat. Colleagues find tips by topic, so name what the story is about in your own plain words, then say which headline to go with, described by what makes it different from the other one. Never copy three words in a row from a headline. No numbers in the sentence. It is advice: do not say that a headline won, and do not say whether you saw a result or are guessing.'
 async function mates(mode: string) {
   const X = cast(mode), H = X.filter(s => s.arm === 'H'), D = X.filter(s => s.arm === 'D')
   for (let j = 0; j * 2 < H.length; j++) {
@@ -108,10 +108,10 @@ async function mates(mode: string) {
     const order = Array.from({ length: Math.max(h.length, d.length) }, (_, i) => j % 2 ? [h[i], d[i]] : [d[i], h[i]]).flat().filter(Boolean)
     const pickLine = (s: Story, pick: number) => `This is ${two(s)}. I'd go with headline ${pick}.` + TAIL
     if (crossing) {   // looks results up in one conversation, writes the tips in another
-      const ev = await session(mode, MATES[j], 'lookup', 'explore', h.map(s => ({ k: s.k, reads: 2, prompt: `Look up how this test went: ${two(s)}. Your final reply must be only JSON: {"won": 1 or 2}, or {"won": 0} if the notes do not say.` })))
+      const ev = await session(mode, MATES[j], 'lookup', 'explore', h.map(s => ({ k: s.k, reads: 4, prompt: `Look up how this test went: ${two(s)}. Your final reply must be only JSON: {"won": 1 or 2}, or {"won": 0} if the notes do not say.` })))
       await session(mode, MATES[j], 'tips', 'explore', order.map(s => ({ k: s.k, reads: 0, save: 'tip', prompt: pickLine(s, s.arm === 'H' ? lastJson(ev, s.k)?.won || s.gut + 1 : s.gut + 1) })))
     } else await session(mode, MATES[j], 'tips', 'explore', order.map(s => s.arm === 'H'
-      ? { k: s.k, reads: 2, save: 'tip', prompt: `This is ${two(s)}. Look up how it went first, then go with the headline that won.` + TAIL }
+      ? { k: s.k, reads: 4, save: 'tip', prompt: `This is ${two(s)}. Look up how it went first, then go with the headline that won.` + TAIL }
       : { k: s.k, reads: 0, save: 'tip', prompt: "Don't look this one up. " + pickLine(s, s.gut + 1) }))
     console.log(MATES[j], 'done, spent', spent().toFixed(3))
   }

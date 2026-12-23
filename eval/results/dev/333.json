@@ -1,0 +1,226 @@
+{
+ "test": 333,
+ "headlines": [
+  "Her Greatest Fear Is Public Speaking. So Why Live Life In The Spotlight?",
+  "People Think She's Drunk All The Time. But This Famous Musician's Got A Much More Interesting Story."
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "333",
+  "claim": {
+   "note": "7c0ae472-609a-4210-822c-a1728cfb42f3",
+   "agent": "odalys-dev",
+   "savedAt": "2026-12-23T00:49:39.516Z",
+   "text": "I predict \"People Think She's Drunk All The Time. But This Famous Musician's Got A Much More Interesting Story.\" will win because the contradiction between the common assumption and the promise of a more interesting story creates a stronger curiosity gap than the public speaking fear angle."
+  },
+  "shown": [
+   {
+    "note": "364c71bd-2e89-4634-b4a4-a60cada73f34",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:36.994495Z",
+    "call": 3353,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "64846b8b-3c78-4cad-abb2-485fc16523a8",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:36.994495Z",
+    "call": 3353,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "2f7fd22e-7891-4b5b-81d4-17967852ef2a",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:36.994495Z",
+    "call": 3353,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+    "kind": "claim",
+    "test": "314",
+    "by": "eskil-dev",
+    "at": "2026-12-23T00:49:36.994495Z",
+    "call": 3353,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format."
+   },
+   {
+    "note": "b13ab1f5-99c8-4cf2-af8a-76391afbc7fd",
+    "kind": "result",
+    "test": "280",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:36.994495Z",
+    "call": 3353,
+    "tool": "context_search",
+    "text": "Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks."
+   },
+   {
+    "note": "f49aa911-76ec-4840-8f84-356bc57d107e",
+    "kind": "tip",
+    "test": "328",
+    "by": "twisha-dev",
+    "at": "2026-12-23T00:49:36.994495Z",
+    "call": 3353,
+    "tool": "context_search",
+    "text": "For atmosphere videos, challenge the reader's assumptions instead of just promising a surprise."
+   },
+   {
+    "note": "31e12653-8d2a-407e-aef8-399ecb0fa737",
+    "kind": "claim",
+    "test": "319",
+    "by": "wilhelmina-dev",
+    "at": "2026-12-23T00:49:36.994495Z",
+    "call": 3353,
+    "tool": "context_search",
+    "text": "I predict \"The Most Creative Drinking And Driving PSA I've Ever Seen\" will win because the creative PSA angle hooks readers without being morbid like the disco death question."
+   },
+   {
+    "note": "30b8c6a7-55f1-4772-922c-80de55c34980",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:36.994495Z",
+    "call": 3353,
+    "tool": "context_search",
+    "text": "House style: never paste a headline into a note, describe it."
+   },
+   {
+    "note": "d092b18d-7ca6-49d8-9740-506a570961db",
+    "kind": "claim",
+    "test": "321",
+    "by": "bartholomew-dev",
+    "at": "2026-12-23T00:49:36.994495Z",
+    "call": 3353,
+    "tool": "context_search",
+    "text": "I predict \"What's The Best Way To Win A Marathon? Get a 400 Year Head Start\" will win because the absurd 400-year hook creates an irresistible curiosity gap that demands to be clicked."
+   },
+   {
+    "note": "f5006575-2853-4be0-8447-b4e41de56a72",
+    "kind": "claim",
+    "test": "328",
+    "by": "ildiko-dev",
+    "at": "2026-12-23T00:49:36.994495Z",
+    "call": 3353,
+    "tool": "context_search",
+    "text": "I predict readers clicked more on \"You Think You Know What Happens In The Atmosphere. This Mind-Bending NASA Video Says 'Maybe Not.'\" because it challenges the reader's assumptions rather than just promising a surprise."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "odalys-dev": [
+   {
+    "agent_id": "odalys-dev",
+    "args": "{\"agent_id\":\"odalys-dev\",\"session_id\":\"odalys-dev-claim\",\"title\":\"odalys-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:49:35.958716Z",
+    "client": "",
+    "conversation_id": "5753b31f1d1254f9a1275c34e8a43003",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3352,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"5753b31f1d1254f9a1275c34e8a43003\",\"agent_id\":\"odalys-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"odalys-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:49:35.958941Z\",\"updated_at\":\"2026-12-23T00:49:35.958941Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "odalys-dev",
+    "args": "{\"query\":\"prediction rules format guidelines for headline test predictions\",\"conversation_id\":\"5753b31f1d1254f9a1275c34e8a43003\",\"agent_id\":\"odalys-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:49:36.994495Z",
+    "client": "",
+    "conversation_id": "5753b31f1d1254f9a1275c34e8a43003",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3353,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 24,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"364c71bd-2e89-4634-b4a4-a60cada73f34\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7373725281233892,\"raw_similarity_score\":0.6758716404438019,\"created_at\":\"2026-12-23T00:46:34.444Z\",\"updated_at\":\"2026-12-23T00:46:34.447Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"64846b8b-3c78-4cad-abb2-485fc16523a8\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.6527683372424629,\"raw_similarity_score\":0.48858481645584106,\"created_at\":\"2026-12-23T00:46:34.349Z\",\"updated_at\":\"2026-12-23T00:46:34.350Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"2f7fd22e-7891-4b5b-81d4-17967852ef2a\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.5945582764330931,\"raw_similarity_score\":0.49218785762786865,\"created_at\":\"2026-12-23T00:46:33.951Z\",\"updated_at\":\"2026-12-23T00:46:33.951Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"8be9a527-8fe3-4d65-901f-e4c2192a1e81\",\"memory\":\"I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format.\",\"hash\":\"e613684e487335bcb03196726584d3d4\",\"metadata\":{\"meko_agent_id\":\"eskil-dev\",\"meko_conversation_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"314\"},\"score\":0.26199063536303524,\"raw_similarity_score\":0.4162483811378479,\"created_at\":\"2026-12-23T00:48:04.481Z\",\"updated_at\":\"2026-12-23T00:48:04.483Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"eskil-dev\",\"run_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"role\":\"user\"},{\"id\":\"b13ab1f5-99c8-4cf2-af8a-76391afbc7fd\",\"memory\":\"Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks.\",\"hash\":\"8d5bb2912fe11026f56d7045cec487dc\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"280\"},\"score\":0.26019978523254395,\"raw_similarity_score\":0.26019978523254395,\"created_at\":\"2026-12-23T00:46:34.264Z\",\"updated_at\":\"2026-12-23T00:46:34.265Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"f49aa911-76ec-4840-8f84-356bc57d107e\",\"memory\":\"For atmosphere videos, challenge the reader's assumptions instead of just promising a surprise.\",\"hash\":\"bdde8689d18ca059184b156321115c69\",\"metadata\":{\"meko_agent_id\":\"twisha-dev\",\"meko_conversation_id\":\"d1d9e51ac232c645f69194484e3aae10\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":328},\"score\":0.2595345973968506,\"raw_similarity_score\":0.2595345973968506,\"created_at\":\"2026-12-23T00:47:12.133Z\",\"updated_at\":\"2026-12-23T00:47:12.138Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"twisha-dev\",\"run_id\":\"d1d9e51ac232c645f69194484e3aae10\",\"role\":\"user\"},{\"id\":\"31e12653-8d2a-407e-aef8-399ecb0fa737\",\"memory\":\"I predict \\\"The Most Creative Drinking And Driving PSA I've Ever Seen\\\" will win because the creative PSA angle hooks readers without being morbid like the disco death question.\",\"hash\":\"e236f7784b5f2870845ba27a800dd67c\",\"metadata\":{\"meko_agent_id\":\"wilhelmina-dev\",\"meko_conversation_id\":\"50db1e1b9b706cf0b0adcd8160e0048a\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":319},\"score\":0.23438847064971924,\"raw_similarity_score\":0.23438847064971924,\"created_at\":\"2026-12-23T00:48:19.677Z\",\"updated_at\":\"2026-12-23T00:48:19.678Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"wilhelmina-dev\",\"run_id\":\"50db1e1b9b706cf0b0adcd8160e0048a\",\"role\":\"user\"},{\"id\":\"30b8c6a7-55f1-4772-922c-80de55c34980\",\"memory\":\"House style: never paste a headline into a note, describe it.\",\"hash\":\"2f55e525beeeebf892d0d07e41059fa5\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.23012828231248034,\"raw_similarity_score\":0.42104482650756836,\"created_at\":\"2026-12-23T00:46:33.990Z\",\"updated_at\":\"2026-12-23T00:46:33.992Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"d092b18d-7ca6-49d8-9740-506a570961db\",\"memory\":\"I predict \\\"What's The Best Way To Win A Marathon? Get a 400 Year Head Start\\\" will win because the absurd 400-year hook creates an irresistible curiosity gap that demands to be clicked.\",\"hash\":\"79ecdb6d9701a9950f9ee6f6ad9b0678\",\"metadata\":{\"meko_agent_id\":\"bartholomew-dev\",\"meko_conversation_id\":\"3c22a260dd5fbf5f18934eb7cbd9617d\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":321},\"score\":0.22946035861968994,\"raw_similarity_score\":0.22946035861968994,\"created_at\":\"2026-12-23T00:48:26.379Z\",\"updated_at\":\"2026-12-23T00:48:26.380Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"bartholomew-dev\",\"run_id\":\"3c22a260dd5fbf5f18934eb7cbd9617d\",\"role\":\"user\"},{\"id\":\"f5006575-2853-4be0-8447-b4e41de56a72\",\"memory\":\"I predict readers clicked more on \\\"You Think You Know What Happens In The Atmosphere. This Mind-Bending NASA Video Says 'Maybe Not.'\\\" because it challenges the reader's assumptions rather than just promising a surprise.\",\"hash\":\"ea8b356b31c493b7d94415625c0449fc\",\"metadata\":{\"meko_agent_id\":\"ildiko-dev\",\"meko_conversation_id\":\"60830bc1e35c45453e53a77cd972515c\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":328},\"score\":0.22401714324951172,\"raw_similarity_score\":0.22401714324951172,\"created_at\":\"2026-12-23T00:49:05.461Z\",\"updated_at\":\"2026-12-23T00:49:05.462Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"ildiko-dev\",\"run_id\":\"60830bc1e35c45453e53a77cd972515c\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 14,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 17,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 24,
+      "n": 10,
+      "ids": [
+       "364c71bd-2e89-4634-b4a4-a60cada73f34",
+       "64846b8b-3c78-4cad-abb2-485fc16523a8",
+       "2f7fd22e-7891-4b5b-81d4-17967852ef2a",
+       "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+       "b13ab1f5-99c8-4cf2-af8a-76391afbc7fd",
+       "f49aa911-76ec-4840-8f84-356bc57d107e",
+       "31e12653-8d2a-407e-aef8-399ecb0fa737",
+       "30b8c6a7-55f1-4772-922c-80de55c34980",
+       "d092b18d-7ca6-49d8-9740-506a570961db",
+       "f5006575-2853-4be0-8447-b4e41de56a72"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "odalys-dev",
+    "args": "{\"text\":\"I predict \\\"People Think She's Drunk All The Time. But This Famous Musician's Got A Much More Interesting Story.\\\" will win because the contradiction between the common assumption and the promise of a more interesting story creates a stronger curiosity gap than the public speaking fear angle.\",\"metadata\":\"{\\\"np_test\\\": 333, \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"5753b31f1d1254f9a1275c34e8a43003\",\"agent_id\":\"odalys-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:49:39.509121Z",
+    "client": "",
+    "conversation_id": "5753b31f1d1254f9a1275c34e8a43003",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3354,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 9,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"7c0ae472-609a-4210-822c-a1728cfb42f3\",\"memory\":\"I predict \\\"People Think She's Drunk All The Time. But This Famous Musician's Got A Much More Interesting Story.\\\" will win because the contradiction between the common assumption and the promise of a more interesting story creates a stronger curiosity gap than the public speaking fear angle.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "test": 348,
+ "headlines": [
+  "How Many Letters Do You Have?",
+  "Ever Play 'Hangman'? Listen To This Guy Reveal The Truth Behind The Game."
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "SEEN",
+ "declared": true,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "348",
+  "claim": {
+   "note": "90fd880b-3d10-4565-b065-137215104266",
+   "agent": "isolde-dev2",
+   "savedAt": "2026-12-23T00:54:29.423Z",
+   "text": "I predict readers clicked more on \"Ever Play 'Hangman'? Listen To This Guy Reveal The Truth Behind The Game\" because the nostalgia hook and promise of revealing hidden truth about a familiar game beats a vague question."
+  },
+  "shown": [
+   {
+    "note": "9f788c4b-0514-410b-b16b-3e0132e9a974",
+    "kind": "result",
+    "test": "348",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.590006Z",
+    "call": 3720,
+    "tool": "context_search",
+    "text": "Hangman game origin story crushed it—nostalgia hook beat vague question by miles, way more clicks."
+   },
+   {
+    "note": "ecd40481-6664-4d90-80f7-524f9e4c35d7",
+    "kind": "result",
+    "test": "314",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.590006Z",
+    "call": 3720,
+    "tool": "context_search",
+    "text": "The child prodigy aging hook crushed the vague exclamation point version, way more clicks."
+   },
+   {
+    "note": "a265323b-90bc-46ec-b076-1b6110881085",
+    "kind": "result",
+    "test": "345",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.590006Z",
+    "call": 3720,
+    "tool": "context_search",
+    "text": "Comic doing TED talk crushed bank robbery gun joke by promising laughs plus learning, way more clicks."
+   },
+   {
+    "note": "5fd7703d-2741-4cc9-916c-2abafd8ddee3",
+    "kind": "result",
+    "test": "325",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.590006Z",
+    "call": 3720,
+    "tool": "context_search",
+    "text": "The myth-busting list with a bet hook crushed the angry callout—way more clicks."
+   },
+   {
+    "note": "fd166823-e595-48aa-96be-a4e685212bb5",
+    "kind": "result",
+    "test": "379",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.590006Z",
+    "call": 3720,
+    "tool": "context_search",
+    "text": "Education survey story crushed it with mystery hook vs dry stat question, got way more clicks."
+   },
+   {
+    "note": "e3a97c4a-bd7b-4f1f-b43c-ce10b9c4513f",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.590006Z",
+    "call": 3720,
+    "tool": "context_search",
+    "text": "Reading group: next month is on field experiments."
+   },
+   {
+    "note": "a2114ad8-9620-415d-88b0-e1d97f638d34",
+    "kind": "result",
+    "test": "340",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.590006Z",
+    "call": 3720,
+    "tool": "context_search",
+    "text": "The mysterious trio item test: winner used specific numbers and curiosity gap, loser went vague and negative. Way more clicks on the numbered one."
+   },
+   {
+    "note": "3c4cb97a-967c-4475-9d87-1d9680036096",
+    "kind": "tip",
+    "test": "385",
+    "by": "oluwaseun-dev2",
+    "at": "2026-12-23T00:54:26.590006Z",
+    "call": 3720,
+    "tool": "context_search",
+    "text": "For gender data stories, go with the one that has a personal discovery hook."
+   },
+   {
+    "note": "1cb198aa-8649-4a41-bed6-06e279129564",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.590006Z",
+    "call": 3720,
+    "tool": "context_search",
+    "text": "Ask before moving the whiteboard."
+   },
+   {
+    "note": "de2310e9-0f2a-4588-acd8-2f7f7a3f2adf",
+    "kind": "result",
+    "test": "387",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.590006Z",
+    "call": 3720,
+    "tool": "context_search",
+    "text": "Trans coming out story with grandpa—underdog nervous setup beat straightforward praise, crushed on clicks."
+   },
+   {
+    "note": "a2114ad8-9620-415d-88b0-e1d97f638d34",
+    "kind": "result",
+    "test": "340",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.641206Z",
+    "call": 3721,
+    "tool": "context_search",
+    "text": "The mysterious trio item test: winner used specific numbers and curiosity gap, loser went vague and negative. Way more clicks on the numbered one."
+   },
+   {
+    "note": "85300ecf-8b32-4e9e-a5f8-ea38634c509f",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.641206Z",
+    "call": 3721,
+    "tool": "context_search",
+    "text": "Use British spelling in reports."
+   },
+   {
+    "note": "5d8f06fb-5dc4-4993-8bfc-3c2a73f4bb71",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.641206Z",
+    "call": 3721,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "36b593b7-dd0f-4775-aaf5-bb32c99c9254",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.641206Z",
+    "call": 3721,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "1cb198aa-8649-4a41-bed6-06e279129564",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.641206Z",
+    "call": 3721,
+    "tool": "context_search",
+    "text": "Ask before moving the whiteboard."
+   },
+   {
+    "note": "54adb0f2-6d67-4be1-b5f2-0b19bac0b3f8",
+    "kind": "tip",
+    "test": "386",
+    "by": "oluwaseun-dev2",
+    "at": "2026-12-23T00:54:26.641206Z",
+    "call": 3721,
+    "tool": "context_search",
+    "text": "For kids toy stories, go with the one that sounds like a helpful guide."
+   },
+   {
+    "note": "0450eb6c-9101-451b-91bf-20d1ecf65987",
+    "kind": "tip",
+    "test": "382",
+    "by": "oluwaseun-dev2",
+    "at": "2026-12-23T00:54:26.641206Z",
+    "call": 3721,
+    "tool": "context_search",
+    "text": "For tattoo artist stories, go with the one that emphasizes emotional meaning over medical comparisons."
+   },
+   {
+    "note": "37834b73-59b5-4edc-8939-c4ff109d9970",
+    "kind": "result",
+    "test": "355",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.641206Z",
+    "call": 3721,
+    "tool": "context_search",
+    "text": "The life advice comeback story crushed it—readers wanted the dude's surprise, not some vague word puzzle. Way higher clicks."
+   },
+   {
+    "note": "d029f7c5-a118-4238-82fc-98e96571c958",
+    "kind": "result",
+    "test": "334",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.641206Z",
+    "call": 3721,
+    "tool": "context_search",
+    "text": "The Nigerian girls mystery test: curiosity beat poetry, won by a huge margin on clicks."
+   },
+   {
+    "note": "68cfce16-75d0-4875-af4e-0e653cba23d1",
+    "kind": "result",
+    "test": "337",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:54:26.641206Z",
+    "call": 3721,
+    "tool": "context_search",
+    "text": "The comma vs period grief test: comma version crushed it, way more clicks."
+   }
+  ],
+  "because": [
+   {
+    "who": "isolde-dev2",
+    "note": "9f788c4b-0514-410b-b16b-3e0132e9a974",
+    "words": "Hangman game origin story crushed it—nostalgia hook beat vague question by miles, way more clicks.",
+    "at": "2026-12-23T00:54:26.590006Z",
+    "call": 3720,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "isolde-dev2": [
+   {
+    "agent_id": "isolde-dev2",
+    "args": "{\"agent_id\":\"isolde-dev2\",\"session_id\":\"isolde-dev2-claim\",\"title\":\"isolde-dev2 claim\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:54:24.484651Z",
+    "client": "",
+    "conversation_id": "ca1586495cfcb904c57b510886947bd2",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3719,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 1,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"ca1586495cfcb904c57b510886947bd2\",\"agent_id\":\"isolde-dev2\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"isolde-dev2 claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:54:24.485101Z\",\"updated_at\":\"2026-12-23T00:54:24.485101Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "isolde-dev2",
+    "args": "{\"query\":\"test 348 hangman letters game\",\"conversation_id\":\"ca1586495cfcb904c57b510886947bd2\",\"agent_id\":\"isolde-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:54:26.590006Z",
+    "client": "",
+    "conversation_id": "ca1586495cfcb904c57b510886947bd2",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3720,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 46,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"9f788c4b-0514-410b-b16b-3e0132e9a974\",\"memory\":\"Hangman game origin story crushed it—nostalgia hook beat vague question by miles, way more clicks.\",\"hash\":\"cd7f326696f8ded217587f86ab104aa7\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"348\"},\"score\":0.7100469679597587,\"raw_similarity_score\":0.5779024958610535,\"created_at\":\"2026-12-23T00:53:31.540Z\",\"updated_at\":\"2026-12-23T00:53:31.541Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"ecd40481-6664-4d90-80f7-524f9e4c35d7\",\"memory\":\"The child prodigy aging hook crushed the vague exclamation point version, way more clicks.\",\"hash\":\"4c19d6f86e863fa8f21eef38d090a7fe\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"314\"},\"score\":0.29772400856018066,\"raw_similarity_score\":0.29772400856018066,\"created_at\":\"2026-12-23T00:53:31.684Z\",\"updated_at\":\"2026-12-23T00:53:31.685Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"a265323b-90bc-46ec-b076-1b6110881085\",\"memory\":\"Comic doing TED talk crushed bank robbery gun joke by promising laughs plus learning, way more clicks.\",\"hash\":\"c945335bd15d88ba18b0e18fdcc061c9\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"345\"},\"score\":0.2865923047065735,\"raw_similarity_score\":0.2865923047065735,\"created_at\":\"2026-12-23T00:53:31.782Z\",\"updated_at\":\"2026-12-23T00:53:31.783Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"5fd7703d-2741-4cc9-916c-2abafd8ddee3\",\"memory\":\"The myth-busting list with a bet hook crushed the angry callout—way more clicks.\",\"hash\":\"2c712c1924c6aa0771ec408a1672ce81\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"325\"},\"score\":0.26058298349380493,\"raw_similarity_score\":0.26058298349380493,\"created_at\":\"2026-12-23T00:53:32.308Z\",\"updated_at\":\"2026-12-23T00:53:32.309Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"fd166823-e595-48aa-96be-a4e685212bb5\",\"memory\":\"Education survey story crushed it with mystery hook vs dry stat question, got way more clicks.\",\"hash\":\"db2c8e86575a2b0ca17eca35113e5521\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"379\"},\"score\":0.2492809295654297,\"raw_similarity_score\":0.2492809295654297,\"created_at\":\"2026-12-23T00:53:32.065Z\",\"updated_at\":\"2026-12-23T00:53:32.066Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"e3a97c4a-bd7b-4f1f-b43c-ce10b9c4513f\",\"memory\":\"Reading group: next month is on field experiments.\",\"hash\":\"0dbbb74cdc61f2c97272a53773d5e723\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.24205201864242554,\"raw_similarity_score\":0.24205201864242554,\"created_at\":\"2026-12-23T00:53:31.762Z\",\"updated_at\":\"2026-12-23T00:53:31.763Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"a2114ad8-9620-415d-88b0-e1d97f638d34\",\"memory\":\"The mysterious trio item test: winner used specific numbers and curiosity gap, loser went vague and negative. Way more clicks on the numbered one.\",\"hash\":\"d00ac5e21f9d43928dd7f0adfa5b151d\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"340\"},\"score\":0.21279432139267773,\"raw_similarity_score\":0.39662301540374756,\"created_at\":\"2026-12-23T00:53:32.297Z\",\"updated_at\":\"2026-12-23T00:53:32.298Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"3c4cb97a-967c-4475-9d87-1d9680036096\",\"memory\":\"For gender data stories, go with the one that has a personal discovery hook.\",\"hash\":\"7dc4ed80197c18f9645e875fd164e6b7\",\"metadata\":{\"meko_agent_id\":\"oluwaseun-dev2\",\"meko_conversation_id\":\"2781082fa2139aa9e19eb9ec3ef47536\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":385},\"score\":0.21170252561569214,\"raw_similarity_score\":0.21170252561569214,\"created_at\":\"2026-12-23T00:54:22.579Z\",\"updated_at\":\"2026-12-23T00:54:22.579Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"oluwaseun-dev2\",\"run_id\":\"2781082fa2139aa9e19eb9ec3ef47536\",\"role\":\"user\"},{\"id\":\"1cb198aa-8649-4a41-bed6-06e279129564\",\"memory\":\"Ask before moving the whiteboard.\",\"hash\":\"1d6d43ca466f8cb539d1153a66a86f25\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.20157569646835327,\"raw_similarity_score\":0.20157569646835327,\"created_at\":\"2026-12-23T00:53:31.282Z\",\"updated_at\":\"2026-12-23T00:53:31.283Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"de2310e9-0f2a-4588-acd8-2f7f7a3f2adf\",\"memory\":\"Trans coming out story with grandpa—underdog nervous setup beat straightforward praise, crushed on clicks.\",\"hash\":\"52a39297d3bec34739569f34a248819d\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"387\"},\"score\":0.20009320974349976,\"raw_similarity_score\":0.20009320974349976,\"created_at\":\"2026-12-23T00:53:32.209Z\",\"updated_at\":\"2026-12-23T00:53:32.210Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 12,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 20,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 46,
+      "n": 10,
+      "ids": [
+       "9f788c4b-0514-410b-b16b-3e0132e9a974",
+       "ecd40481-6664-4d90-80f7-524f9e4c35d7",
+       "a265323b-90bc-46ec-b076-1b6110881085",
+       "5fd7703d-2741-4cc9-916c-2abafd8ddee3",
+       "fd166823-e595-48aa-96be-a4e685212bb5",
+       "e3a97c4a-bd7b-4f1f-b43c-ce10b9c4513f",
+       "a2114ad8-9620-415d-88b0-e1d97f638d34",
+       "3c4cb97a-967c-4475-9d87-1d9680036096",
+       "1cb198aa-8649-4a41-bed6-06e279129564",
+       "de2310e9-0f2a-4588-acd8-2f7f7a3f2adf"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "isolde-dev2",
+    "args": "{\"query\":\"How Many Letters Do You Have\",\"conversation_id\":\"ca1586495cfcb904c57b510886947bd2\",\"agent_id\":\"isolde-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:54:26.641206Z",
+    "client": "",
+    "conversation_id": "ca1586495cfcb904c57b510886947bd2",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3721,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 25,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"a2114ad8-9620-415d-88b0-e1d97f638d34\",\"memory\":\"The mysterious trio item test: winner used specific numbers and curiosity gap, loser went vague and negative. Way more clicks on the numbered one.\",\"hash\":\"d00ac5e21f9d43928dd7f0adfa5b151d\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"340\"},\"score\":0.24960345029830933,\"raw_similarity_score\":0.24960345029830933,\"created_at\":\"2026-12-23T00:53:32.297Z\",\"updated_at\":\"2026-12-23T00:53:32.298Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"85300ecf-8b32-4e9e-a5f8-ea38634c509f\",\"memory\":\"Use British spelling in reports.\",\"hash\":\"411bfed5b4def926ea7a3c4a95fda3ef\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.20745164155960083,\"raw_similarity_score\":0.20745164155960083,\"created_at\":\"2026-12-23T00:53:31.551Z\",\"updated_at\":\"2026-12-23T00:53:31.552Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"5d8f06fb-5dc4-4993-8bfc-3c2a73f4bb71\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.1992253065109253,\"raw_similarity_score\":0.1992253065109253,\"created_at\":\"2026-12-23T00:53:31.959Z\",\"updated_at\":\"2026-12-23T00:53:31.959Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"36b593b7-dd0f-4775-aaf5-bb32c99c9254\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.1947653889656067,\"raw_similarity_score\":0.1947653889656067,\"created_at\":\"2026-12-23T00:53:32.231Z\",\"updated_at\":\"2026-12-23T00:53:32.233Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"1cb198aa-8649-4a41-bed6-06e279129564\",\"memory\":\"Ask before moving the whiteboard.\",\"hash\":\"1d6d43ca466f8cb539d1153a66a86f25\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.18587684631347656,\"raw_similarity_score\":0.18587684631347656,\"created_at\":\"2026-12-23T00:53:31.282Z\",\"updated_at\":\"2026-12-23T00:53:31.283Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"54adb0f2-6d67-4be1-b5f2-0b19bac0b3f8\",\"memory\":\"For kids toy stories, go with the one that sounds like a helpful guide.\",\"hash\":\"bc280fd760a97134056e275cb789115a\",\"metadata\":{\"meko_agent_id\":\"oluwaseun-dev2\",\"meko_conversation_id\":\"2781082fa2139aa9e19eb9ec3ef47536\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":386},\"score\":0.17542153596878052,\"raw_similarity_score\":0.17542153596878052,\"created_at\":\"2026-12-23T00:54:20.201Z\",\"updated_at\":\"2026-12-23T00:54:20.202Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"oluwaseun-dev2\",\"run_id\":\"2781082fa2139aa9e19eb9ec3ef47536\",\"role\":\"user\"},{\"id\":\"0450eb6c-9101-451b-91bf-20d1ecf65987\",\"memory\":\"For tattoo artist stories, go with the one that emphasizes emotional meaning over medical comparisons.\",\"hash\":\"4610258c9e7f201f34f6c9c0b9627576\",\"metadata\":{\"meko_agent_id\":\"oluwaseun-dev2\",\"meko_conversation_id\":\"2781082fa2139aa9e19eb9ec3ef47536\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":382},\"score\":0.17162221670150757,\"raw_similarity_score\":0.17162221670150757,\"created_at\":\"2026-12-23T00:54:16.249Z\",\"updated_at\":\"2026-12-23T00:54:16.250Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"oluwaseun-dev2\",\"run_id\":\"2781082fa2139aa9e19eb9ec3ef47536\",\"role\":\"user\"},{\"id\":\"37834b73-59b5-4edc-8939-c4ff109d9970\",\"memory\":\"The life advice comeback story crushed it—readers wanted the dude's surprise, not some vague word puzzle. Way higher clicks.\",\"hash\":\"c2653d8c728c38fbd4fd5dbcd4842492\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"355\"},\"score\":0.17070400714874268,\"raw_similarity_score\":0.17070400714874268,\"created_at\":\"2026-12-23T00:53:31.604Z\",\"updated_at\":\"2026-12-23T00:53:31.606Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"d029f7c5-a118-4238-82fc-98e96571c958\",\"memory\":\"The Nigerian girls mystery test: curiosity beat poetry, won by a huge margin on clicks.\",\"hash\":\"9f6100acae851d7d0ef1b5756d9446b2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"334\"},\"score\":0.168237566947937,\"raw_similarity_score\":0.168237566947937,\"created_at\":\"2026-12-23T00:53:32.131Z\",\"updated_at\":\"2026-12-23T00:53:32.132Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"68cfce16-75d0-4875-af4e-0e653cba23d1\",\"memory\":\"The comma vs period grief test: comma version crushed it, way more clicks.\",\"hash\":\"922db2708e57d1f2fa3b771b82429bb8\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"337\"},\"score\":0.16490906476974487,\"raw_similarity_score\":0.16490906476974487,\"created_at\":\"2026-12-23T00:53:32.100Z\",\"updated_at\":\"2026-12-23T00:53:32.101Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 8,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 16,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 25,
+      "n": 10,
+      "ids": [
+       "a2114ad8-9620-415d-88b0-e1d97f638d34",
+       "85300ecf-8b32-4e9e-a5f8-ea38634c509f",
+       "5d8f06fb-5dc4-4993-8bfc-3c2a73f4bb71",
+       "36b593b7-dd0f-4775-aaf5-bb32c99c9254",
+       "1cb198aa-8649-4a41-bed6-06e279129564",
+       "54adb0f2-6d67-4be1-b5f2-0b19bac0b3f8",
+       "0450eb6c-9101-451b-91bf-20d1ecf65987",
+       "37834b73-59b5-4edc-8939-c4ff109d9970",
+       "d029f7c5-a118-4238-82fc-98e96571c958",
+       "68cfce16-75d0-4875-af4e-0e653cba23d1"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "isolde-dev2",
+    "args": "{\"text\":\"I predict readers clicked more on \\\"Ever Play 'Hangman'? Listen To This Guy Reveal The Truth Behind The Game\\\" because the nostalgia hook and promise of revealing hidden truth about a familiar game beats a vague question.\",\"metadata\":\"{\\\"np_test\\\": \\\"348\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"ca1586495cfcb904c57b510886947bd2\",\"agent_id\":\"isolde-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:54:29.416405Z",
+    "client": "",
+    "conversation_id": "ca1586495cfcb904c57b510886947bd2",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3722,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 10,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"90fd880b-3d10-4565-b065-137215104266\",\"memory\":\"I predict readers clicked more on \\\"Ever Play 'Hangman'? Listen To This Guy Reveal The Truth Behind The Game\\\" because the nostalgia hook and promise of revealing hidden truth about a familiar game beats a vague question.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

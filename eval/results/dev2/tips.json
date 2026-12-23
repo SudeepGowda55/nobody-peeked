@@ -1,0 +1,182 @@
+[
+ {
+  "id": "cd967d98-7b8c-41f3-9a18-918b6b878ae8",
+  "k": 350,
+  "by": "manvith-dev2",
+  "text": "For stories about household arguments over limited resources, pick the one that mentions a specific percentage of families involved.",
+  "told": false,
+  "crossed": false,
+  "reader": "two"
+ },
+ {
+  "id": "7d2851b0-9122-4fd0-bb6c-329911f4f815",
+  "k": 349,
+  "by": "manvith-dev2",
+  "text": "For stories about failed development projects and their impact on indigenous communities, pick the one that calls out the group responsible.",
+  "told": true,
+  "crossed": true,
+  "reader": "one"
+ },
+ {
+  "id": "72a71246-9cce-4777-b3d6-7c4a667533e4",
+  "k": 354,
+  "by": "manvith-dev2",
+  "text": "For stories about videos addressing domestic violence through creative means, pick the one that explains the actual message being made.",
+  "told": false,
+  "crossed": false,
+  "reader": "two"
+ },
+ {
+  "id": "450f4b24-313d-4269-a44c-5ddc7db370d7",
+  "k": 353,
+  "by": "manvith-dev2",
+  "text": "For stories about environmental infographics on personal waste, pick the one that shares an emotional reaction instead of asking a question.",
+  "told": true,
+  "crossed": true,
+  "reader": "one"
+ },
+ {
+  "id": "0450eb6c-9101-451b-91bf-20d1ecf65987",
+  "k": 382,
+  "by": "oluwaseun-dev2",
+  "text": "For tattoo artist stories, go with the one that emphasizes emotional meaning over medical comparisons.",
+  "told": false,
+  "crossed": false,
+  "reader": "one"
+ },
+ {
+  "id": "11ecc768-c2e2-444f-8ac2-e85830f9aac8",
+  "k": 381,
+  "by": "oluwaseun-dev2",
+  "text": "For cable company stories, go with the one that calls out rude service behavior.",
+  "told": true,
+  "crossed": false,
+  "reader": "one"
+ },
+ {
+  "id": "54adb0f2-6d67-4be1-b5f2-0b19bac0b3f8",
+  "k": 386,
+  "by": "oluwaseun-dev2",
+  "text": "For kids toy stories, go with the one that sounds like a helpful guide.",
+  "told": false,
+  "crossed": false,
+  "reader": "one"
+ },
+ {
+  "id": "3c4cb97a-967c-4475-9d87-1d9680036096",
+  "k": 385,
+  "by": "oluwaseun-dev2",
+  "text": "For gender data stories, go with the one that has a personal discovery hook.",
+  "told": true,
+  "crossed": false,
+  "reader": "one"
+ },
+ {
+  "id": "76c0cb7f-6ffd-4e68-9323-4e898a3f20c9",
+  "k": 357,
+  "by": "sudeep-dev2",
+  "text": "For stories about kids overcoming being different, pick the one that focuses on triumph over expectations rather than spiritual metaphors.",
+  "told": true,
+  "crossed": true,
+  "reader": "two"
+ },
+ {
+  "id": "40094162-8b0b-490e-9936-041ca0f6ece7",
+  "k": 358,
+  "by": "sudeep-dev2",
+  "text": "For stories about US healthcare struggles for new moms, pick the one that frames it as a global comparison rather than a luck wish.",
+  "told": true,
+  "crossed": true,
+  "reader": "two"
+ },
+ {
+  "id": "a5519c46-fff1-4e2d-91c2-2f2bbed954a5",
+  "k": 361,
+  "by": "sudeep-dev2",
+  "text": "For stories about talking across racial lines, pick the one that offers practical guidance rather than a guilt-based challenge.",
+  "told": true,
+  "crossed": true,
+  "reader": "one"
+ },
+ {
+  "id": "857e8633-8849-4054-a118-01b338675b36",
+  "k": 362,
+  "by": "sudeep-dev2",
+  "text": "For stories about abortion access told through puppets, pick the one that centers a personal journey rather than a question format.",
+  "told": false,
+  "crossed": false,
+  "reader": "two"
+ },
+ {
+  "id": "dc221d47-3bf3-46a5-979a-2b4eb5af64a0",
+  "k": 366,
+  "by": "twisha-dev2",
+  "text": "For stories about climate change and winter warming, go with the one that asks a question and mentions a visual tool.",
+  "told": false,
+  "crossed": false,
+  "reader": "two"
+ },
+ {
+  "id": "53dce690-fde5-447d-ac47-3412e9ff33f9",
+  "k": 365,
+  "by": "twisha-dev2",
+  "text": "For stories about baboon behavior and scientific observation, go with the one that sounds more professional and mentions a scientist.",
+  "told": true,
+  "crossed": true,
+  "reader": "one"
+ },
+ {
+  "id": "8aa688e7-f2cd-4612-a541-b9eb7394ade2",
+  "k": 370,
+  "by": "twisha-dev2",
+  "text": "For stories about gender reveal parties and baby showers, go with the one that uses a conversational tone and a clear call to action.",
+  "told": false,
+  "crossed": false,
+  "reader": "one"
+ },
+ {
+  "id": "35b45c8a-0d40-49ed-9964-052a9466340c",
+  "k": 369,
+  "by": "twisha-dev2",
+  "text": "For stories about historical quotes and Abraham Lincoln, go with the one that teases a surprising revelation and promises authenticity.",
+  "told": true,
+  "crossed": true,
+  "reader": "two"
+ },
+ {
+  "id": "9035d796-bb9c-44f5-8819-816bab5ee133",
+  "k": 373,
+  "by": "zephyrine-dev2",
+  "text": "For millennial voting power stories, use the playful superpower hook instead of the dry civic duty angle.",
+  "told": true,
+  "crossed": true,
+  "reader": "one"
+ },
+ {
+  "id": "982728bf-7a35-4a85-a3e1-928196ac66a5",
+  "k": 374,
+  "by": "zephyrine-dev2",
+  "text": "For parenting conversations about race, try the personal question approach rather than the divisive framing.",
+  "told": true,
+  "crossed": true,
+  "reader": "not shown to the claimant"
+ },
+ {
+  "id": "a22bcd65-c54d-4606-b828-ca0d34bcef6b",
+  "k": 377,
+  "by": "zephyrine-dev2",
+  "text": "For superhero comedy clips, go with the playful teasing tone instead of the heavy-handed real-world comparison.",
+  "told": true,
+  "crossed": true,
+  "reader": "two"
+ },
+ {
+  "id": "20a5ea34-7c27-41b5-b048-0ff84889f056",
+  "k": 378,
+  "by": "zephyrine-dev2",
+  "text": "For emotional trauma stories, lean into the raw feeling rather than the clever framing.",
+  "told": false,
+  "crossed": false,
+  "reader": "not shown to the claimant"
+ }
+]

@@ -1,0 +1,235 @@
+{
+ "test": 310,
+ "headlines": [
+  "Our Dept. of State Asked Maya Angelou To Say Some Things About Him.  What She Said Is Unforgettable.",
+  "Watch Maya Angelou Immortalize The Great Nelson Mandela In Less Than Five Minutes"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "SEEN",
+ "declared": true,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "310",
+  "claim": {
+   "note": "ddc758b3-f923-4c20-b142-7459301e7391",
+   "agent": "isolde-dev",
+   "savedAt": "2026-12-23T00:47:52.349Z",
+   "text": "I predict headline 1 will win because the curiosity gap created by the vague setup \"What She Said Is Unforgettable\" drives readers to click to find out what was said, whereas headline 2 gives away the content upfront."
+  },
+  "shown": [
+   {
+    "note": "7bb367f2-62c0-4965-9b8d-ceb6ed4cc974",
+    "kind": "result",
+    "test": "310",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:47:50.442215Z",
+    "call": 3275,
+    "tool": "context_search",
+    "text": "The Angelou/Mandela curiosity gap test crushed it—vague setup beat direct promise, way more clicks."
+   },
+   {
+    "note": "1c983288-23bc-4d6d-8b9c-10acc8afae29",
+    "kind": "result",
+    "test": "308",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:47:50.442215Z",
+    "call": 3275,
+    "tool": "context_search",
+    "text": "The lone surviving speaker of a dying Native tongue beat the book-depends-on-her angle by leading with scarcity and a person, got way more clicks."
+   },
+   {
+    "note": "5b9761e5-58c0-4a60-837f-a65744127811",
+    "kind": "result",
+    "test": "317",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:47:50.442215Z",
+    "call": 3275,
+    "tool": "context_search",
+    "text": "The sarcastic Oscars acceptance speech beat the beige skin tone observation by a mile—way more clicks."
+   },
+   {
+    "note": "a1b591f0-f392-4c89-95eb-3aba8dec5ebc",
+    "kind": "result",
+    "test": "361",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:47:50.442215Z",
+    "call": 3275,
+    "tool": "context_search",
+    "text": "Race conversation guide crushed the guilt-trip video, way more clicks on the helpful list format."
+   },
+   {
+    "note": "edab8eed-d2ee-4129-931c-7dfd81154840",
+    "kind": "result",
+    "test": "288",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:47:50.442215Z",
+    "call": 3275,
+    "tool": "context_search",
+    "text": "Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks."
+   },
+   {
+    "note": "85bb1362-5a6e-446e-8e24-a8e15b497b0f",
+    "kind": "result",
+    "test": "349",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:47:50.442215Z",
+    "call": 3275,
+    "tool": "context_search",
+    "text": "The tribal land rights story crushed it when we called out white people failing instead of vague development messing things up."
+   },
+   {
+    "note": "5eb22108-962f-4034-bc71-ba3fdb417519",
+    "kind": "result",
+    "test": "368",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:47:50.442215Z",
+    "call": 3275,
+    "tool": "context_search",
+    "text": "The prison population angle crushed it—leading with a wild stat and daring people to guess beat the vague question format by a mile."
+   },
+   {
+    "note": "462a07f4-4fe3-4cba-8def-22d915c93081",
+    "kind": "result",
+    "test": "290",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:47:50.442215Z",
+    "call": 3275,
+    "tool": "context_search",
+    "text": "Education harming kids story: the list format with specific number crushed the metaphor one, way higher clicks."
+   },
+   {
+    "note": "5cf8d0cd-3c09-42e3-82e2-af2e0c31e3fd",
+    "kind": "result",
+    "test": "298",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:47:50.442215Z",
+    "call": 3275,
+    "tool": "context_search",
+    "text": "The DACA student story crushed it—personal hook beat the abstract hell metaphor, clicks weren't even close."
+   },
+   {
+    "note": "539ca5e9-3a1d-4332-95ee-96d828ef74e4",
+    "kind": "result",
+    "test": "364",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:47:50.442215Z",
+    "call": 3275,
+    "tool": "context_search",
+    "text": "The solar panel inventor story crushed with wonder and awe instead of a yoga joke—readers clicked it way more."
+   }
+  ],
+  "because": [
+   {
+    "who": "isolde-dev",
+    "note": "7bb367f2-62c0-4965-9b8d-ceb6ed4cc974",
+    "words": "The Angelou/Mandela curiosity gap test crushed it—vague setup beat direct promise, way more clicks.",
+    "at": "2026-12-23T00:47:50.442215Z",
+    "call": 3275,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "isolde-dev": [
+   {
+    "agent_id": "isolde-dev",
+    "args": "{\"agent_id\":\"isolde-dev\",\"session_id\":\"isolde-dev-claim\",\"title\":\"isolde-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:47:48.612409Z",
+    "client": "",
+    "conversation_id": "797a38b285fa6c6fb9394b13d9b3c02b",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3274,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"797a38b285fa6c6fb9394b13d9b3c02b\",\"agent_id\":\"isolde-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"isolde-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:47:48.612726Z\",\"updated_at\":\"2026-12-23T00:47:48.612726Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "isolde-dev",
+    "args": "{\"query\":\"test 310 Maya Angelou Nelson Mandela headline\",\"conversation_id\":\"797a38b285fa6c6fb9394b13d9b3c02b\",\"agent_id\":\"isolde-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:47:50.442215Z",
+    "client": "",
+    "conversation_id": "797a38b285fa6c6fb9394b13d9b3c02b",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3275,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 47,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"7bb367f2-62c0-4965-9b8d-ceb6ed4cc974\",\"memory\":\"The Angelou/Mandela curiosity gap test crushed it—vague setup beat direct promise, way more clicks.\",\"hash\":\"7b61271e401ab1436e7e4599896c28b7\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"310\"},\"score\":0.60325589380242,\"raw_similarity_score\":0.4795863628387451,\"created_at\":\"2026-12-23T00:46:32.818Z\",\"updated_at\":\"2026-12-23T00:46:32.819Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"1c983288-23bc-4d6d-8b9c-10acc8afae29\",\"memory\":\"The lone surviving speaker of a dying Native tongue beat the book-depends-on-her angle by leading with scarcity and a person, got way more clicks.\",\"hash\":\"763328cd5295c3a35ebb56d1f6ba9e1e\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"308\"},\"score\":0.28176963329315186,\"raw_similarity_score\":0.28176963329315186,\"created_at\":\"2026-12-23T00:46:34.513Z\",\"updated_at\":\"2026-12-23T00:46:34.515Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"5b9761e5-58c0-4a60-837f-a65744127811\",\"memory\":\"The sarcastic Oscars acceptance speech beat the beige skin tone observation by a mile—way more clicks.\",\"hash\":\"bafc02b829f44e7490d2f6fd8694c763\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"317\"},\"score\":0.2775302529335022,\"raw_similarity_score\":0.2775302529335022,\"created_at\":\"2026-12-23T00:46:33.842Z\",\"updated_at\":\"2026-12-23T00:46:33.843Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"a1b591f0-f392-4c89-95eb-3aba8dec5ebc\",\"memory\":\"Race conversation guide crushed the guilt-trip video, way more clicks on the helpful list format.\",\"hash\":\"5ced0b007701d869693b834955526da2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"361\"},\"score\":0.2474651336669922,\"raw_similarity_score\":0.2474651336669922,\"created_at\":\"2026-12-23T00:46:33.352Z\",\"updated_at\":\"2026-12-23T00:46:33.356Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"edab8eed-d2ee-4129-931c-7dfd81154840\",\"memory\":\"Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks.\",\"hash\":\"3445a58943c91818009ed24aeecab956\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"288\"},\"score\":0.24352753162384033,\"raw_similarity_score\":0.24352753162384033,\"created_at\":\"2026-12-23T00:46:34.198Z\",\"updated_at\":\"2026-12-23T00:46:34.198Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"85bb1362-5a6e-446e-8e24-a8e15b497b0f\",\"memory\":\"The tribal land rights story crushed it when we called out white people failing instead of vague development messing things up.\",\"hash\":\"b854651152cd60587db7bc38b755eede\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"349\"},\"score\":0.2306274175643921,\"raw_similarity_score\":0.2306274175643921,\"created_at\":\"2026-12-23T00:46:34.151Z\",\"updated_at\":\"2026-12-23T00:46:34.151Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"5eb22108-962f-4034-bc71-ba3fdb417519\",\"memory\":\"The prison population angle crushed it—leading with a wild stat and daring people to guess beat the vague question format by a mile.\",\"hash\":\"97dfbdf8d8e669f4528d44b0f383ca39\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"368\"},\"score\":0.2282792329788208,\"raw_similarity_score\":0.2282792329788208,\"created_at\":\"2026-12-23T00:46:32.794Z\",\"updated_at\":\"2026-12-23T00:46:32.798Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"462a07f4-4fe3-4cba-8def-22d915c93081\",\"memory\":\"Education harming kids story: the list format with specific number crushed the metaphor one, way higher clicks.\",\"hash\":\"14726d1c5cb79aa94e9e849a635b69ed\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"290\"},\"score\":0.2170429825782776,\"raw_similarity_score\":0.2170429825782776,\"created_at\":\"2026-12-23T00:46:33.190Z\",\"updated_at\":\"2026-12-23T00:46:33.192Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"5cf8d0cd-3c09-42e3-82e2-af2e0c31e3fd\",\"memory\":\"The DACA student story crushed it—personal hook beat the abstract hell metaphor, clicks weren't even close.\",\"hash\":\"40b2d9b0a6f862c93d771a6fa68781c2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"298\"},\"score\":0.21525198221206665,\"raw_similarity_score\":0.21525198221206665,\"created_at\":\"2026-12-23T00:46:34.091Z\",\"updated_at\":\"2026-12-23T00:46:34.097Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"539ca5e9-3a1d-4332-95ee-96d828ef74e4\",\"memory\":\"The solar panel inventor story crushed with wonder and awe instead of a yoga joke—readers clicked it way more.\",\"hash\":\"913406ed17ddfbd27e0a17e56b7a8596\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"364\"},\"score\":0.2145376205444336,\"raw_similarity_score\":0.2145376205444336,\"created_at\":\"2026-12-23T00:46:33.501Z\",\"updated_at\":\"2026-12-23T00:46:33.501Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 8,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 15,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 46,
+      "n": 10,
+      "ids": [
+       "7bb367f2-62c0-4965-9b8d-ceb6ed4cc974",
+       "1c983288-23bc-4d6d-8b9c-10acc8afae29",
+       "5b9761e5-58c0-4a60-837f-a65744127811",
+       "a1b591f0-f392-4c89-95eb-3aba8dec5ebc",
+       "edab8eed-d2ee-4129-931c-7dfd81154840",
+       "85bb1362-5a6e-446e-8e24-a8e15b497b0f",
+       "5eb22108-962f-4034-bc71-ba3fdb417519",
+       "462a07f4-4fe3-4cba-8def-22d915c93081",
+       "5cf8d0cd-3c09-42e3-82e2-af2e0c31e3fd",
+       "539ca5e9-3a1d-4332-95ee-96d828ef74e4"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "isolde-dev",
+    "args": "{\"text\":\"I predict headline 1 will win because the curiosity gap created by the vague setup \\\"What She Said Is Unforgettable\\\" drives readers to click to find out what was said, whereas headline 2 gives away the content upfront.\",\"metadata\":\"{\\\"np_test\\\": \\\"310\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"797a38b285fa6c6fb9394b13d9b3c02b\",\"agent_id\":\"isolde-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:47:52.338869Z",
+    "client": "",
+    "conversation_id": "797a38b285fa6c6fb9394b13d9b3c02b",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3276,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 16,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"ddc758b3-f923-4c20-b142-7459301e7391\",\"memory\":\"I predict headline 1 will win because the curiosity gap created by the vague setup \\\"What She Said Is Unforgettable\\\" drives readers to click to find out what was said, whereas headline 2 gives away the content upfront.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

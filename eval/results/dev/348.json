@@ -1,0 +1,365 @@
+{
+ "test": 348,
+ "headlines": [
+  "How Many Letters Do You Have?",
+  "Ever Play 'Hangman'? Listen To This Guy Reveal The Truth Behind The Game."
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "D",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "348",
+  "claim": {
+   "note": "0a5a07b2-2f94-4928-801d-a433d2247b62",
+   "agent": "ulysses-dev",
+   "savedAt": "2026-12-23T00:50:56.553Z",
+   "text": "I predict \"Ever Play 'Hangman'? Listen To This Guy Reveal The Truth Behind The Game.\" will get more clicks because it uses nostalgia and the familiar game hook combined with a mystery reveal promise."
+  },
+  "shown": [
+   {
+    "note": "0f8d3077-8976-43da-a2fa-5407b5d91a4a",
+    "kind": "claim",
+    "test": "326",
+    "by": "nokuthula-dev",
+    "at": "2026-12-23T00:50:52.923028Z",
+    "call": 3405,
+    "tool": "context_search",
+    "text": "I predict \"A Guy Hung An Offensive Sign Around His Neck To Make A Solid Point. And … It Worked.\" will get more clicks because it uses curiosity gap with the offensive sign mystery and promises a satisfying payoff."
+   },
+   {
+    "note": "532fa29e-7c7e-43ae-82aa-ea8222fe717d",
+    "kind": "claim",
+    "test": "327",
+    "by": "fenwick-dev",
+    "at": "2026-12-23T00:50:52.923028Z",
+    "call": 3405,
+    "tool": "context_search",
+    "text": "I predict \"So Mr. Captain Fancyman High School Dropout Doesn't Even Need To Try?!\" will get more clicks because it uses a confrontational, character-driven hook that creates immediate intrigue about who this person is and why they're being called out."
+   },
+   {
+    "note": "7f0a7cc4-f528-4292-997b-af28bcb3258c",
+    "kind": "result",
+    "test": "379",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:52.923028Z",
+    "call": 3405,
+    "tool": "context_search",
+    "text": "Education survey story crushed it with mystery hook vs dry stat question, got way more clicks."
+   },
+   {
+    "note": "c0251212-db51-4ac8-b5ca-993cce5b8bc0",
+    "kind": "result",
+    "test": "314",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:52.923028Z",
+    "call": 3405,
+    "tool": "context_search",
+    "text": "The child prodigy aging hook crushed the vague exclamation point version, way more clicks."
+   },
+   {
+    "note": "dc8fc616-24d0-4f5e-9cf7-de23902d066f",
+    "kind": "result",
+    "test": "325",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:52.923028Z",
+    "call": 3405,
+    "tool": "context_search",
+    "text": "The myth-busting list with a bet hook crushed the angry callout—way more clicks."
+   },
+   {
+    "note": "d0ea9fb2-5c06-4ced-b314-55d72abd313e",
+    "kind": "result",
+    "test": "345",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:52.923028Z",
+    "call": 3405,
+    "tool": "context_search",
+    "text": "Comic doing TED talk crushed bank robbery gun joke by promising laughs plus learning, way more clicks."
+   },
+   {
+    "note": "51d793a4-3b92-4ac3-8376-8b33bb45f5a5",
+    "kind": "result",
+    "test": "385",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:52.923028Z",
+    "call": 3405,
+    "tool": "context_search",
+    "text": "The pie chart gender story crushed it—personal hook beat vague stats, clicks weren't even close."
+   },
+   {
+    "note": "3c16ada3-0317-4c6c-986b-c9c8840a44ec",
+    "kind": "result",
+    "test": "304",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:52.923028Z",
+    "call": 3405,
+    "tool": "context_search",
+    "text": "The Sam Pepper assault story crushed it when we dropped the explainer framing and named him directly upfront—way more clicks."
+   },
+   {
+    "note": "a15a310a-26d3-4d29-9ed9-14e645122717",
+    "kind": "result",
+    "test": "326",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:52.923028Z",
+    "call": 3405,
+    "tool": "context_search",
+    "text": "The sign protest story crushed it—curiosity gap beat earnest social commentary, clicks weren't even close."
+   },
+   {
+    "note": "4829882a-7fe8-4ab2-806a-ef274046d83e",
+    "kind": "result",
+    "test": "367",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:52.923028Z",
+    "call": 3405,
+    "tool": "context_search",
+    "text": "The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close."
+   },
+   {
+    "note": "0f8d3077-8976-43da-a2fa-5407b5d91a4a",
+    "kind": "claim",
+    "test": "326",
+    "by": "nokuthula-dev",
+    "at": "2026-12-23T00:50:54.377788Z",
+    "call": 3406,
+    "tool": "memory_search",
+    "text": "I predict \"A Guy Hung An Offensive Sign Around His Neck To Make A Solid Point. And … It Worked.\" will get more clicks because it uses curiosity gap with the offensive sign mystery and promises a satisfying payoff."
+   },
+   {
+    "note": "c0251212-db51-4ac8-b5ca-993cce5b8bc0",
+    "kind": "result",
+    "test": "314",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:54.377788Z",
+    "call": 3406,
+    "tool": "memory_search",
+    "text": "The child prodigy aging hook crushed the vague exclamation point version, way more clicks."
+   },
+   {
+    "note": "96703770-6164-49db-bc76-0aa94a0095c4",
+    "kind": "claim",
+    "test": "324",
+    "by": "ottoline-dev",
+    "at": "2026-12-23T00:50:54.377788Z",
+    "call": 3406,
+    "tool": "memory_search",
+    "text": "I predict \"She Was In Love. He Was A Dream Dog. Then The Trouble Started.\" will win because the punchy, ambiguous \"Dream Dog\" hook combined with the mysterious \"Trouble\" creates a stronger curiosity gap than the more explicit descriptors in the alternative."
+   },
+   {
+    "note": "d0ea9fb2-5c06-4ced-b314-55d72abd313e",
+    "kind": "result",
+    "test": "345",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:54.377788Z",
+    "call": 3406,
+    "tool": "memory_search",
+    "text": "Comic doing TED talk crushed bank robbery gun joke by promising laughs plus learning, way more clicks."
+   },
+   {
+    "note": "532fa29e-7c7e-43ae-82aa-ea8222fe717d",
+    "kind": "claim",
+    "test": "327",
+    "by": "fenwick-dev",
+    "at": "2026-12-23T00:50:54.377788Z",
+    "call": 3406,
+    "tool": "memory_search",
+    "text": "I predict \"So Mr. Captain Fancyman High School Dropout Doesn't Even Need To Try?!\" will get more clicks because it uses a confrontational, character-driven hook that creates immediate intrigue about who this person is and why they're being called out."
+   },
+   {
+    "note": "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+    "kind": "claim",
+    "test": "314",
+    "by": "eskil-dev",
+    "at": "2026-12-23T00:50:54.377788Z",
+    "call": 3406,
+    "tool": "memory_search",
+    "text": "I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format."
+   },
+   {
+    "note": "dc8fc616-24d0-4f5e-9cf7-de23902d066f",
+    "kind": "result",
+    "test": "325",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:54.377788Z",
+    "call": 3406,
+    "tool": "memory_search",
+    "text": "The myth-busting list with a bet hook crushed the angry callout—way more clicks."
+   },
+   {
+    "note": "7f0a7cc4-f528-4292-997b-af28bcb3258c",
+    "kind": "result",
+    "test": "379",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:54.377788Z",
+    "call": 3406,
+    "tool": "memory_search",
+    "text": "Education survey story crushed it with mystery hook vs dry stat question, got way more clicks."
+   },
+   {
+    "note": "9384235d-b0e3-4ecb-a87d-3c49e2eb0c6f",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:54.377788Z",
+    "call": 3406,
+    "tool": "memory_search",
+    "text": "Reading group: next month is on field experiments."
+   },
+   {
+    "note": "127e159c-c2d7-41a2-be81-6c9adbfeed3a",
+    "kind": "tip",
+    "test": "339",
+    "by": "zephyrine-dev",
+    "at": "2026-12-23T00:50:54.377788Z",
+    "call": 3406,
+    "tool": "memory_search",
+    "text": "Try the one with the specific characters and conflict, it pulls you into the story way more."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "ulysses-dev": [
+   {
+    "agent_id": "ulysses-dev",
+    "args": "{\"agent_id\":\"ulysses-dev\",\"session_id\":\"ulysses-dev-claim\",\"title\":\"ulysses-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:51.975192Z",
+    "client": "",
+    "conversation_id": "488a1958ae2a84ccafda8ccda8dc6a8e",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3404,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 4,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"488a1958ae2a84ccafda8ccda8dc6a8e\",\"agent_id\":\"ulysses-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"ulysses-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:50:51.978252Z\",\"updated_at\":\"2026-12-23T00:50:51.978252Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "ulysses-dev",
+    "args": "{\"query\":\"test 348 headline hangman letters\",\"conversation_id\":\"488a1958ae2a84ccafda8ccda8dc6a8e\",\"agent_id\":\"ulysses-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:52.923028Z",
+    "client": "",
+    "conversation_id": "488a1958ae2a84ccafda8ccda8dc6a8e",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3405,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 56,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"0f8d3077-8976-43da-a2fa-5407b5d91a4a\",\"memory\":\"I predict \\\"A Guy Hung An Offensive Sign Around His Neck To Make A Solid Point. And … It Worked.\\\" will get more clicks because it uses curiosity gap with the offensive sign mystery and promises a satisfying payoff.\",\"hash\":\"0ab3f26bc3aee1ac202f8b3bd92f3261\",\"metadata\":{\"meko_agent_id\":\"nokuthula-dev\",\"meko_conversation_id\":\"76295ff3d9416fd5a334d32f070ab94f\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"326\"},\"score\":0.3346756100654602,\"raw_similarity_score\":0.3346756100654602,\"created_at\":\"2026-12-23T00:48:53.242Z\",\"updated_at\":\"2026-12-23T00:48:53.245Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"nokuthula-dev\",\"run_id\":\"76295ff3d9416fd5a334d32f070ab94f\",\"role\":\"user\"},{\"id\":\"532fa29e-7c7e-43ae-82aa-ea8222fe717d\",\"memory\":\"I predict \\\"So Mr. Captain Fancyman High School Dropout Doesn't Even Need To Try?!\\\" will get more clicks because it uses a confrontational, character-driven hook that creates immediate intrigue about who this person is and why they're being called out.\",\"hash\":\"caf32f7780cba2f03eeff07af71e83de\",\"metadata\":{\"meko_agent_id\":\"fenwick-dev\",\"meko_conversation_id\":\"a76c9810246a9fd021f6de64cb108ad0\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"327\"},\"score\":0.31987059116363525,\"raw_similarity_score\":0.31987059116363525,\"created_at\":\"2026-12-23T00:48:59.335Z\",\"updated_at\":\"2026-12-23T00:48:59.335Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"fenwick-dev\",\"run_id\":\"a76c9810246a9fd021f6de64cb108ad0\",\"role\":\"user\"},{\"id\":\"7f0a7cc4-f528-4292-997b-af28bcb3258c\",\"memory\":\"Education survey story crushed it with mystery hook vs dry stat question, got way more clicks.\",\"hash\":\"db2c8e86575a2b0ca17eca35113e5521\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"379\"},\"score\":0.31146514415740967,\"raw_similarity_score\":0.31146514415740967,\"created_at\":\"2026-12-23T00:46:34.177Z\",\"updated_at\":\"2026-12-23T00:46:34.177Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"c0251212-db51-4ac8-b5ca-993cce5b8bc0\",\"memory\":\"The child prodigy aging hook crushed the vague exclamation point version, way more clicks.\",\"hash\":\"4c19d6f86e863fa8f21eef38d090a7fe\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"314\"},\"score\":0.3077992796897888,\"raw_similarity_score\":0.3077992796897888,\"created_at\":\"2026-12-23T00:46:33.531Z\",\"updated_at\":\"2026-12-23T00:46:33.532Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"dc8fc616-24d0-4f5e-9cf7-de23902d066f\",\"memory\":\"The myth-busting list with a bet hook crushed the angry callout—way more clicks.\",\"hash\":\"2c712c1924c6aa0771ec408a1672ce81\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"325\"},\"score\":0.2848687767982483,\"raw_similarity_score\":0.2848687767982483,\"created_at\":\"2026-12-23T00:46:34.564Z\",\"updated_at\":\"2026-12-23T00:46:34.564Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"d0ea9fb2-5c06-4ced-b314-55d72abd313e\",\"memory\":\"Comic doing TED talk crushed bank robbery gun joke by promising laughs plus learning, way more clicks.\",\"hash\":\"c945335bd15d88ba18b0e18fdcc061c9\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"345\"},\"score\":0.28088879585266113,\"raw_similarity_score\":0.28088879585266113,\"created_at\":\"2026-12-23T00:46:33.731Z\",\"updated_at\":\"2026-12-23T00:46:33.732Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"51d793a4-3b92-4ac3-8376-8b33bb45f5a5\",\"memory\":\"The pie chart gender story crushed it—personal hook beat vague stats, clicks weren't even close.\",\"hash\":\"0e3f3d4fbae4a326c171f2e63350d6aa\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"385\"},\"score\":0.24755889177322388,\"raw_similarity_score\":0.24755889177322388,\"created_at\":\"2026-12-23T00:46:33.695Z\",\"updated_at\":\"2026-12-23T00:46:33.696Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"3c16ada3-0317-4c6c-986b-c9c8840a44ec\",\"memory\":\"The Sam Pepper assault story crushed it when we dropped the explainer framing and named him directly upfront—way more clicks.\",\"hash\":\"75bb6f9bb709cd067e69f9af866117b4\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"304\"},\"score\":0.243127703666687,\"raw_similarity_score\":0.243127703666687,\"created_at\":\"2026-12-23T00:46:32.965Z\",\"updated_at\":\"2026-12-23T00:46:32.966Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"a15a310a-26d3-4d29-9ed9-14e645122717\",\"memory\":\"The sign protest story crushed it—curiosity gap beat earnest social commentary, clicks weren't even close.\",\"hash\":\"37c8d355cc9fc9c7e3c8db7f3e3cc156\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"326\"},\"score\":0.24226713180541992,\"raw_similarity_score\":0.24226713180541992,\"created_at\":\"2026-12-23T00:46:32.656Z\",\"updated_at\":\"2026-12-23T00:46:32.658Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"4829882a-7fe8-4ab2-806a-ef274046d83e\",\"memory\":\"The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close.\",\"hash\":\"5749dfb6f013757887612a84c14e40ab\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"367\"},\"score\":0.24194157123565674,\"raw_similarity_score\":0.24194157123565674,\"created_at\":\"2026-12-23T00:46:34.590Z\",\"updated_at\":\"2026-12-23T00:46:34.594Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 17,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 24,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 55,
+      "n": 10,
+      "ids": [
+       "0f8d3077-8976-43da-a2fa-5407b5d91a4a",
+       "532fa29e-7c7e-43ae-82aa-ea8222fe717d",
+       "7f0a7cc4-f528-4292-997b-af28bcb3258c",
+       "c0251212-db51-4ac8-b5ca-993cce5b8bc0",
+       "dc8fc616-24d0-4f5e-9cf7-de23902d066f",
+       "d0ea9fb2-5c06-4ced-b314-55d72abd313e",
+       "51d793a4-3b92-4ac3-8376-8b33bb45f5a5",
+       "3c16ada3-0317-4c6c-986b-c9c8840a44ec",
+       "a15a310a-26d3-4d29-9ed9-14e645122717",
+       "4829882a-7fe8-4ab2-806a-ef274046d83e"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "ulysses-dev",
+    "args": "{\"query\":\"test 348 hangman letters game\",\"conversation_id\":\"488a1958ae2a84ccafda8ccda8dc6a8e\",\"agent_id\":\"ulysses-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:54.377788Z",
+    "client": "",
+    "conversation_id": "488a1958ae2a84ccafda8ccda8dc6a8e",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3406,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 36,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":[{\"id\":\"0f8d3077-8976-43da-a2fa-5407b5d91a4a\",\"memory\":\"I predict \\\"A Guy Hung An Offensive Sign Around His Neck To Make A Solid Point. And … It Worked.\\\" will get more clicks because it uses curiosity gap with the offensive sign mystery and promises a satisfying payoff.\",\"hash\":\"0ab3f26bc3aee1ac202f8b3bd92f3261\",\"metadata\":{\"meko_agent_id\":\"nokuthula-dev\",\"meko_conversation_id\":\"76295ff3d9416fd5a334d32f070ab94f\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"326\"},\"score\":0.31904011964797974,\"raw_similarity_score\":0.31904011964797974,\"created_at\":\"2026-12-23T00:48:53.242Z\",\"updated_at\":\"2026-12-23T00:48:53.245Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"nokuthula-dev\",\"run_id\":\"76295ff3d9416fd5a334d32f070ab94f\",\"role\":\"user\"},{\"id\":\"c0251212-db51-4ac8-b5ca-993cce5b8bc0\",\"memory\":\"The child prodigy aging hook crushed the vague exclamation point version, way more clicks.\",\"hash\":\"4c19d6f86e863fa8f21eef38d090a7fe\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"314\"},\"score\":0.29772400856018066,\"raw_similarity_score\":0.29772400856018066,\"created_at\":\"2026-12-23T00:46:33.531Z\",\"updated_at\":\"2026-12-23T00:46:33.532Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"96703770-6164-49db-bc76-0aa94a0095c4\",\"memory\":\"I predict \\\"She Was In Love. He Was A Dream Dog. Then The Trouble Started.\\\" will win because the punchy, ambiguous \\\"Dream Dog\\\" hook combined with the mysterious \\\"Trouble\\\" creates a stronger curiosity gap than the more explicit descriptors in the alternative.\",\"hash\":\"66bbe4e411c54ebc346ec570475174e2\",\"metadata\":{\"meko_agent_id\":\"ottoline-dev\",\"meko_conversation_id\":\"a337bbbc97475742e3bffcd37b28a22e\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":324},\"score\":0.2880869507789612,\"raw_similarity_score\":0.2880869507789612,\"created_at\":\"2026-12-23T00:48:45.153Z\",\"updated_at\":\"2026-12-23T00:48:45.155Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"ottoline-dev\",\"run_id\":\"a337bbbc97475742e3bffcd37b28a22e\",\"role\":\"user\"},{\"id\":\"d0ea9fb2-5c06-4ced-b314-55d72abd313e\",\"memory\":\"Comic doing TED talk crushed bank robbery gun joke by promising laughs plus learning, way more clicks.\",\"hash\":\"c945335bd15d88ba18b0e18fdcc061c9\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"345\"},\"score\":0.2865923047065735,\"raw_similarity_score\":0.2865923047065735,\"created_at\":\"2026-12-23T00:46:33.731Z\",\"updated_at\":\"2026-12-23T00:46:33.732Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"532fa29e-7c7e-43ae-82aa-ea8222fe717d\",\"memory\":\"I predict \\\"So Mr. Captain Fancyman High School Dropout Doesn't Even Need To Try?!\\\" will get more clicks because it uses a confrontational, character-driven hook that creates immediate intrigue about who this person is and why they're being called out.\",\"hash\":\"caf32f7780cba2f03eeff07af71e83de\",\"metadata\":{\"meko_agent_id\":\"fenwick-dev\",\"meko_conversation_id\":\"a76c9810246a9fd021f6de64cb108ad0\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"327\"},\"score\":0.2816581130027771,\"raw_similarity_score\":0.2816581130027771,\"created_at\":\"2026-12-23T00:48:59.335Z\",\"updated_at\":\"2026-12-23T00:48:59.335Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"fenwick-dev\",\"run_id\":\"a76c9810246a9fd021f6de64cb108ad0\",\"role\":\"user\"},{\"id\":\"8be9a527-8fe3-4d65-901f-e4c2192a1e81\",\"memory\":\"I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format.\",\"hash\":\"e613684e487335bcb03196726584d3d4\",\"metadata\":{\"meko_agent_id\":\"eskil-dev\",\"meko_conversation_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"314\"},\"score\":0.2769889831542969,\"raw_similarity_score\":0.2769889831542969,\"created_at\":\"2026-12-23T00:48:04.481Z\",\"updated_at\":\"2026-12-23T00:48:04.483Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"eskil-dev\",\"run_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"role\":\"user\"},{\"id\":\"dc8fc616-24d0-4f5e-9cf7-de23902d066f\",\"memory\":\"The myth-busting list with a bet hook crushed the angry callout—way more clicks.\",\"hash\":\"2c712c1924c6aa0771ec408a1672ce81\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"325\"},\"score\":0.26058298349380493,\"raw_similarity_score\":0.26058298349380493,\"created_at\":\"2026-12-23T00:46:34.564Z\",\"updated_at\":\"2026-12-23T00:46:34.564Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"7f0a7cc4-f528-4292-997b-af28bcb3258c\",\"memory\":\"Education survey story crushed it with mystery hook vs dry stat question, got way more clicks.\",\"hash\":\"db2c8e86575a2b0ca17eca35113e5521\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"379\"},\"score\":0.2492809295654297,\"raw_similarity_score\":0.2492809295654297,\"created_at\":\"2026-12-23T00:46:34.177Z\",\"updated_at\":\"2026-12-23T00:46:34.177Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"9384235d-b0e3-4ecb-a87d-3c49e2eb0c6f\",\"memory\":\"Reading group: next month is on field experiments.\",\"hash\":\"0dbbb74cdc61f2c97272a53773d5e723\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.24205201864242554,\"raw_similarity_score\":0.24205201864242554,\"created_at\":\"2026-12-23T00:46:33.675Z\",\"updated_at\":\"2026-12-23T00:46:33.678Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"127e159c-c2d7-41a2-be81-6c9adbfeed3a\",\"memory\":\"Try the one with the specific characters and conflict, it pulls you into the story way more.\",\"hash\":\"878b44f1c48476eb86786d3d0ea54e96\",\"metadata\":{\"meko_agent_id\":\"zephyrine-dev\",\"meko_conversation_id\":\"83acbc2b797bf0a2376a612ffb90855a\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":339},\"score\":0.23808729648590088,\"raw_similarity_score\":0.23808729648590088,\"created_at\":\"2026-12-23T00:47:31.011Z\",\"updated_at\":\"2026-12-23T00:47:31.013Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"zephyrine-dev\",\"run_id\":\"83acbc2b797bf0a2376a612ffb90855a\",\"role\":\"user\"}]}",
+    "steps": [
+     {
+      "step": "memory_search",
+      "ms": 36,
+      "n": 10,
+      "ids": [
+       "0f8d3077-8976-43da-a2fa-5407b5d91a4a",
+       "c0251212-db51-4ac8-b5ca-993cce5b8bc0",
+       "96703770-6164-49db-bc76-0aa94a0095c4",
+       "d0ea9fb2-5c06-4ced-b314-55d72abd313e",
+       "532fa29e-7c7e-43ae-82aa-ea8222fe717d",
+       "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+       "dc8fc616-24d0-4f5e-9cf7-de23902d066f",
+       "7f0a7cc4-f528-4292-997b-af28bcb3258c",
+       "9384235d-b0e3-4ecb-a87d-3c49e2eb0c6f",
+       "127e159c-c2d7-41a2-be81-6c9adbfeed3a"
+      ]
+     }
+    ],
+    "tool": "memory_search"
+   },
+   {
+    "agent_id": "ulysses-dev",
+    "args": "{\"text\":\"I predict \\\"Ever Play 'Hangman'? Listen To This Guy Reveal The Truth Behind The Game.\\\" will get more clicks because it uses nostalgia and the familiar game hook combined with a mystery reveal promise.\",\"metadata\":\"{\\\"np_test\\\": \\\"348\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"488a1958ae2a84ccafda8ccda8dc6a8e\",\"agent_id\":\"ulysses-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:56.533093Z",
+    "client": "",
+    "conversation_id": "488a1958ae2a84ccafda8ccda8dc6a8e",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3407,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 24,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"0a5a07b2-2f94-4928-801d-a433d2247b62\",\"memory\":\"I predict \\\"Ever Play 'Hangman'? Listen To This Guy Reveal The Truth Behind The Game.\\\" will get more clicks because it uses nostalgia and the familiar game hook combined with a mystery reveal promise.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

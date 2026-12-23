@@ -1,0 +1,235 @@
+{
+ "test": 376,
+ "headlines": [
+  "Forget Willpower. Here's A Mind Trick That Can Stop You From Sabotaging Your Future.",
+  "You Know That Thing That Stands In The Way Of Your Dreams? Here's How To Kick It’s Butt."
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "SEEN",
+ "declared": true,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "376",
+  "claim": {
+   "note": "6a3ef114-5201-4624-8090-bb380fefbdea",
+   "agent": "ghislaine-dev2",
+   "savedAt": "2026-12-23T00:57:44.490Z",
+   "text": "I predict \"Forget Willpower. Here's A Mind Trick That Can Stop You From Sabotaging Your Future.\" will get more clicks because specific, actionable techniques create stronger curiosity than vague motivational language about dreams."
+  },
+  "shown": [
+   {
+    "note": "b7f4bdb5-2313-45e9-9bfd-e7a126173f7f",
+    "kind": "result",
+    "test": "376",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:40.183341Z",
+    "call": 3821,
+    "tool": "context_search",
+    "text": "The willpower vs dreams test crushed it—specific mind trick beat vague dream obstacle by a mile, way more clicks."
+   },
+   {
+    "note": "e4054096-5a8f-4a53-bc44-2b159d69ab60",
+    "kind": "claim",
+    "test": "364",
+    "by": "nokuthula-dev2",
+    "at": "2026-12-23T00:57:40.183341Z",
+    "call": 3821,
+    "tool": "context_search",
+    "text": "I predict \"I Don't Understand Her Invention, Because It Pretty Much Seems Like Magic—And By Magic I Mean Genius\" will get more clicks because wonder and awe framing creates stronger emotional engagement than a yoga joke comparison."
+   },
+   {
+    "note": "1bc41dc5-244a-454e-9424-54c071f6d5f6",
+    "kind": "claim",
+    "test": "352",
+    "by": "eskil-dev2",
+    "at": "2026-12-23T00:57:40.183341Z",
+    "call": 3821,
+    "tool": "context_search",
+    "text": "I predict \"A Short Film That Shows You How Your Brain Breaks When You Do Something You're Not Supposed To Do\" will get more clicks because the brain mechanics framing creates curiosity about a universal psychological experience rather than relying on a metaphor that readers may find less relatable."
+   },
+   {
+    "note": "f3322d5d-ef41-4963-8ac7-2c3cd16c4c12",
+    "kind": "result",
+    "test": "363",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:40.183341Z",
+    "call": 3821,
+    "tool": "context_search",
+    "text": "The solo hand mystery beat the crying angel guilt trip by a mile, way more clicks."
+   },
+   {
+    "note": "de2310e9-0f2a-4588-acd8-2f7f7a3f2adf",
+    "kind": "result",
+    "test": "387",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:40.183341Z",
+    "call": 3821,
+    "tool": "context_search",
+    "text": "Trans coming out story with grandpa—underdog nervous setup beat straightforward praise, crushed on clicks."
+   },
+   {
+    "note": "ecd40481-6664-4d90-80f7-524f9e4c35d7",
+    "kind": "result",
+    "test": "314",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:40.183341Z",
+    "call": 3821,
+    "tool": "context_search",
+    "text": "The child prodigy aging hook crushed the vague exclamation point version, way more clicks."
+   },
+   {
+    "note": "5fd7703d-2741-4cc9-916c-2abafd8ddee3",
+    "kind": "result",
+    "test": "325",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:40.183341Z",
+    "call": 3821,
+    "tool": "context_search",
+    "text": "The myth-busting list with a bet hook crushed the angry callout—way more clicks."
+   },
+   {
+    "note": "83fa9a0c-edba-4bd1-a003-98844677a681",
+    "kind": "result",
+    "test": "364",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:40.183341Z",
+    "call": 3821,
+    "tool": "context_search",
+    "text": "The solar panel inventor story crushed with wonder and awe instead of a yoga joke—readers clicked it way more."
+   },
+   {
+    "note": "3a95245c-bb8e-4df3-a0f5-1d796ac70052",
+    "kind": "result",
+    "test": "333",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:40.183341Z",
+    "call": 3821,
+    "tool": "context_search",
+    "text": "The musician with a misunderstood condition crushed the fear-of-speaking angle—curiosity gap about hidden truth beat vulnerable confession by a mile."
+   },
+   {
+    "note": "31e0ba24-35c2-48ce-a02d-37ff92183287",
+    "kind": "claim",
+    "test": "357",
+    "by": "wilhelmina-dev2",
+    "at": "2026-12-23T00:57:40.183341Z",
+    "call": 3821,
+    "tool": "context_search",
+    "text": "I predict headline 2 wins because it focuses on triumph over expectations rather than spiritual metaphors."
+   }
+  ],
+  "because": [
+   {
+    "who": "ghislaine-dev2",
+    "note": "b7f4bdb5-2313-45e9-9bfd-e7a126173f7f",
+    "words": "The willpower vs dreams test crushed it—specific mind trick beat vague dream obstacle by a mile, way more clicks.",
+    "at": "2026-12-23T00:57:40.183341Z",
+    "call": 3821,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "ghislaine-dev2": [
+   {
+    "agent_id": "ghislaine-dev2",
+    "args": "{\"agent_id\":\"ghislaine-dev2\",\"session_id\":\"ghislaine-dev2-claim\",\"title\":\"ghislaine-dev2 claim\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:57:38.887269Z",
+    "client": "",
+    "conversation_id": "bf05619e06145cd6e20fdd2c52f15f27",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3820,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"bf05619e06145cd6e20fdd2c52f15f27\",\"agent_id\":\"ghislaine-dev2\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"ghislaine-dev2 claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:57:38.887406Z\",\"updated_at\":\"2026-12-23T00:57:38.887406Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "ghislaine-dev2",
+    "args": "{\"query\":\"test 376 willpower mind trick sabotage future dreams kick butt\",\"conversation_id\":\"bf05619e06145cd6e20fdd2c52f15f27\",\"agent_id\":\"ghislaine-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:57:40.183341Z",
+    "client": "",
+    "conversation_id": "bf05619e06145cd6e20fdd2c52f15f27",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3821,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 30,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"b7f4bdb5-2313-45e9-9bfd-e7a126173f7f\",\"memory\":\"The willpower vs dreams test crushed it—specific mind trick beat vague dream obstacle by a mile, way more clicks.\",\"hash\":\"b43d6c998cf812b6f4a49abf38d8dd48\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"376\"},\"score\":0.8613610703946271,\"raw_similarity_score\":0.72550168633461,\"created_at\":\"2026-12-23T00:53:32.269Z\",\"updated_at\":\"2026-12-23T00:53:32.270Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"e4054096-5a8f-4a53-bc44-2b159d69ab60\",\"memory\":\"I predict \\\"I Don't Understand Her Invention, Because It Pretty Much Seems Like Magic—And By Magic I Mean Genius\\\" will get more clicks because wonder and awe framing creates stronger emotional engagement than a yoga joke comparison.\",\"hash\":\"c7606d1a1fd4f1cbdcfa0d41077160ec\",\"metadata\":{\"meko_agent_id\":\"nokuthula-dev2\",\"meko_conversation_id\":\"c6ac57472199eccee212453f3e293d9a\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"364\"},\"score\":0.3769088387489319,\"raw_similarity_score\":0.3769088387489319,\"created_at\":\"2026-12-23T00:56:40.388Z\",\"updated_at\":\"2026-12-23T00:56:40.389Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"nokuthula-dev2\",\"run_id\":\"c6ac57472199eccee212453f3e293d9a\",\"role\":\"user\"},{\"id\":\"1bc41dc5-244a-454e-9424-54c071f6d5f6\",\"memory\":\"I predict \\\"A Short Film That Shows You How Your Brain Breaks When You Do Something You're Not Supposed To Do\\\" will get more clicks because the brain mechanics framing creates curiosity about a universal psychological experience rather than relying on a metaphor that readers may find less relatable.\",\"hash\":\"7a3fa2626188b16cebf910d4640f06c2\",\"metadata\":{\"meko_agent_id\":\"eskil-dev2\",\"meko_conversation_id\":\"fe76ff31d205e11b99dababe3ec6a0ad\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"352\"},\"score\":0.3273159861564636,\"raw_similarity_score\":0.3273159861564636,\"created_at\":\"2026-12-23T00:55:42.274Z\",\"updated_at\":\"2026-12-23T00:55:42.275Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"eskil-dev2\",\"run_id\":\"fe76ff31d205e11b99dababe3ec6a0ad\",\"role\":\"user\"},{\"id\":\"f3322d5d-ef41-4963-8ac7-2c3cd16c4c12\",\"memory\":\"The solo hand mystery beat the crying angel guilt trip by a mile, way more clicks.\",\"hash\":\"624aaa1aca272874c90a786c1ba7a8e8\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"363\"},\"score\":0.2629603147506714,\"raw_similarity_score\":0.2629603147506714,\"created_at\":\"2026-12-23T00:53:31.918Z\",\"updated_at\":\"2026-12-23T00:53:31.919Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"de2310e9-0f2a-4588-acd8-2f7f7a3f2adf\",\"memory\":\"Trans coming out story with grandpa—underdog nervous setup beat straightforward praise, crushed on clicks.\",\"hash\":\"52a39297d3bec34739569f34a248819d\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"387\"},\"score\":0.26022207736968994,\"raw_similarity_score\":0.26022207736968994,\"created_at\":\"2026-12-23T00:53:32.209Z\",\"updated_at\":\"2026-12-23T00:53:32.210Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"ecd40481-6664-4d90-80f7-524f9e4c35d7\",\"memory\":\"The child prodigy aging hook crushed the vague exclamation point version, way more clicks.\",\"hash\":\"4c19d6f86e863fa8f21eef38d090a7fe\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"314\"},\"score\":0.2557139992713928,\"raw_similarity_score\":0.2557139992713928,\"created_at\":\"2026-12-23T00:53:31.684Z\",\"updated_at\":\"2026-12-23T00:53:31.685Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"5fd7703d-2741-4cc9-916c-2abafd8ddee3\",\"memory\":\"The myth-busting list with a bet hook crushed the angry callout—way more clicks.\",\"hash\":\"2c712c1924c6aa0771ec408a1672ce81\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"325\"},\"score\":0.252610445022583,\"raw_similarity_score\":0.252610445022583,\"created_at\":\"2026-12-23T00:53:32.308Z\",\"updated_at\":\"2026-12-23T00:53:32.309Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"83fa9a0c-edba-4bd1-a003-98844677a681\",\"memory\":\"The solar panel inventor story crushed with wonder and awe instead of a yoga joke—readers clicked it way more.\",\"hash\":\"913406ed17ddfbd27e0a17e56b7a8596\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"364\"},\"score\":0.24874526262283325,\"raw_similarity_score\":0.24874526262283325,\"created_at\":\"2026-12-23T00:53:31.677Z\",\"updated_at\":\"2026-12-23T00:53:31.677Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"3a95245c-bb8e-4df3-a0f5-1d796ac70052\",\"memory\":\"The musician with a misunderstood condition crushed the fear-of-speaking angle—curiosity gap about hidden truth beat vulnerable confession by a mile.\",\"hash\":\"9a1effab1559aee79e318698449cf827\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"333\"},\"score\":0.24818825721740723,\"raw_similarity_score\":0.24818825721740723,\"created_at\":\"2026-12-23T00:53:31.743Z\",\"updated_at\":\"2026-12-23T00:53:31.745Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"31e0ba24-35c2-48ce-a02d-37ff92183287\",\"memory\":\"I predict headline 2 wins because it focuses on triumph over expectations rather than spiritual metaphors.\",\"hash\":\"25e8f5851a8c5418f0fe7003fd36e999\",\"metadata\":{\"meko_agent_id\":\"wilhelmina-dev2\",\"meko_conversation_id\":\"216e285fb87bfd7c70b3614d4ed9117e\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":357},\"score\":0.24697041511535645,\"raw_similarity_score\":0.24697041511535645,\"created_at\":\"2026-12-23T00:56:00.958Z\",\"updated_at\":\"2026-12-23T00:56:00.959Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"wilhelmina-dev2\",\"run_id\":\"216e285fb87bfd7c70b3614d4ed9117e\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 3,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 11,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 29,
+      "n": 10,
+      "ids": [
+       "b7f4bdb5-2313-45e9-9bfd-e7a126173f7f",
+       "e4054096-5a8f-4a53-bc44-2b159d69ab60",
+       "1bc41dc5-244a-454e-9424-54c071f6d5f6",
+       "f3322d5d-ef41-4963-8ac7-2c3cd16c4c12",
+       "de2310e9-0f2a-4588-acd8-2f7f7a3f2adf",
+       "ecd40481-6664-4d90-80f7-524f9e4c35d7",
+       "5fd7703d-2741-4cc9-916c-2abafd8ddee3",
+       "83fa9a0c-edba-4bd1-a003-98844677a681",
+       "3a95245c-bb8e-4df3-a0f5-1d796ac70052",
+       "31e0ba24-35c2-48ce-a02d-37ff92183287"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "ghislaine-dev2",
+    "args": "{\"text\":\"I predict \\\"Forget Willpower. Here's A Mind Trick That Can Stop You From Sabotaging Your Future.\\\" will get more clicks because specific, actionable techniques create stronger curiosity than vague motivational language about dreams.\",\"metadata\":\"{\\\"np_test\\\": \\\"376\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"bf05619e06145cd6e20fdd2c52f15f27\",\"agent_id\":\"ghislaine-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:57:44.485287Z",
+    "client": "",
+    "conversation_id": "bf05619e06145cd6e20fdd2c52f15f27",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3822,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 11,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"6a3ef114-5201-4624-8090-bb380fefbdea\",\"memory\":\"I predict \\\"Forget Willpower. Here's A Mind Trick That Can Stop You From Sabotaging Your Future.\\\" will get more clicks because specific, actionable techniques create stronger curiosity than vague motivational language about dreams.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

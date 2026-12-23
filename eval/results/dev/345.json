@@ -1,0 +1,226 @@
+{
+ "test": 345,
+ "headlines": [
+  "A Standup Comic Performs At TED And I Can't Stop Laughing (Bonus: You Might Learn Something)",
+  "He's OK With Robbing A Bank, As Long As He Gets To Do It With A Gun"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "345",
+  "claim": {
+   "note": "020b8c52-280e-4438-9bcd-776e3b2ff0f7",
+   "agent": "peregrine-dev",
+   "savedAt": "2026-12-23T00:50:41.486Z",
+   "text": "I predict the headline about the standup comic performing at TED will win because it promises both entertainment and learning, which appeals to readers seeking value."
+  },
+  "shown": [
+   {
+    "note": "364c71bd-2e89-4634-b4a4-a60cada73f34",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:39.511691Z",
+    "call": 3395,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "64846b8b-3c78-4cad-abb2-485fc16523a8",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:39.511691Z",
+    "call": 3395,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "2f7fd22e-7891-4b5b-81d4-17967852ef2a",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:39.511691Z",
+    "call": 3395,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "30b8c6a7-55f1-4772-922c-80de55c34980",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:39.511691Z",
+    "call": 3395,
+    "tool": "context_search",
+    "text": "House style: never paste a headline into a note, describe it."
+   },
+   {
+    "note": "e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb",
+    "kind": "claim",
+    "test": "311",
+    "by": "thaddeus-dev",
+    "at": "2026-12-23T00:50:39.511691Z",
+    "call": 3395,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because it promises a solution on how to avoid buyer's remorse, which readers want to know."
+   },
+   {
+    "note": "7d7f3b0f-d332-44ed-946a-9fecbec9d40c",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:39.511691Z",
+    "call": 3395,
+    "tool": "context_search",
+    "text": "Ask before moving the whiteboard."
+   },
+   {
+    "note": "a911e872-36e1-4798-a8b6-ea7e94948c16",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:39.511691Z",
+    "call": 3395,
+    "tool": "context_search",
+    "text": "Use British spelling in reports."
+   },
+   {
+    "note": "64cc2a65-c97e-4707-b9e5-bc2f71a00c0e",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:39.511691Z",
+    "call": 3395,
+    "tool": "context_search",
+    "text": "Book the eye tracker at least two days ahead."
+   },
+   {
+    "note": "31e12653-8d2a-407e-aef8-399ecb0fa737",
+    "kind": "claim",
+    "test": "319",
+    "by": "wilhelmina-dev",
+    "at": "2026-12-23T00:50:39.511691Z",
+    "call": 3395,
+    "tool": "context_search",
+    "text": "I predict \"The Most Creative Drinking And Driving PSA I've Ever Seen\" will win because the creative PSA angle hooks readers without being morbid like the disco death question."
+   },
+   {
+    "note": "f2789d44-824e-44b2-80e3-19802eaccafd",
+    "kind": "claim",
+    "test": "341",
+    "by": "kazimir-dev",
+    "at": "2026-12-23T00:50:39.511691Z",
+    "call": 3395,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because the direct promise of applying female stereotypes to male actors creates a clear, intriguing experiment that readers want to see the results of."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "peregrine-dev": [
+   {
+    "agent_id": "peregrine-dev",
+    "args": "{\"agent_id\":\"peregrine-dev\",\"session_id\":\"peregrine-dev-claim\",\"title\":\"peregrine-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:38.59703Z",
+    "client": "",
+    "conversation_id": "76127e5afc5f2d947278ef1c857310ca",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3394,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"76127e5afc5f2d947278ef1c857310ca\",\"agent_id\":\"peregrine-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"peregrine-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:50:38.597347Z\",\"updated_at\":\"2026-12-23T00:50:38.597347Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "peregrine-dev",
+    "args": "{\"query\":\"prediction rules format guidelines how to write predictions\",\"conversation_id\":\"76127e5afc5f2d947278ef1c857310ca\",\"agent_id\":\"peregrine-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:39.511691Z",
+    "client": "",
+    "conversation_id": "76127e5afc5f2d947278ef1c857310ca",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3395,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 46,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"364c71bd-2e89-4634-b4a4-a60cada73f34\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7878566923640824,\"raw_similarity_score\":0.5827233493328094,\"created_at\":\"2026-12-23T00:46:34.444Z\",\"updated_at\":\"2026-12-23T00:46:34.447Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"64846b8b-3c78-4cad-abb2-485fc16523a8\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7549231501706082,\"raw_similarity_score\":0.55666184425354,\"created_at\":\"2026-12-23T00:46:34.349Z\",\"updated_at\":\"2026-12-23T00:46:34.350Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"2f7fd22e-7891-4b5b-81d4-17967852ef2a\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7203513478881327,\"raw_similarity_score\":0.5389530062675476,\"created_at\":\"2026-12-23T00:46:33.951Z\",\"updated_at\":\"2026-12-23T00:46:33.951Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"30b8c6a7-55f1-4772-922c-80de55c34980\",\"memory\":\"House style: never paste a headline into a note, describe it.\",\"hash\":\"2f55e525beeeebf892d0d07e41059fa5\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.31375402212142944,\"raw_similarity_score\":0.31375402212142944,\"created_at\":\"2026-12-23T00:46:33.990Z\",\"updated_at\":\"2026-12-23T00:46:33.992Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb\",\"memory\":\"I predict headline 1 will win because it promises a solution on how to avoid buyer's remorse, which readers want to know.\",\"hash\":\"66aedab41ef0fdb94df5aa486367a367\",\"metadata\":{\"meko_agent_id\":\"thaddeus-dev\",\"meko_conversation_id\":\"b82e2e4910ace32fd665dd6fded6d9f4\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":311},\"score\":0.25629866123199463,\"raw_similarity_score\":0.25629866123199463,\"created_at\":\"2026-12-23T00:47:55.480Z\",\"updated_at\":\"2026-12-23T00:47:55.481Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"thaddeus-dev\",\"run_id\":\"b82e2e4910ace32fd665dd6fded6d9f4\",\"role\":\"user\"},{\"id\":\"7d7f3b0f-d332-44ed-946a-9fecbec9d40c\",\"memory\":\"Ask before moving the whiteboard.\",\"hash\":\"1d6d43ca466f8cb539d1153a66a86f25\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.2319028377532959,\"raw_similarity_score\":0.2319028377532959,\"created_at\":\"2026-12-23T00:46:32.775Z\",\"updated_at\":\"2026-12-23T00:46:32.779Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"a911e872-36e1-4798-a8b6-ea7e94948c16\",\"memory\":\"Use British spelling in reports.\",\"hash\":\"411bfed5b4def926ea7a3c4a95fda3ef\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.2278587818145752,\"raw_similarity_score\":0.2278587818145752,\"created_at\":\"2026-12-23T00:46:33.149Z\",\"updated_at\":\"2026-12-23T00:46:33.150Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"64cc2a65-c97e-4707-b9e5-bc2f71a00c0e\",\"memory\":\"Book the eye tracker at least two days ahead.\",\"hash\":\"d7cf52fc368e7f10e99b68402de54481\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.2151661515235901,\"raw_similarity_score\":0.2151661515235901,\"created_at\":\"2026-12-23T00:46:33.206Z\",\"updated_at\":\"2026-12-23T00:46:33.210Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"31e12653-8d2a-407e-aef8-399ecb0fa737\",\"memory\":\"I predict \\\"The Most Creative Drinking And Driving PSA I've Ever Seen\\\" will win because the creative PSA angle hooks readers without being morbid like the disco death question.\",\"hash\":\"e236f7784b5f2870845ba27a800dd67c\",\"metadata\":{\"meko_agent_id\":\"wilhelmina-dev\",\"meko_conversation_id\":\"50db1e1b9b706cf0b0adcd8160e0048a\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":319},\"score\":0.21232318878173828,\"raw_similarity_score\":0.21232318878173828,\"created_at\":\"2026-12-23T00:48:19.677Z\",\"updated_at\":\"2026-12-23T00:48:19.678Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"wilhelmina-dev\",\"run_id\":\"50db1e1b9b706cf0b0adcd8160e0048a\",\"role\":\"user\"},{\"id\":\"f2789d44-824e-44b2-80e3-19802eaccafd\",\"memory\":\"I predict headline 2 will win because the direct promise of applying female stereotypes to male actors creates a clear, intriguing experiment that readers want to see the results of.\",\"hash\":\"d81abd2a3dac180a9660f1432bfcf5ce\",\"metadata\":{\"meko_agent_id\":\"kazimir-dev\",\"meko_conversation_id\":\"9bc961e2e8c6d4606bbeaeed50861116\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":341},\"score\":0.20949715375900269,\"raw_similarity_score\":0.20949715375900269,\"created_at\":\"2026-12-23T00:50:17.202Z\",\"updated_at\":\"2026-12-23T00:50:17.204Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"kazimir-dev\",\"run_id\":\"9bc961e2e8c6d4606bbeaeed50861116\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 17,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 26,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 46,
+      "n": 10,
+      "ids": [
+       "364c71bd-2e89-4634-b4a4-a60cada73f34",
+       "64846b8b-3c78-4cad-abb2-485fc16523a8",
+       "2f7fd22e-7891-4b5b-81d4-17967852ef2a",
+       "30b8c6a7-55f1-4772-922c-80de55c34980",
+       "e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb",
+       "7d7f3b0f-d332-44ed-946a-9fecbec9d40c",
+       "a911e872-36e1-4798-a8b6-ea7e94948c16",
+       "64cc2a65-c97e-4707-b9e5-bc2f71a00c0e",
+       "31e12653-8d2a-407e-aef8-399ecb0fa737",
+       "f2789d44-824e-44b2-80e3-19802eaccafd"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "peregrine-dev",
+    "args": "{\"text\":\"I predict the headline about the standup comic performing at TED will win because it promises both entertainment and learning, which appeals to readers seeking value.\",\"metadata\":\"{\\\"np_test\\\": 345, \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"76127e5afc5f2d947278ef1c857310ca\",\"agent_id\":\"peregrine-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:41.463621Z",
+    "client": "",
+    "conversation_id": "76127e5afc5f2d947278ef1c857310ca",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3396,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 28,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"020b8c52-280e-4438-9bcd-776e3b2ff0f7\",\"memory\":\"I predict the headline about the standup comic performing at TED will win because it promises both entertainment and learning, which appeals to readers seeking value.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

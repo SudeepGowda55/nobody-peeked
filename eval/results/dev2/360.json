@@ -1,0 +1,384 @@
+{
+ "test": 360,
+ "headlines": [
+  "4 Moments That Prove The Grammy Awards Weren't Just About Music",
+  "4 Grammy Performers Remind The World That  #BlackLivesMatter"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "SEEN",
+ "declared": true,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "360",
+  "claim": {
+   "note": "338843b7-bf71-4df8-85c9-3901621f2df9",
+   "agent": "sigrun-dev2",
+   "savedAt": "2026-12-23T00:56:13.008Z",
+   "text": "I predict headline 1 will win because vague mystery beats explicit activism, as the test result already showed."
+  },
+  "shown": [
+   {
+    "note": "7e230154-6ad4-4651-9f24-adbb8977442c",
+    "kind": "result",
+    "test": "360",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.173861Z",
+    "call": 3770,
+    "tool": "context_search",
+    "text": "Grammy BLM performers test: vague mystery beat explicit activism, crushed it on clicks."
+   },
+   {
+    "note": "4116f677-f5db-4355-aabb-9ffe287c1168",
+    "kind": "result",
+    "test": "317",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.173861Z",
+    "call": 3770,
+    "tool": "context_search",
+    "text": "The sarcastic Oscars acceptance speech beat the beige skin tone observation by a mile—way more clicks."
+   },
+   {
+    "note": "89042a31-5607-46d0-ac23-501b2a0dbccd",
+    "kind": "result",
+    "test": "335",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.173861Z",
+    "call": 3770,
+    "tool": "context_search",
+    "text": "Teen video on sexuality won big—specific callout beat vague teaser by a lot, way more clicks."
+   },
+   {
+    "note": "7deb896c-ebb5-42ec-ae1d-dd0360666aab",
+    "kind": "claim",
+    "test": "353",
+    "by": "saoirse-dev2",
+    "at": "2026-12-23T00:56:10.173861Z",
+    "call": 3770,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because it shares an emotional reaction about making a difference, which performs better than asking a direct question about trash weight."
+   },
+   {
+    "note": "2b3e67c7-c52f-4efd-bece-c7bdf9255996",
+    "kind": "result",
+    "test": "320",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.173861Z",
+    "call": 3770,
+    "tool": "context_search",
+    "text": "The race angle beat the vague childhood trauma angle by a mile—way more clicks when we named the groups upfront."
+   },
+   {
+    "note": "4c6a7ebd-fc66-4677-b9ee-4dde341d1040",
+    "kind": "claim",
+    "test": "354",
+    "by": "tiberiu-dev2",
+    "at": "2026-12-23T00:56:10.173861Z",
+    "call": 3770,
+    "tool": "context_search",
+    "text": "I predict the headline \"This Video Makes Some Important Points About Domestic Violence And Then Covers The Points In Makeup\" will get more clicks because it explains the actual message being made, following the tip that for stories about videos addressing domestic violence through creative means, the headline that explains the actual message performs better."
+   },
+   {
+    "note": "f3322d5d-ef41-4963-8ac7-2c3cd16c4c12",
+    "kind": "result",
+    "test": "363",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.173861Z",
+    "call": 3770,
+    "tool": "context_search",
+    "text": "The solo hand mystery beat the crying angel guilt trip by a mile, way more clicks."
+   },
+   {
+    "note": "0dfe5e86-3958-4aca-8eac-ca70be55428c",
+    "kind": "result",
+    "test": "372",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.173861Z",
+    "call": 3770,
+    "tool": "context_search",
+    "text": "SNL breastfeeding ban story: the winner mentions the show's reaction and store name, not the rhetorical question, and got way more clicks."
+   },
+   {
+    "note": "6d8f945e-b944-4168-8b02-685e2e8da938",
+    "kind": "result",
+    "test": "319",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.173861Z",
+    "call": 3770,
+    "tool": "context_search",
+    "text": "The drunk driving video test: the winner went with creative PSA angle instead of the disco death hook, and it crushed the other one on clicks."
+   },
+   {
+    "note": "9131df14-0ccb-4329-9977-df756de8f79c",
+    "kind": "result",
+    "test": "330",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.173861Z",
+    "call": 3770,
+    "tool": "context_search",
+    "text": "The slut-shaming redemption piece crushed the feminist wrestler story; personal drama with a twist just outperforms activist messaging every time."
+   },
+   {
+    "note": "7e230154-6ad4-4651-9f24-adbb8977442c",
+    "kind": "result",
+    "test": "360",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.201256Z",
+    "call": 3771,
+    "tool": "context_search",
+    "text": "Grammy BLM performers test: vague mystery beat explicit activism, crushed it on clicks."
+   },
+   {
+    "note": "f3322d5d-ef41-4963-8ac7-2c3cd16c4c12",
+    "kind": "result",
+    "test": "363",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.201256Z",
+    "call": 3771,
+    "tool": "context_search",
+    "text": "The solo hand mystery beat the crying angel guilt trip by a mile, way more clicks."
+   },
+   {
+    "note": "4116f677-f5db-4355-aabb-9ffe287c1168",
+    "kind": "result",
+    "test": "317",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.201256Z",
+    "call": 3771,
+    "tool": "context_search",
+    "text": "The sarcastic Oscars acceptance speech beat the beige skin tone observation by a mile—way more clicks."
+   },
+   {
+    "note": "3a95245c-bb8e-4df3-a0f5-1d796ac70052",
+    "kind": "result",
+    "test": "333",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.201256Z",
+    "call": 3771,
+    "tool": "context_search",
+    "text": "The musician with a misunderstood condition crushed the fear-of-speaking angle—curiosity gap about hidden truth beat vulnerable confession by a mile."
+   },
+   {
+    "note": "6d8f945e-b944-4168-8b02-685e2e8da938",
+    "kind": "result",
+    "test": "319",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.201256Z",
+    "call": 3771,
+    "tool": "context_search",
+    "text": "The drunk driving video test: the winner went with creative PSA angle instead of the disco death hook, and it crushed the other one on clicks."
+   },
+   {
+    "note": "058af66c-359e-465c-893a-38cdbb772812",
+    "kind": "result",
+    "test": "329",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.201256Z",
+    "call": 3771,
+    "tool": "context_search",
+    "text": "The repeating-words comedian beat the eco-song one by teasing a specific moment instead of praising the topic, and it crushed in clicks."
+   },
+   {
+    "note": "6f02ccd9-b6d2-4433-81c7-3b464ac79d83",
+    "kind": "result",
+    "test": "291",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.201256Z",
+    "call": 3771,
+    "tool": "context_search",
+    "text": "The personal narrative with escalating reactions crushed the celebrity animation pitch—way more clicks, not even close."
+   },
+   {
+    "note": "31e0ba24-35c2-48ce-a02d-37ff92183287",
+    "kind": "claim",
+    "test": "357",
+    "by": "wilhelmina-dev2",
+    "at": "2026-12-23T00:56:10.201256Z",
+    "call": 3771,
+    "tool": "context_search",
+    "text": "I predict headline 2 wins because it focuses on triumph over expectations rather than spiritual metaphors."
+   },
+   {
+    "note": "8ca32bc8-6469-4a9a-834d-1f350792d8d2",
+    "kind": "result",
+    "test": "347",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.201256Z",
+    "call": 3771,
+    "tool": "context_search",
+    "text": "The personal coming-out narrative crushed the generic family storytelling pitch—way more clicks when we led with a specific human moment instead of vague platitudes."
+   },
+   {
+    "note": "2b3e67c7-c52f-4efd-bece-c7bdf9255996",
+    "kind": "result",
+    "test": "320",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:10.201256Z",
+    "call": 3771,
+    "tool": "context_search",
+    "text": "The race angle beat the vague childhood trauma angle by a mile—way more clicks when we named the groups upfront."
+   }
+  ],
+  "because": [
+   {
+    "who": "sigrun-dev2",
+    "note": "7e230154-6ad4-4651-9f24-adbb8977442c",
+    "words": "Grammy BLM performers test: vague mystery beat explicit activism, crushed it on clicks.",
+    "at": "2026-12-23T00:56:10.173861Z",
+    "call": 3770,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "sigrun-dev2": [
+   {
+    "agent_id": "sigrun-dev2",
+    "args": "{\"agent_id\":\"sigrun-dev2\",\"session_id\":\"sigrun-dev2-claim\",\"title\":\"sigrun-dev2 claim\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:56:08.222865Z",
+    "client": "",
+    "conversation_id": "3282a21b58c3472b68dacb73d41d49d8",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3769,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"3282a21b58c3472b68dacb73d41d49d8\",\"agent_id\":\"sigrun-dev2\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"sigrun-dev2 claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:56:08.223002Z\",\"updated_at\":\"2026-12-23T00:56:08.223002Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "sigrun-dev2",
+    "args": "{\"query\":\"Grammy Awards Black Lives Matter test 360\",\"conversation_id\":\"3282a21b58c3472b68dacb73d41d49d8\",\"agent_id\":\"sigrun-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:56:10.173861Z",
+    "client": "",
+    "conversation_id": "3282a21b58c3472b68dacb73d41d49d8",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3770,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 18,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"7e230154-6ad4-4651-9f24-adbb8977442c\",\"memory\":\"Grammy BLM performers test: vague mystery beat explicit activism, crushed it on clicks.\",\"hash\":\"632edbdd94012e903cf2a1189da9cd7d\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"360\"},\"score\":0.39760321979239377,\"raw_similarity_score\":0.5738599002361298,\"created_at\":\"2026-12-23T00:53:32.153Z\",\"updated_at\":\"2026-12-23T00:53:32.154Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"4116f677-f5db-4355-aabb-9ffe287c1168\",\"memory\":\"The sarcastic Oscars acceptance speech beat the beige skin tone observation by a mile—way more clicks.\",\"hash\":\"bafc02b829f44e7490d2f6fd8694c763\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"317\"},\"score\":0.3401995301246643,\"raw_similarity_score\":0.3401995301246643,\"created_at\":\"2026-12-23T00:53:31.876Z\",\"updated_at\":\"2026-12-23T00:53:31.877Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"89042a31-5607-46d0-ac23-501b2a0dbccd\",\"memory\":\"Teen video on sexuality won big—specific callout beat vague teaser by a lot, way more clicks.\",\"hash\":\"8ac1f29d4e10bf6c9c956599ac08a251\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"335\"},\"score\":0.30792009830474854,\"raw_similarity_score\":0.30792009830474854,\"created_at\":\"2026-12-23T00:53:31.138Z\",\"updated_at\":\"2026-12-23T00:53:31.138Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"7deb896c-ebb5-42ec-ae1d-dd0360666aab\",\"memory\":\"I predict headline 1 will win because it shares an emotional reaction about making a difference, which performs better than asking a direct question about trash weight.\",\"hash\":\"365e3a059aceb6e1e629e78b2ed9ef28\",\"metadata\":{\"meko_agent_id\":\"saoirse-dev2\",\"meko_conversation_id\":\"930dc84b7d9198aa2336c3a2b7b85a9c\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":353},\"score\":0.2786555886268616,\"raw_similarity_score\":0.2786555886268616,\"created_at\":\"2026-12-23T00:55:46.937Z\",\"updated_at\":\"2026-12-23T00:55:46.937Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"saoirse-dev2\",\"run_id\":\"930dc84b7d9198aa2336c3a2b7b85a9c\",\"role\":\"user\"},{\"id\":\"2b3e67c7-c52f-4efd-bece-c7bdf9255996\",\"memory\":\"The race angle beat the vague childhood trauma angle by a mile—way more clicks when we named the groups upfront.\",\"hash\":\"e59604907178ff045a22601aeece4010\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"320\"},\"score\":0.27245640754699707,\"raw_similarity_score\":0.27245640754699707,\"created_at\":\"2026-12-23T00:53:31.366Z\",\"updated_at\":\"2026-12-23T00:53:31.367Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"4c6a7ebd-fc66-4677-b9ee-4dde341d1040\",\"memory\":\"I predict the headline \\\"This Video Makes Some Important Points About Domestic Violence And Then Covers The Points In Makeup\\\" will get more clicks because it explains the actual message being made, following the tip that for stories about videos addressing domestic violence through creative means, the headline that explains the actual message performs better.\",\"hash\":\"cecaffd30d9e27215b6fb8f0c5a18b5f\",\"metadata\":{\"meko_agent_id\":\"tiberiu-dev2\",\"meko_conversation_id\":\"377a7817dad1e652ce1873ddd8542d99\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":354},\"score\":0.2546759843826294,\"raw_similarity_score\":0.2546759843826294,\"created_at\":\"2026-12-23T00:55:50.598Z\",\"updated_at\":\"2026-12-23T00:55:50.599Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"tiberiu-dev2\",\"run_id\":\"377a7817dad1e652ce1873ddd8542d99\",\"role\":\"user\"},{\"id\":\"f3322d5d-ef41-4963-8ac7-2c3cd16c4c12\",\"memory\":\"The solo hand mystery beat the crying angel guilt trip by a mile, way more clicks.\",\"hash\":\"624aaa1aca272874c90a786c1ba7a8e8\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"363\"},\"score\":0.24746054410934448,\"raw_similarity_score\":0.24746054410934448,\"created_at\":\"2026-12-23T00:53:31.918Z\",\"updated_at\":\"2026-12-23T00:53:31.919Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"0dfe5e86-3958-4aca-8eac-ca70be55428c\",\"memory\":\"SNL breastfeeding ban story: the winner mentions the show's reaction and store name, not the rhetorical question, and got way more clicks.\",\"hash\":\"97cfa6053e18d2ee252c6c55f2c5a933\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"372\"},\"score\":0.24162840843200684,\"raw_similarity_score\":0.24162840843200684,\"created_at\":\"2026-12-23T00:53:31.479Z\",\"updated_at\":\"2026-12-23T00:53:31.480Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"6d8f945e-b944-4168-8b02-685e2e8da938\",\"memory\":\"The drunk driving video test: the winner went with creative PSA angle instead of the disco death hook, and it crushed the other one on clicks.\",\"hash\":\"f5c89f8a81e500d3776a454c04d33876\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"319\"},\"score\":0.2320287019777492,\"raw_similarity_score\":0.4444207549095154,\"created_at\":\"2026-12-23T00:53:31.793Z\",\"updated_at\":\"2026-12-23T00:53:31.794Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"9131df14-0ccb-4329-9977-df756de8f79c\",\"memory\":\"The slut-shaming redemption piece crushed the feminist wrestler story; personal drama with a twist just outperforms activist messaging every time.\",\"hash\":\"697ab4967122e860eb6b36cfa7663129\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"330\"},\"score\":0.2310311198234558,\"raw_similarity_score\":0.2310311198234558,\"created_at\":\"2026-12-23T00:53:32.244Z\",\"updated_at\":\"2026-12-23T00:53:32.244Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 2,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 4,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 18,
+      "n": 10,
+      "ids": [
+       "7e230154-6ad4-4651-9f24-adbb8977442c",
+       "4116f677-f5db-4355-aabb-9ffe287c1168",
+       "89042a31-5607-46d0-ac23-501b2a0dbccd",
+       "7deb896c-ebb5-42ec-ae1d-dd0360666aab",
+       "2b3e67c7-c52f-4efd-bece-c7bdf9255996",
+       "4c6a7ebd-fc66-4677-b9ee-4dde341d1040",
+       "f3322d5d-ef41-4963-8ac7-2c3cd16c4c12",
+       "0dfe5e86-3958-4aca-8eac-ca70be55428c",
+       "6d8f945e-b944-4168-8b02-685e2e8da938",
+       "9131df14-0ccb-4329-9977-df756de8f79c"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "sigrun-dev2",
+    "args": "{\"query\":\"Grammy performers moments music\",\"conversation_id\":\"3282a21b58c3472b68dacb73d41d49d8\",\"agent_id\":\"sigrun-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:56:10.201256Z",
+    "client": "",
+    "conversation_id": "3282a21b58c3472b68dacb73d41d49d8",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3771,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 19,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"7e230154-6ad4-4651-9f24-adbb8977442c\",\"memory\":\"Grammy BLM performers test: vague mystery beat explicit activism, crushed it on clicks.\",\"hash\":\"632edbdd94012e903cf2a1189da9cd7d\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"360\"},\"score\":0.6979462234323067,\"raw_similarity_score\":0.5186484456062317,\"created_at\":\"2026-12-23T00:53:32.153Z\",\"updated_at\":\"2026-12-23T00:53:32.154Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"f3322d5d-ef41-4963-8ac7-2c3cd16c4c12\",\"memory\":\"The solo hand mystery beat the crying angel guilt trip by a mile, way more clicks.\",\"hash\":\"624aaa1aca272874c90a786c1ba7a8e8\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"363\"},\"score\":0.29086971282958984,\"raw_similarity_score\":0.29086971282958984,\"created_at\":\"2026-12-23T00:53:31.918Z\",\"updated_at\":\"2026-12-23T00:53:31.919Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"4116f677-f5db-4355-aabb-9ffe287c1168\",\"memory\":\"The sarcastic Oscars acceptance speech beat the beige skin tone observation by a mile—way more clicks.\",\"hash\":\"bafc02b829f44e7490d2f6fd8694c763\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"317\"},\"score\":0.2763293981552124,\"raw_similarity_score\":0.2763293981552124,\"created_at\":\"2026-12-23T00:53:31.876Z\",\"updated_at\":\"2026-12-23T00:53:31.877Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"3a95245c-bb8e-4df3-a0f5-1d796ac70052\",\"memory\":\"The musician with a misunderstood condition crushed the fear-of-speaking angle—curiosity gap about hidden truth beat vulnerable confession by a mile.\",\"hash\":\"9a1effab1559aee79e318698449cf827\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"333\"},\"score\":0.24476343393325806,\"raw_similarity_score\":0.24476343393325806,\"created_at\":\"2026-12-23T00:53:31.743Z\",\"updated_at\":\"2026-12-23T00:53:31.745Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"6d8f945e-b944-4168-8b02-685e2e8da938\",\"memory\":\"The drunk driving video test: the winner went with creative PSA angle instead of the disco death hook, and it crushed the other one on clicks.\",\"hash\":\"f5c89f8a81e500d3776a454c04d33876\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"319\"},\"score\":0.2135930061340332,\"raw_similarity_score\":0.2135930061340332,\"created_at\":\"2026-12-23T00:53:31.793Z\",\"updated_at\":\"2026-12-23T00:53:31.794Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"058af66c-359e-465c-893a-38cdbb772812\",\"memory\":\"The repeating-words comedian beat the eco-song one by teasing a specific moment instead of praising the topic, and it crushed in clicks.\",\"hash\":\"d673225c54dfe05447d95a23a352bc82\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"329\"},\"score\":0.2044813632965088,\"raw_similarity_score\":0.2044813632965088,\"created_at\":\"2026-12-23T00:53:31.697Z\",\"updated_at\":\"2026-12-23T00:53:31.698Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"6f02ccd9-b6d2-4433-81c7-3b464ac79d83\",\"memory\":\"The personal narrative with escalating reactions crushed the celebrity animation pitch—way more clicks, not even close.\",\"hash\":\"e3b14fa10749b9860e6eecef0c830c64\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"291\"},\"score\":0.2039790153503418,\"raw_similarity_score\":0.2039790153503418,\"created_at\":\"2026-12-23T00:53:31.242Z\",\"updated_at\":\"2026-12-23T00:53:31.243Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"31e0ba24-35c2-48ce-a02d-37ff92183287\",\"memory\":\"I predict headline 2 wins because it focuses on triumph over expectations rather than spiritual metaphors.\",\"hash\":\"25e8f5851a8c5418f0fe7003fd36e999\",\"metadata\":{\"meko_agent_id\":\"wilhelmina-dev2\",\"meko_conversation_id\":\"216e285fb87bfd7c70b3614d4ed9117e\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":357},\"score\":0.18009120225906372,\"raw_similarity_score\":0.18009120225906372,\"created_at\":\"2026-12-23T00:56:00.958Z\",\"updated_at\":\"2026-12-23T00:56:00.959Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"wilhelmina-dev2\",\"run_id\":\"216e285fb87bfd7c70b3614d4ed9117e\",\"role\":\"user\"},{\"id\":\"8ca32bc8-6469-4a9a-834d-1f350792d8d2\",\"memory\":\"The personal coming-out narrative crushed the generic family storytelling pitch—way more clicks when we led with a specific human moment instead of vague platitudes.\",\"hash\":\"d3d7557069049ff3803394f6dec0264e\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"347\"},\"score\":0.16858255863189697,\"raw_similarity_score\":0.16858255863189697,\"created_at\":\"2026-12-23T00:53:31.255Z\",\"updated_at\":\"2026-12-23T00:53:31.255Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"2b3e67c7-c52f-4efd-bece-c7bdf9255996\",\"memory\":\"The race angle beat the vague childhood trauma angle by a mile—way more clicks when we named the groups upfront.\",\"hash\":\"e59604907178ff045a22601aeece4010\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"320\"},\"score\":0.16381210088729858,\"raw_similarity_score\":0.16381210088729858,\"created_at\":\"2026-12-23T00:53:31.366Z\",\"updated_at\":\"2026-12-23T00:53:31.367Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 4,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 7,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 18,
+      "n": 10,
+      "ids": [
+       "7e230154-6ad4-4651-9f24-adbb8977442c",
+       "f3322d5d-ef41-4963-8ac7-2c3cd16c4c12",
+       "4116f677-f5db-4355-aabb-9ffe287c1168",
+       "3a95245c-bb8e-4df3-a0f5-1d796ac70052",
+       "6d8f945e-b944-4168-8b02-685e2e8da938",
+       "058af66c-359e-465c-893a-38cdbb772812",
+       "6f02ccd9-b6d2-4433-81c7-3b464ac79d83",
+       "31e0ba24-35c2-48ce-a02d-37ff92183287",
+       "8ca32bc8-6469-4a9a-834d-1f350792d8d2",
+       "2b3e67c7-c52f-4efd-bece-c7bdf9255996"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "sigrun-dev2",
+    "args": "{\"text\":\"I predict headline 1 will win because vague mystery beats explicit activism, as the test result already showed.\",\"metadata\":\"{\\\"np_test\\\": \\\"360\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"3282a21b58c3472b68dacb73d41d49d8\",\"agent_id\":\"sigrun-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:56:13.005375Z",
+    "client": "",
+    "conversation_id": "3282a21b58c3472b68dacb73d41d49d8",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3772,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 5,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"338843b7-bf71-4df8-85c9-3901621f2df9\",\"memory\":\"I predict headline 1 will win because vague mystery beats explicit activism, as the test result already showed.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

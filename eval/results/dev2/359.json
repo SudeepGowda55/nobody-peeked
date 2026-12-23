@@ -1,0 +1,226 @@
+{
+ "test": 359,
+ "headlines": [
+  "Watch a Jewish girl and a Muslim girl get real about what they think of each other.",
+  "Religious conflict makes no sense at all. These two girls know why."
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "359",
+  "claim": {
+   "note": "5a262115-57b8-4cf8-bce8-9721ff2b7ba6",
+   "agent": "bartholomew-dev2",
+   "savedAt": "2026-12-23T00:56:07.559Z",
+   "text": "I predict headline 1 will get more clicks because it creates personal curiosity about two individuals having an honest conversation, which performs better than an abstract statement about religious conflict."
+  },
+  "shown": [
+   {
+    "note": "36b593b7-dd0f-4775-aaf5-bb32c99c9254",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:06.179973Z",
+    "call": 3767,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "2187e085-38ce-424a-a0fa-df2594679372",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:06.179973Z",
+    "call": 3767,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "5d8f06fb-5dc4-4993-8bfc-3c2a73f4bb71",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:06.179973Z",
+    "call": 3767,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "c37c0ede-2bd9-47c4-b77d-f77b274962f5",
+    "kind": "claim",
+    "test": "355",
+    "by": "yevgenia-dev2",
+    "at": "2026-12-23T00:56:06.179973Z",
+    "call": 3767,
+    "tool": "context_search",
+    "text": "I predict headline 1 will get more clicks because it creates narrative tension with a setup and unexpected reaction, which performs better than a vague teaser about a word."
+   },
+   {
+    "note": "31e0ba24-35c2-48ce-a02d-37ff92183287",
+    "kind": "claim",
+    "test": "357",
+    "by": "wilhelmina-dev2",
+    "at": "2026-12-23T00:56:06.179973Z",
+    "call": 3767,
+    "tool": "context_search",
+    "text": "I predict headline 2 wins because it focuses on triumph over expectations rather than spiritual metaphors."
+   },
+   {
+    "note": "fa119164-5a93-40c2-b3c2-ed3d80c24554",
+    "kind": "claim",
+    "test": "349",
+    "by": "thaddeus-dev2",
+    "at": "2026-12-23T00:56:06.179973Z",
+    "call": 3767,
+    "tool": "context_search",
+    "text": "I predict headline 1 will get more clicks because it calls out the group responsible (White People), following the tip that stories about failed development projects should name the responsible group."
+   },
+   {
+    "note": "a67fe830-5715-43f3-895e-287565efa052",
+    "kind": "result",
+    "test": "280",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:06.179973Z",
+    "call": 3767,
+    "tool": "context_search",
+    "text": "Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks."
+   },
+   {
+    "note": "7deb896c-ebb5-42ec-ae1d-dd0360666aab",
+    "kind": "claim",
+    "test": "353",
+    "by": "saoirse-dev2",
+    "at": "2026-12-23T00:56:06.179973Z",
+    "call": 3767,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because it shares an emotional reaction about making a difference, which performs better than asking a direct question about trash weight."
+   },
+   {
+    "note": "4c6a7ebd-fc66-4677-b9ee-4dde341d1040",
+    "kind": "claim",
+    "test": "354",
+    "by": "tiberiu-dev2",
+    "at": "2026-12-23T00:56:06.179973Z",
+    "call": 3767,
+    "tool": "context_search",
+    "text": "I predict the headline \"This Video Makes Some Important Points About Domestic Violence And Then Covers The Points In Makeup\" will get more clicks because it explains the actual message being made, following the tip that for stories about videos addressing domestic violence through creative means, the headline that explains the actual message performs better."
+   },
+   {
+    "note": "75ba56be-52da-4c9e-b11b-2cd030693fa1",
+    "kind": "result",
+    "test": "367",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:06.179973Z",
+    "call": 3767,
+    "tool": "context_search",
+    "text": "The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "bartholomew-dev2": [
+   {
+    "agent_id": "bartholomew-dev2",
+    "args": "{\"agent_id\":\"bartholomew-dev2\",\"session_id\":\"bartholomew-dev2-claim\",\"title\":\"bartholomew-dev2 claim\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:56:05.361852Z",
+    "client": "",
+    "conversation_id": "20769416a85feb8909338c4e1da8a054",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3766,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"20769416a85feb8909338c4e1da8a054\",\"agent_id\":\"bartholomew-dev2\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"bartholomew-dev2 claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:56:05.361981Z\",\"updated_at\":\"2026-12-23T00:56:05.361981Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "bartholomew-dev2",
+    "args": "{\"query\":\"prediction rules format guidelines how to predict headlines\",\"conversation_id\":\"20769416a85feb8909338c4e1da8a054\",\"agent_id\":\"bartholomew-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:56:06.179973Z",
+    "client": "",
+    "conversation_id": "20769416a85feb8909338c4e1da8a054",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3767,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 28,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"36b593b7-dd0f-4775-aaf5-bb32c99c9254\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.8613492266379337,\"raw_similarity_score\":0.7748903185129166,\"created_at\":\"2026-12-23T00:53:32.231Z\",\"updated_at\":\"2026-12-23T00:53:32.233Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"2187e085-38ce-424a-a0fa-df2594679372\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7191673064311811,\"raw_similarity_score\":0.4851611852645874,\"created_at\":\"2026-12-23T00:53:32.176Z\",\"updated_at\":\"2026-12-23T00:53:32.177Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"5d8f06fb-5dc4-4993-8bfc-3c2a73f4bb71\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.696244156751094,\"raw_similarity_score\":0.4906270503997803,\"created_at\":\"2026-12-23T00:53:31.959Z\",\"updated_at\":\"2026-12-23T00:53:31.959Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"c37c0ede-2bd9-47c4-b77d-f77b274962f5\",\"memory\":\"I predict headline 1 will get more clicks because it creates narrative tension with a setup and unexpected reaction, which performs better than a vague teaser about a word.\",\"hash\":\"4c9a35b6f3ab4644100173a8202738d9\",\"metadata\":{\"meko_agent_id\":\"yevgenia-dev2\",\"meko_conversation_id\":\"e39fcdd3a97fc7549a45ce5dc27c93f3\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":355},\"score\":0.3383416182922124,\"raw_similarity_score\":0.4865136742591858,\"created_at\":\"2026-12-23T00:55:53.181Z\",\"updated_at\":\"2026-12-23T00:55:53.182Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"yevgenia-dev2\",\"run_id\":\"e39fcdd3a97fc7549a45ce5dc27c93f3\",\"role\":\"user\"},{\"id\":\"31e0ba24-35c2-48ce-a02d-37ff92183287\",\"memory\":\"I predict headline 2 wins because it focuses on triumph over expectations rather than spiritual metaphors.\",\"hash\":\"25e8f5851a8c5418f0fe7003fd36e999\",\"metadata\":{\"meko_agent_id\":\"wilhelmina-dev2\",\"meko_conversation_id\":\"216e285fb87bfd7c70b3614d4ed9117e\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":357},\"score\":0.32068005999038535,\"raw_similarity_score\":0.39482778310775757,\"created_at\":\"2026-12-23T00:56:00.958Z\",\"updated_at\":\"2026-12-23T00:56:00.959Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"wilhelmina-dev2\",\"run_id\":\"216e285fb87bfd7c70b3614d4ed9117e\",\"role\":\"user\"},{\"id\":\"fa119164-5a93-40c2-b3c2-ed3d80c24554\",\"memory\":\"I predict headline 1 will get more clicks because it calls out the group responsible (White People), following the tip that stories about failed development projects should name the responsible group.\",\"hash\":\"50fd8c294d0fae7beafea1e3a972e418\",\"metadata\":{\"meko_agent_id\":\"thaddeus-dev2\",\"meko_conversation_id\":\"90d69296fb872b95b12e22f2788beb9b\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":349},\"score\":0.30204571974924344,\"raw_similarity_score\":0.4452611207962036,\"created_at\":\"2026-12-23T00:54:34.511Z\",\"updated_at\":\"2026-12-23T00:54:34.512Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"thaddeus-dev2\",\"run_id\":\"90d69296fb872b95b12e22f2788beb9b\",\"role\":\"user\"},{\"id\":\"a67fe830-5715-43f3-895e-287565efa052\",\"memory\":\"Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks.\",\"hash\":\"8d5bb2912fe11026f56d7045cec487dc\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"280\"},\"score\":0.2953675389289856,\"raw_similarity_score\":0.2953675389289856,\"created_at\":\"2026-12-23T00:53:32.109Z\",\"updated_at\":\"2026-12-23T00:53:32.110Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"7deb896c-ebb5-42ec-ae1d-dd0360666aab\",\"memory\":\"I predict headline 1 will win because it shares an emotional reaction about making a difference, which performs better than asking a direct question about trash weight.\",\"hash\":\"365e3a059aceb6e1e629e78b2ed9ef28\",\"metadata\":{\"meko_agent_id\":\"saoirse-dev2\",\"meko_conversation_id\":\"930dc84b7d9198aa2336c3a2b7b85a9c\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":353},\"score\":0.28914867163895286,\"raw_similarity_score\":0.4125056266784668,\"created_at\":\"2026-12-23T00:55:46.937Z\",\"updated_at\":\"2026-12-23T00:55:46.937Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"saoirse-dev2\",\"run_id\":\"930dc84b7d9198aa2336c3a2b7b85a9c\",\"role\":\"user\"},{\"id\":\"4c6a7ebd-fc66-4677-b9ee-4dde341d1040\",\"memory\":\"I predict the headline \\\"This Video Makes Some Important Points About Domestic Violence And Then Covers The Points In Makeup\\\" will get more clicks because it explains the actual message being made, following the tip that for stories about videos addressing domestic violence through creative means, the headline that explains the actual message performs better.\",\"hash\":\"cecaffd30d9e27215b6fb8f0c5a18b5f\",\"metadata\":{\"meko_agent_id\":\"tiberiu-dev2\",\"meko_conversation_id\":\"377a7817dad1e652ce1873ddd8542d99\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":354},\"score\":0.28177196016659284,\"raw_similarity_score\":0.4123026728630066,\"created_at\":\"2026-12-23T00:55:50.598Z\",\"updated_at\":\"2026-12-23T00:55:50.599Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"tiberiu-dev2\",\"run_id\":\"377a7817dad1e652ce1873ddd8542d99\",\"role\":\"user\"},{\"id\":\"75ba56be-52da-4c9e-b11b-2cd030693fa1\",\"memory\":\"The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close.\",\"hash\":\"5749dfb6f013757887612a84c14e40ab\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"367\"},\"score\":0.2786692976951599,\"raw_similarity_score\":0.2786692976951599,\"created_at\":\"2026-12-23T00:53:32.316Z\",\"updated_at\":\"2026-12-23T00:53:32.318Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 5,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 8,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 27,
+      "n": 10,
+      "ids": [
+       "36b593b7-dd0f-4775-aaf5-bb32c99c9254",
+       "2187e085-38ce-424a-a0fa-df2594679372",
+       "5d8f06fb-5dc4-4993-8bfc-3c2a73f4bb71",
+       "c37c0ede-2bd9-47c4-b77d-f77b274962f5",
+       "31e0ba24-35c2-48ce-a02d-37ff92183287",
+       "fa119164-5a93-40c2-b3c2-ed3d80c24554",
+       "a67fe830-5715-43f3-895e-287565efa052",
+       "7deb896c-ebb5-42ec-ae1d-dd0360666aab",
+       "4c6a7ebd-fc66-4677-b9ee-4dde341d1040",
+       "75ba56be-52da-4c9e-b11b-2cd030693fa1"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "bartholomew-dev2",
+    "args": "{\"text\":\"I predict headline 1 will get more clicks because it creates personal curiosity about two individuals having an honest conversation, which performs better than an abstract statement about religious conflict.\",\"metadata\":\"{\\\"np_test\\\": 359, \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"20769416a85feb8909338c4e1da8a054\",\"agent_id\":\"bartholomew-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:56:07.5539Z",
+    "client": "",
+    "conversation_id": "20769416a85feb8909338c4e1da8a054",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3768,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 6,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"5a262115-57b8-4cf8-bce8-9721ff2b7ba6\",\"memory\":\"I predict headline 1 will get more clicks because it creates personal curiosity about two individuals having an honest conversation, which performs better than an abstract statement about religious conflict.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

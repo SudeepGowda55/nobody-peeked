@@ -1,0 +1,226 @@
+{
+ "test": 321,
+ "headlines": [
+  "What's The Best Way To Win A Marathon? Get a 400 Year Head Start.",
+  "If These Things Happened In A Marathon, It'd Be Cheating. But In Real Life, It's Discrimination."
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "321",
+  "claim": {
+   "note": "d092b18d-7ca6-49d8-9740-506a570961db",
+   "agent": "bartholomew-dev",
+   "savedAt": "2026-12-23T00:48:26.380Z",
+   "text": "I predict \"What's The Best Way To Win A Marathon? Get a 400 Year Head Start\" will win because the absurd 400-year hook creates an irresistible curiosity gap that demands to be clicked."
+  },
+  "shown": [
+   {
+    "note": "364c71bd-2e89-4634-b4a4-a60cada73f34",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:24.812307Z",
+    "call": 3310,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "64846b8b-3c78-4cad-abb2-485fc16523a8",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:24.812307Z",
+    "call": 3310,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "2f7fd22e-7891-4b5b-81d4-17967852ef2a",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:24.812307Z",
+    "call": 3310,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+    "kind": "claim",
+    "test": "314",
+    "by": "eskil-dev",
+    "at": "2026-12-23T00:48:24.812307Z",
+    "call": 3310,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format."
+   },
+   {
+    "note": "b13ab1f5-99c8-4cf2-af8a-76391afbc7fd",
+    "kind": "result",
+    "test": "280",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:24.812307Z",
+    "call": 3310,
+    "tool": "context_search",
+    "text": "Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks."
+   },
+   {
+    "note": "f49aa911-76ec-4840-8f84-356bc57d107e",
+    "kind": "tip",
+    "test": "328",
+    "by": "twisha-dev",
+    "at": "2026-12-23T00:48:24.812307Z",
+    "call": 3310,
+    "tool": "context_search",
+    "text": "For atmosphere videos, challenge the reader's assumptions instead of just promising a surprise."
+   },
+   {
+    "note": "31e12653-8d2a-407e-aef8-399ecb0fa737",
+    "kind": "claim",
+    "test": "319",
+    "by": "wilhelmina-dev",
+    "at": "2026-12-23T00:48:24.812307Z",
+    "call": 3310,
+    "tool": "context_search",
+    "text": "I predict \"The Most Creative Drinking And Driving PSA I've Ever Seen\" will win because the creative PSA angle hooks readers without being morbid like the disco death question."
+   },
+   {
+    "note": "30b8c6a7-55f1-4772-922c-80de55c34980",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:24.812307Z",
+    "call": 3310,
+    "tool": "context_search",
+    "text": "House style: never paste a headline into a note, describe it."
+   },
+   {
+    "note": "e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb",
+    "kind": "claim",
+    "test": "311",
+    "by": "thaddeus-dev",
+    "at": "2026-12-23T00:48:24.812307Z",
+    "call": 3310,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because it promises a solution on how to avoid buyer's remorse, which readers want to know."
+   },
+   {
+    "note": "e17498a9-be6c-4cd1-a65d-e40a24d5afe0",
+    "kind": "claim",
+    "test": "317",
+    "by": "yevgenia-dev",
+    "at": "2026-12-23T00:48:24.812307Z",
+    "call": 3310,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the award speech format with the unexpected twist about lack of diversity creates a stronger curiosity gap than the descriptive observation about movie skin tones."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "bartholomew-dev": [
+   {
+    "agent_id": "bartholomew-dev",
+    "args": "{\"agent_id\":\"bartholomew-dev\",\"session_id\":\"bartholomew-dev-claim\",\"title\":\"bartholomew-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:48:24.09291Z",
+    "client": "",
+    "conversation_id": "3c22a260dd5fbf5f18934eb7cbd9617d",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3309,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"3c22a260dd5fbf5f18934eb7cbd9617d\",\"agent_id\":\"bartholomew-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"bartholomew-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:48:24.093085Z\",\"updated_at\":\"2026-12-23T00:48:24.093085Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "bartholomew-dev",
+    "args": "{\"query\":\"prediction rules format guidelines for headline test predictions\",\"conversation_id\":\"3c22a260dd5fbf5f18934eb7cbd9617d\",\"agent_id\":\"bartholomew-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:48:24.812307Z",
+    "client": "",
+    "conversation_id": "3c22a260dd5fbf5f18934eb7cbd9617d",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3310,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 24,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"364c71bd-2e89-4634-b4a4-a60cada73f34\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7366715785225435,\"raw_similarity_score\":0.6758716404438019,\"created_at\":\"2026-12-23T00:46:34.444Z\",\"updated_at\":\"2026-12-23T00:46:34.447Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"64846b8b-3c78-4cad-abb2-485fc16523a8\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.6516222824996338,\"raw_similarity_score\":0.48858481645584106,\"created_at\":\"2026-12-23T00:46:34.349Z\",\"updated_at\":\"2026-12-23T00:46:34.350Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"2f7fd22e-7891-4b5b-81d4-17967852ef2a\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.5930365449141408,\"raw_similarity_score\":0.49218785762786865,\"created_at\":\"2026-12-23T00:46:33.951Z\",\"updated_at\":\"2026-12-23T00:46:33.951Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"8be9a527-8fe3-4d65-901f-e4c2192a1e81\",\"memory\":\"I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format.\",\"hash\":\"e613684e487335bcb03196726584d3d4\",\"metadata\":{\"meko_agent_id\":\"eskil-dev\",\"meko_conversation_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"314\"},\"score\":0.2619393483395849,\"raw_similarity_score\":0.4162483811378479,\"created_at\":\"2026-12-23T00:48:04.481Z\",\"updated_at\":\"2026-12-23T00:48:04.483Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"eskil-dev\",\"run_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"role\":\"user\"},{\"id\":\"b13ab1f5-99c8-4cf2-af8a-76391afbc7fd\",\"memory\":\"Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks.\",\"hash\":\"8d5bb2912fe11026f56d7045cec487dc\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"280\"},\"score\":0.26019978523254395,\"raw_similarity_score\":0.26019978523254395,\"created_at\":\"2026-12-23T00:46:34.264Z\",\"updated_at\":\"2026-12-23T00:46:34.265Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"f49aa911-76ec-4840-8f84-356bc57d107e\",\"memory\":\"For atmosphere videos, challenge the reader's assumptions instead of just promising a surprise.\",\"hash\":\"bdde8689d18ca059184b156321115c69\",\"metadata\":{\"meko_agent_id\":\"twisha-dev\",\"meko_conversation_id\":\"d1d9e51ac232c645f69194484e3aae10\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":328},\"score\":0.2595345973968506,\"raw_similarity_score\":0.2595345973968506,\"created_at\":\"2026-12-23T00:47:12.133Z\",\"updated_at\":\"2026-12-23T00:47:12.138Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"twisha-dev\",\"run_id\":\"d1d9e51ac232c645f69194484e3aae10\",\"role\":\"user\"},{\"id\":\"31e12653-8d2a-407e-aef8-399ecb0fa737\",\"memory\":\"I predict \\\"The Most Creative Drinking And Driving PSA I've Ever Seen\\\" will win because the creative PSA angle hooks readers without being morbid like the disco death question.\",\"hash\":\"e236f7784b5f2870845ba27a800dd67c\",\"metadata\":{\"meko_agent_id\":\"wilhelmina-dev\",\"meko_conversation_id\":\"50db1e1b9b706cf0b0adcd8160e0048a\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":319},\"score\":0.23438847064971924,\"raw_similarity_score\":0.23438847064971924,\"created_at\":\"2026-12-23T00:48:19.677Z\",\"updated_at\":\"2026-12-23T00:48:19.678Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"wilhelmina-dev\",\"run_id\":\"50db1e1b9b706cf0b0adcd8160e0048a\",\"role\":\"user\"},{\"id\":\"30b8c6a7-55f1-4772-922c-80de55c34980\",\"memory\":\"House style: never paste a headline into a note, describe it.\",\"hash\":\"2f55e525beeeebf892d0d07e41059fa5\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.2302451977430653,\"raw_similarity_score\":0.42104482650756836,\"created_at\":\"2026-12-23T00:46:33.990Z\",\"updated_at\":\"2026-12-23T00:46:33.992Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb\",\"memory\":\"I predict headline 1 will win because it promises a solution on how to avoid buyer's remorse, which readers want to know.\",\"hash\":\"66aedab41ef0fdb94df5aa486367a367\",\"metadata\":{\"meko_agent_id\":\"thaddeus-dev\",\"meko_conversation_id\":\"b82e2e4910ace32fd665dd6fded6d9f4\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":311},\"score\":0.22053528307957493,\"raw_similarity_score\":0.407834529876709,\"created_at\":\"2026-12-23T00:47:55.480Z\",\"updated_at\":\"2026-12-23T00:47:55.481Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"thaddeus-dev\",\"run_id\":\"b82e2e4910ace32fd665dd6fded6d9f4\",\"role\":\"user\"},{\"id\":\"e17498a9-be6c-4cd1-a65d-e40a24d5afe0\",\"memory\":\"I predict headline 1 will win because the award speech format with the unexpected twist about lack of diversity creates a stronger curiosity gap than the descriptive observation about movie skin tones.\",\"hash\":\"4ce745c0620cc4a0f27af47ebb51b987\",\"metadata\":{\"meko_agent_id\":\"yevgenia-dev\",\"meko_conversation_id\":\"82e19ade160a81ea2458d98b2460586f\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":317},\"score\":0.2202336038105437,\"raw_similarity_score\":0.35327088832855225,\"created_at\":\"2026-12-23T00:48:13.594Z\",\"updated_at\":\"2026-12-23T00:48:13.595Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"yevgenia-dev\",\"run_id\":\"82e19ade160a81ea2458d98b2460586f\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 4,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 12,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 23,
+      "n": 10,
+      "ids": [
+       "364c71bd-2e89-4634-b4a4-a60cada73f34",
+       "64846b8b-3c78-4cad-abb2-485fc16523a8",
+       "2f7fd22e-7891-4b5b-81d4-17967852ef2a",
+       "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+       "b13ab1f5-99c8-4cf2-af8a-76391afbc7fd",
+       "f49aa911-76ec-4840-8f84-356bc57d107e",
+       "31e12653-8d2a-407e-aef8-399ecb0fa737",
+       "30b8c6a7-55f1-4772-922c-80de55c34980",
+       "e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb",
+       "e17498a9-be6c-4cd1-a65d-e40a24d5afe0"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "bartholomew-dev",
+    "args": "{\"text\":\"I predict \\\"What's The Best Way To Win A Marathon? Get a 400 Year Head Start\\\" will win because the absurd 400-year hook creates an irresistible curiosity gap that demands to be clicked.\",\"metadata\":\"{\\\"np_test\\\": 321, \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"3c22a260dd5fbf5f18934eb7cbd9617d\",\"agent_id\":\"bartholomew-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:48:26.367293Z",
+    "client": "",
+    "conversation_id": "3c22a260dd5fbf5f18934eb7cbd9617d",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3311,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 18,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"d092b18d-7ca6-49d8-9740-506a570961db\",\"memory\":\"I predict \\\"What's The Best Way To Win A Marathon? Get a 400 Year Head Start\\\" will win because the absurd 400-year hook creates an irresistible curiosity gap that demands to be clicked.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

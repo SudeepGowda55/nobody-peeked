@@ -1,0 +1,299 @@
+{
+ "test": 326,
+ "headlines": [
+  "A Guy Hung An Offensive Sign Around His Neck To Make A Solid Point. And … It Worked.",
+  "What We’re Really Saying When We Ignore The Ways That Our Country Fails People"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "326",
+  "claim": {
+   "note": "0f8d3077-8976-43da-a2fa-5407b5d91a4a",
+   "agent": "nokuthula-dev",
+   "savedAt": "2026-12-23T00:48:53.245Z",
+   "text": "I predict \"A Guy Hung An Offensive Sign Around His Neck To Make A Solid Point. And … It Worked.\" will get more clicks because it uses curiosity gap with the offensive sign mystery and promises a satisfying payoff."
+  },
+  "shown": [
+   {
+    "note": "0493d467-67a0-4d3e-870d-ae25cdda32bb",
+    "kind": "result",
+    "test": "306",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:50.617739Z",
+    "call": 3328,
+    "tool": "context_search",
+    "text": "The yelling at politicians map crushed the generic state color one—way more personal hook, way more clicks."
+   },
+   {
+    "note": "edab8eed-d2ee-4129-931c-7dfd81154840",
+    "kind": "result",
+    "test": "288",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:50.617739Z",
+    "call": 3328,
+    "tool": "context_search",
+    "text": "Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks."
+   },
+   {
+    "note": "487e2923-0d32-47be-81e5-8c5df268e260",
+    "kind": "result",
+    "test": "297",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:50.617739Z",
+    "call": 3328,
+    "tool": "context_search",
+    "text": "Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks."
+   },
+   {
+    "note": "364c71bd-2e89-4634-b4a4-a60cada73f34",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:50.617739Z",
+    "call": 3328,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "d813feee-68c4-4bba-b218-315f2d248d19",
+    "kind": "result",
+    "test": "354",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:50.617739Z",
+    "call": 3328,
+    "tool": "context_search",
+    "text": "The makeup tutorial framing with fake-out offense setup crushed the earnest domestic violence explainer, clicks weren't even close."
+   },
+   {
+    "note": "609e0f4e-ebcf-4fb8-94f2-789f2b99f051",
+    "kind": "result",
+    "test": "375",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:50.617739Z",
+    "call": 3328,
+    "tool": "context_search",
+    "text": "The negative framing crushed the neutral question format, way more clicks on the don't ask version."
+   },
+   {
+    "note": "4829882a-7fe8-4ab2-806a-ef274046d83e",
+    "kind": "result",
+    "test": "367",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:50.617739Z",
+    "call": 3328,
+    "tool": "context_search",
+    "text": "The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close."
+   },
+   {
+    "note": "5e8792f4-ab5f-4e45-93d3-1da2449d452f",
+    "kind": "result",
+    "test": "301",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:50.617739Z",
+    "call": 3328,
+    "tool": "context_search",
+    "text": "Shark clock fact crushed the mass killing angle, way more clicks—curiosity beat outrage hard here."
+   },
+   {
+    "note": "5fa88a86-b791-48a6-9393-91d24e9b9cd4",
+    "kind": "result",
+    "test": "374",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:50.617739Z",
+    "call": 3328,
+    "tool": "context_search",
+    "text": "The parenting conversation piece crushed it when we framed it as a cultural divide rather than a soft survey—clicks weren't even close."
+   },
+   {
+    "note": "85bb1362-5a6e-446e-8e24-a8e15b497b0f",
+    "kind": "result",
+    "test": "349",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:50.617739Z",
+    "call": 3328,
+    "tool": "context_search",
+    "text": "The tribal land rights story crushed it when we called out white people failing instead of vague development messing things up."
+   },
+   {
+    "note": "0493d467-67a0-4d3e-870d-ae25cdda32bb",
+    "kind": "result",
+    "test": "306",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:51.490472Z",
+    "call": 3329,
+    "tool": "memory_search",
+    "text": "The yelling at politicians map crushed the generic state color one—way more personal hook, way more clicks."
+   },
+   {
+    "note": "a452e350-63f8-46fd-a6bd-0528eca3978e",
+    "kind": "result",
+    "test": "351",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:51.490472Z",
+    "call": 3329,
+    "tool": "memory_search",
+    "text": "The assault cover-up angle crushed the veteran sacrifice pitch—way more clicks when we led with imagined workplace trauma and silencing."
+   },
+   {
+    "note": "768a4240-cb67-4975-8672-0ac91305ae21",
+    "kind": "result",
+    "test": "307",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:51.490472Z",
+    "call": 3329,
+    "tool": "memory_search",
+    "text": "Racial profiling video test: jaw drop beat yell at screen by a mile, way more clicks."
+   },
+   {
+    "note": "94704327-7581-4712-b57c-698241adda21",
+    "kind": "result",
+    "test": "321",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:51.490472Z",
+    "call": 3329,
+    "tool": "memory_search",
+    "text": "The marathon privilege test crushed it with the cheating comparison angle, way more clicks than the head start framing."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "nokuthula-dev": [
+   {
+    "agent_id": "nokuthula-dev",
+    "args": "{\"agent_id\":\"nokuthula-dev\",\"session_id\":\"nokuthula-dev-claim\",\"title\":\"nokuthula-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:48:49.852309Z",
+    "client": "",
+    "conversation_id": "76295ff3d9416fd5a334d32f070ab94f",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3327,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"76295ff3d9416fd5a334d32f070ab94f\",\"agent_id\":\"nokuthula-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"nokuthula-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:48:49.852424Z\",\"updated_at\":\"2026-12-23T00:48:49.852424Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "nokuthula-dev",
+    "args": "{\"query\":\"test 326 headline click prediction offensive sign country fails people\",\"conversation_id\":\"76295ff3d9416fd5a334d32f070ab94f\",\"agent_id\":\"nokuthula-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:48:50.617739Z",
+    "client": "",
+    "conversation_id": "76295ff3d9416fd5a334d32f070ab94f",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3328,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 23,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"0493d467-67a0-4d3e-870d-ae25cdda32bb\",\"memory\":\"The yelling at politicians map crushed the generic state color one—way more personal hook, way more clicks.\",\"hash\":\"700d9be5dbc77ef3837633ed4498c53e\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"306\"},\"score\":0.34503263235092163,\"raw_similarity_score\":0.34503263235092163,\"created_at\":\"2026-12-23T00:46:34.213Z\",\"updated_at\":\"2026-12-23T00:46:34.214Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"edab8eed-d2ee-4129-931c-7dfd81154840\",\"memory\":\"Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks.\",\"hash\":\"3445a58943c91818009ed24aeecab956\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"288\"},\"score\":0.32034194469451904,\"raw_similarity_score\":0.32034194469451904,\"created_at\":\"2026-12-23T00:46:34.198Z\",\"updated_at\":\"2026-12-23T00:46:34.198Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"487e2923-0d32-47be-81e5-8c5df268e260\",\"memory\":\"Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks.\",\"hash\":\"5e34a2cf0adce364d17d7d48ccfe5dae\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"297\"},\"score\":0.3169645071029663,\"raw_similarity_score\":0.3169645071029663,\"created_at\":\"2026-12-23T00:46:34.363Z\",\"updated_at\":\"2026-12-23T00:46:34.364Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"364c71bd-2e89-4634-b4a4-a60cada73f34\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.2807184483390687,\"raw_similarity_score\":0.3752414584159851,\"created_at\":\"2026-12-23T00:46:34.444Z\",\"updated_at\":\"2026-12-23T00:46:34.447Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"d813feee-68c4-4bba-b218-315f2d248d19\",\"memory\":\"The makeup tutorial framing with fake-out offense setup crushed the earnest domestic violence explainer, clicks weren't even close.\",\"hash\":\"de4c3119c9032890e97c86a75ce9ea11\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"354\"},\"score\":0.2795490622520447,\"raw_similarity_score\":0.2795490622520447,\"created_at\":\"2026-12-23T00:46:33.140Z\",\"updated_at\":\"2026-12-23T00:46:33.142Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"609e0f4e-ebcf-4fb8-94f2-789f2b99f051\",\"memory\":\"The negative framing crushed the neutral question format, way more clicks on the don't ask version.\",\"hash\":\"7bebfeb177ce615721f1250e99f442ac\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"375\"},\"score\":0.2763351798057556,\"raw_similarity_score\":0.2763351798057556,\"created_at\":\"2026-12-23T00:46:32.764Z\",\"updated_at\":\"2026-12-23T00:46:32.766Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"4829882a-7fe8-4ab2-806a-ef274046d83e\",\"memory\":\"The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close.\",\"hash\":\"5749dfb6f013757887612a84c14e40ab\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"367\"},\"score\":0.27069687843322754,\"raw_similarity_score\":0.27069687843322754,\"created_at\":\"2026-12-23T00:46:34.590Z\",\"updated_at\":\"2026-12-23T00:46:34.594Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"5e8792f4-ab5f-4e45-93d3-1da2449d452f\",\"memory\":\"Shark clock fact crushed the mass killing angle, way more clicks—curiosity beat outrage hard here.\",\"hash\":\"2c4d0342c5bc3e2f518487cd9e639c64\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"301\"},\"score\":0.2705225348472595,\"raw_similarity_score\":0.2705225348472595,\"created_at\":\"2026-12-23T00:46:33.032Z\",\"updated_at\":\"2026-12-23T00:46:33.033Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"5fa88a86-b791-48a6-9393-91d24e9b9cd4\",\"memory\":\"The parenting conversation piece crushed it when we framed it as a cultural divide rather than a soft survey—clicks weren't even close.\",\"hash\":\"89aaad1a20454e31c091bba007d65fd5\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"374\"},\"score\":0.2677142024040222,\"raw_similarity_score\":0.2677142024040222,\"created_at\":\"2026-12-23T00:46:33.813Z\",\"updated_at\":\"2026-12-23T00:46:33.814Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"85bb1362-5a6e-446e-8e24-a8e15b497b0f\",\"memory\":\"The tribal land rights story crushed it when we called out white people failing instead of vague development messing things up.\",\"hash\":\"b854651152cd60587db7bc38b755eede\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"349\"},\"score\":0.2590598008916728,\"raw_similarity_score\":0.2606395483016968,\"created_at\":\"2026-12-23T00:46:34.151Z\",\"updated_at\":\"2026-12-23T00:46:34.151Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 2,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 10,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 22,
+      "n": 10,
+      "ids": [
+       "0493d467-67a0-4d3e-870d-ae25cdda32bb",
+       "edab8eed-d2ee-4129-931c-7dfd81154840",
+       "487e2923-0d32-47be-81e5-8c5df268e260",
+       "364c71bd-2e89-4634-b4a4-a60cada73f34",
+       "d813feee-68c4-4bba-b218-315f2d248d19",
+       "609e0f4e-ebcf-4fb8-94f2-789f2b99f051",
+       "4829882a-7fe8-4ab2-806a-ef274046d83e",
+       "5e8792f4-ab5f-4e45-93d3-1da2449d452f",
+       "5fa88a86-b791-48a6-9393-91d24e9b9cd4",
+       "85bb1362-5a6e-446e-8e24-a8e15b497b0f"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "nokuthula-dev",
+    "args": "{\"query\":\"test 326 offensive sign around neck worked country fails people\",\"conversation_id\":\"76295ff3d9416fd5a334d32f070ab94f\",\"agent_id\":\"nokuthula-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:48:51.490472Z",
+    "client": "",
+    "conversation_id": "76295ff3d9416fd5a334d32f070ab94f",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3329,
+    "kb_n": 0,
+    "memory_n": 4,
+    "ms": 27,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":[{\"id\":\"0493d467-67a0-4d3e-870d-ae25cdda32bb\",\"memory\":\"The yelling at politicians map crushed the generic state color one—way more personal hook, way more clicks.\",\"hash\":\"700d9be5dbc77ef3837633ed4498c53e\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"306\"},\"score\":0.2541355490684509,\"raw_similarity_score\":0.2541355490684509,\"created_at\":\"2026-12-23T00:46:34.213Z\",\"updated_at\":\"2026-12-23T00:46:34.214Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"a452e350-63f8-46fd-a6bd-0528eca3978e\",\"memory\":\"The assault cover-up angle crushed the veteran sacrifice pitch—way more clicks when we led with imagined workplace trauma and silencing.\",\"hash\":\"f8e2b313f8925649800c0e3ed230ec19\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"351\"},\"score\":0.24927008152008057,\"raw_similarity_score\":0.24927008152008057,\"created_at\":\"2026-12-23T00:46:33.595Z\",\"updated_at\":\"2026-12-23T00:46:33.596Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"768a4240-cb67-4975-8672-0ac91305ae21\",\"memory\":\"Racial profiling video test: jaw drop beat yell at screen by a mile, way more clicks.\",\"hash\":\"6d77c4945d728c41d2fee9c157a545ef\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"307\"},\"score\":0.18821996247031542,\"raw_similarity_score\":0.3639878034591675,\"created_at\":\"2026-12-23T00:46:33.127Z\",\"updated_at\":\"2026-12-23T00:46:33.130Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"94704327-7581-4712-b57c-698241adda21\",\"memory\":\"The marathon privilege test crushed it with the cheating comparison angle, way more clicks than the head start framing.\",\"hash\":\"bce21f1af1c6d261764abf9f06abbbc0\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"321\"},\"score\":0.1682104041921344,\"raw_similarity_score\":0.3241381049156189,\"created_at\":\"2026-12-23T00:46:32.724Z\",\"updated_at\":\"2026-12-23T00:46:32.725Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"}]}",
+    "steps": [
+     {
+      "step": "memory_search",
+      "ms": 27,
+      "n": 4,
+      "ids": [
+       "0493d467-67a0-4d3e-870d-ae25cdda32bb",
+       "a452e350-63f8-46fd-a6bd-0528eca3978e",
+       "768a4240-cb67-4975-8672-0ac91305ae21",
+       "94704327-7581-4712-b57c-698241adda21"
+      ]
+     }
+    ],
+    "tool": "memory_search"
+   },
+   {
+    "agent_id": "nokuthula-dev",
+    "args": "{\"text\":\"I predict \\\"A Guy Hung An Offensive Sign Around His Neck To Make A Solid Point. And … It Worked.\\\" will get more clicks because it uses curiosity gap with the offensive sign mystery and promises a satisfying payoff.\",\"metadata\":\"{\\\"np_test\\\": \\\"326\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"76295ff3d9416fd5a334d32f070ab94f\",\"agent_id\":\"nokuthula-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:48:53.235717Z",
+    "client": "",
+    "conversation_id": "76295ff3d9416fd5a334d32f070ab94f",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3330,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 12,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"0f8d3077-8976-43da-a2fa-5407b5d91a4a\",\"memory\":\"I predict \\\"A Guy Hung An Offensive Sign Around His Neck To Make A Solid Point. And … It Worked.\\\" will get more clicks because it uses curiosity gap with the offensive sign mystery and promises a satisfying payoff.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

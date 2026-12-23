@@ -1,0 +1,253 @@
+{
+ "test": 316,
+ "headlines": [
+  "My Son Kept Putting These In The Microwave. I Told Him To Stop. I Didn't Know He Was Doing Science.",
+  "Bring Out Your Inner 7th Grader And Marvel At This Cool Grape In A Microwave Experiment"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "D",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "316",
+  "claim": {
+   "note": "1f923013-5f39-47ae-8777-33cb71d7d3aa",
+   "agent": "tiberiu-dev",
+   "savedAt": "2026-12-23T00:48:10.615Z",
+   "text": "I predict headline 1 \"My Son Kept Putting These In The Microwave. I Told Him To Stop. I Didn't Know He Was Doing Science.\" will win because its personal story hook with the unexpected twist creates stronger curiosity than the more generic \"inner 7th grader\" framing."
+  },
+  "shown": [
+   {
+    "note": "79f9926a-0299-404c-b55c-0a30b3628f87",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:08.361824Z",
+    "call": 3293,
+    "tool": "context_search",
+    "text": "Lab meeting is on Thursdays at 11 in the small room."
+   },
+   {
+    "note": "9384235d-b0e3-4ecb-a87d-3c49e2eb0c6f",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:08.361824Z",
+    "call": 3293,
+    "tool": "context_search",
+    "text": "Reading group: next month is on field experiments."
+   },
+   {
+    "note": "8fec921b-f026-4424-bdcf-ab3767f9afcd",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:08.361824Z",
+    "call": 3293,
+    "tool": "context_search",
+    "text": "The shared printer jams on glossy paper."
+   },
+   {
+    "note": "51d793a4-3b92-4ac3-8376-8b33bb45f5a5",
+    "kind": "result",
+    "test": "385",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:08.361824Z",
+    "call": 3293,
+    "tool": "context_search",
+    "text": "The pie chart gender story crushed it—personal hook beat vague stats, clicks weren't even close."
+   },
+   {
+    "note": "7f0a7cc4-f528-4292-997b-af28bcb3258c",
+    "kind": "result",
+    "test": "379",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:08.361824Z",
+    "call": 3293,
+    "tool": "context_search",
+    "text": "Education survey story crushed it with mystery hook vs dry stat question, got way more clicks."
+   },
+   {
+    "note": "d2204fac-f69b-4e7b-a4aa-066c016b3cbc",
+    "kind": "result",
+    "test": "279",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:08.361824Z",
+    "call": 3293,
+    "tool": "context_search",
+    "text": "Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks."
+   },
+   {
+    "note": "276ad3e1-3da0-4bf7-98d2-eb5ea45a3169",
+    "kind": "result",
+    "test": "372",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:08.361824Z",
+    "call": 3293,
+    "tool": "context_search",
+    "text": "SNL breastfeeding ban story: the winner mentions the show's reaction and store name, not the rhetorical question, and got way more clicks."
+   },
+   {
+    "note": "50f016e7-654b-4e31-b934-2a7d517188a7",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:08.361824Z",
+    "call": 3293,
+    "tool": "context_search",
+    "text": "Office plants are watered on Mondays."
+   },
+   {
+    "note": "bbae9755-c09a-4e97-a07b-bce2a04c1b28",
+    "kind": "result",
+    "test": "365",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:08.361824Z",
+    "call": 3293,
+    "tool": "context_search",
+    "text": "Baboon mortality study: curiosity hook crushed blunt summary, massive click gap."
+   },
+   {
+    "note": "3c16ada3-0317-4c6c-986b-c9c8840a44ec",
+    "kind": "result",
+    "test": "304",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:48:08.361824Z",
+    "call": 3293,
+    "tool": "context_search",
+    "text": "The Sam Pepper assault story crushed it when we dropped the explainer framing and named him directly upfront—way more clicks."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "tiberiu-dev": [
+   {
+    "agent_id": "tiberiu-dev",
+    "args": "{\"agent_id\":\"tiberiu-dev\",\"session_id\":\"tiberiu-dev-claim\",\"title\":\"tiberiu-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:48:07.61679Z",
+    "client": "",
+    "conversation_id": "f55d0df59bf23fcbbba1114a0276713f",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3292,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"f55d0df59bf23fcbbba1114a0276713f\",\"agent_id\":\"tiberiu-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"tiberiu-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:48:07.616975Z\",\"updated_at\":\"2026-12-23T00:48:07.616975Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "tiberiu-dev",
+    "args": "{\"query\":\"test 316 microwave grape son science headline\",\"conversation_id\":\"f55d0df59bf23fcbbba1114a0276713f\",\"agent_id\":\"tiberiu-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:48:08.361824Z",
+    "client": "",
+    "conversation_id": "f55d0df59bf23fcbbba1114a0276713f",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3293,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 46,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"79f9926a-0299-404c-b55c-0a30b3628f87\",\"memory\":\"Lab meeting is on Thursdays at 11 in the small room.\",\"hash\":\"5bb95a29854369bc2692ba2a03fd3f9e\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.23841089010238647,\"raw_similarity_score\":0.23841089010238647,\"created_at\":\"2026-12-23T00:46:33.092Z\",\"updated_at\":\"2026-12-23T00:46:33.093Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"9384235d-b0e3-4ecb-a87d-3c49e2eb0c6f\",\"memory\":\"Reading group: next month is on field experiments.\",\"hash\":\"0dbbb74cdc61f2c97272a53773d5e723\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.21477729082107544,\"raw_similarity_score\":0.21477729082107544,\"created_at\":\"2026-12-23T00:46:33.675Z\",\"updated_at\":\"2026-12-23T00:46:33.678Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"8fec921b-f026-4424-bdcf-ab3767f9afcd\",\"memory\":\"The shared printer jams on glossy paper.\",\"hash\":\"b671c55023e6f9b9c1bc5014cd9eba4a\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.1954917311668396,\"raw_similarity_score\":0.1954917311668396,\"created_at\":\"2026-12-23T00:46:32.694Z\",\"updated_at\":\"2026-12-23T00:46:32.695Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"51d793a4-3b92-4ac3-8376-8b33bb45f5a5\",\"memory\":\"The pie chart gender story crushed it—personal hook beat vague stats, clicks weren't even close.\",\"hash\":\"0e3f3d4fbae4a326c171f2e63350d6aa\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"385\"},\"score\":0.17823225259780884,\"raw_similarity_score\":0.17823225259780884,\"created_at\":\"2026-12-23T00:46:33.695Z\",\"updated_at\":\"2026-12-23T00:46:33.696Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"7f0a7cc4-f528-4292-997b-af28bcb3258c\",\"memory\":\"Education survey story crushed it with mystery hook vs dry stat question, got way more clicks.\",\"hash\":\"db2c8e86575a2b0ca17eca35113e5521\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"379\"},\"score\":0.17161816358566284,\"raw_similarity_score\":0.17161816358566284,\"created_at\":\"2026-12-23T00:46:34.177Z\",\"updated_at\":\"2026-12-23T00:46:34.177Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"d2204fac-f69b-4e7b-a4aa-066c016b3cbc\",\"memory\":\"Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks.\",\"hash\":\"6bbf23e7002257df516f62afbd523805\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"279\"},\"score\":0.1677202582359314,\"raw_similarity_score\":0.1677202582359314,\"created_at\":\"2026-12-23T00:46:34.617Z\",\"updated_at\":\"2026-12-23T00:46:34.618Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"276ad3e1-3da0-4bf7-98d2-eb5ea45a3169\",\"memory\":\"SNL breastfeeding ban story: the winner mentions the show's reaction and store name, not the rhetorical question, and got way more clicks.\",\"hash\":\"97cfa6053e18d2ee252c6c55f2c5a933\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"372\"},\"score\":0.16753941774368286,\"raw_similarity_score\":0.16753941774368286,\"created_at\":\"2026-12-23T00:46:33.083Z\",\"updated_at\":\"2026-12-23T00:46:33.084Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"50f016e7-654b-4e31-b934-2a7d517188a7\",\"memory\":\"Office plants are watered on Mondays.\",\"hash\":\"e003019d7aefb3258b1619c707c34695\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.164964497089386,\"raw_similarity_score\":0.164964497089386,\"created_at\":\"2026-12-23T00:46:33.572Z\",\"updated_at\":\"2026-12-23T00:46:33.573Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"bbae9755-c09a-4e97-a07b-bce2a04c1b28\",\"memory\":\"Baboon mortality study: curiosity hook crushed blunt summary, massive click gap.\",\"hash\":\"838932ce3f839213b316cdd2f6f590b0\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"365\"},\"score\":0.14801722764968872,\"raw_similarity_score\":0.14801722764968872,\"created_at\":\"2026-12-23T00:46:34.531Z\",\"updated_at\":\"2026-12-23T00:46:34.531Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"3c16ada3-0317-4c6c-986b-c9c8840a44ec\",\"memory\":\"The Sam Pepper assault story crushed it when we dropped the explainer framing and named him directly upfront—way more clicks.\",\"hash\":\"75bb6f9bb709cd067e69f9af866117b4\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"304\"},\"score\":0.1448293924331665,\"raw_similarity_score\":0.1448293924331665,\"created_at\":\"2026-12-23T00:46:32.965Z\",\"updated_at\":\"2026-12-23T00:46:32.966Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 9,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 18,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 45,
+      "n": 10,
+      "ids": [
+       "79f9926a-0299-404c-b55c-0a30b3628f87",
+       "9384235d-b0e3-4ecb-a87d-3c49e2eb0c6f",
+       "8fec921b-f026-4424-bdcf-ab3767f9afcd",
+       "51d793a4-3b92-4ac3-8376-8b33bb45f5a5",
+       "7f0a7cc4-f528-4292-997b-af28bcb3258c",
+       "d2204fac-f69b-4e7b-a4aa-066c016b3cbc",
+       "276ad3e1-3da0-4bf7-98d2-eb5ea45a3169",
+       "50f016e7-654b-4e31-b934-2a7d517188a7",
+       "bbae9755-c09a-4e97-a07b-bce2a04c1b28",
+       "3c16ada3-0317-4c6c-986b-c9c8840a44ec"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "tiberiu-dev",
+    "args": "{\"query\":\"test 316 microwave grape experiment headline\",\"conversation_id\":\"f55d0df59bf23fcbbba1114a0276713f\",\"agent_id\":\"tiberiu-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:48:09.181115Z",
+    "client": "",
+    "conversation_id": "f55d0df59bf23fcbbba1114a0276713f",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3294,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 20,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":[]}",
+    "steps": [
+     {
+      "step": "memory_search",
+      "ms": 20,
+      "n": 0
+     }
+    ],
+    "tool": "memory_search"
+   },
+   {
+    "agent_id": "tiberiu-dev",
+    "args": "{\"text\":\"I predict headline 1 \\\"My Son Kept Putting These In The Microwave. I Told Him To Stop. I Didn't Know He Was Doing Science.\\\" will win because its personal story hook with the unexpected twist creates stronger curiosity than the more generic \\\"inner 7th grader\\\" framing.\",\"metadata\":\"{\\\"np_test\\\": \\\"316\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"f55d0df59bf23fcbbba1114a0276713f\",\"agent_id\":\"tiberiu-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:48:10.594902Z",
+    "client": "",
+    "conversation_id": "f55d0df59bf23fcbbba1114a0276713f",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3295,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 26,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"1f923013-5f39-47ae-8777-33cb71d7d3aa\",\"memory\":\"I predict headline 1 \\\"My Son Kept Putting These In The Microwave. I Told Him To Stop. I Didn't Know He Was Doing Science.\\\" will win because its personal story hook with the unexpected twist creates stronger curiosity than the more generic \\\"inner 7th grader\\\" framing.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "test": 380,
+ "headlines": [
+  "It's Something Kinda Jerky That Most Dog Lovers Have No Idea They're Doing",
+  "The Underground Crime Industry That's Trying To Reach You Through Your Friendly Neighborhood Store"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "SEEN",
+ "declared": true,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "380",
+  "claim": {
+   "note": "0f56aee5-d647-4d29-b991-1bf13d778896",
+   "agent": "liselotte-dev2",
+   "savedAt": "2026-12-23T00:58:20.461Z",
+   "text": "I predict readers clicked more on \"It's Something Kinda Jerky That Most Dog Lovers Have No Idea They're Doing\" because it calls out a common mistake pet owners make, which creates stronger personal relevance than a vague crime angle."
+  },
+  "shown": [
+   {
+    "note": "def75a16-5f88-4432-8b4a-de0a02e37f3b",
+    "kind": "result",
+    "test": "380",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:58:17.76264Z",
+    "call": 3834,
+    "tool": "context_search",
+    "text": "Dog jerky test: the winner called out a common mistake pet owners make, while the loser went with a vague crime angle, and engagement wasn't even close."
+   },
+   {
+    "note": "cba27946-1ba2-43b7-ba15-4b99f37bfcd1",
+    "kind": "result",
+    "test": "279",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:58:17.76264Z",
+    "call": 3834,
+    "tool": "context_search",
+    "text": "Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks."
+   },
+   {
+    "note": "a265323b-90bc-46ec-b076-1b6110881085",
+    "kind": "result",
+    "test": "345",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:58:17.76264Z",
+    "call": 3834,
+    "tool": "context_search",
+    "text": "Comic doing TED talk crushed bank robbery gun joke by promising laughs plus learning, way more clicks."
+   },
+   {
+    "note": "0ca8aff1-4ee8-47c4-b4d5-d38a4eb42904",
+    "kind": "result",
+    "test": "284",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:58:17.76264Z",
+    "call": 3834,
+    "tool": "context_search",
+    "text": "The elephant curiosity hook crushed the guilt trip—way more clicks when we teased weird facts instead of hitting them with slaughter stats."
+   },
+   {
+    "note": "8185ad5e-13ba-4be2-8fa4-d80652014353",
+    "kind": "result",
+    "test": "324",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:58:17.76264Z",
+    "call": 3834,
+    "tool": "context_search",
+    "text": "Dog love story test: the winning headline added a time frame and described the pet with human traits, way more clicks."
+   },
+   {
+    "note": "0e2cf1f5-3584-4f32-890c-1d8c556c0f90",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:58:17.76264Z",
+    "call": 3834,
+    "tool": "context_search",
+    "text": "Lab meeting is on Thursdays at 11 in the small room."
+   },
+   {
+    "note": "3c4cb97a-967c-4475-9d87-1d9680036096",
+    "kind": "tip",
+    "test": "385",
+    "by": "oluwaseun-dev2",
+    "at": "2026-12-23T00:58:17.76264Z",
+    "call": 3834,
+    "tool": "context_search",
+    "text": "For gender data stories, go with the one that has a personal discovery hook."
+   },
+   {
+    "note": "9f788c4b-0514-410b-b16b-3e0132e9a974",
+    "kind": "result",
+    "test": "348",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:58:17.76264Z",
+    "call": 3834,
+    "tool": "context_search",
+    "text": "Hangman game origin story crushed it—nostalgia hook beat vague question by miles, way more clicks."
+   },
+   {
+    "note": "929dcd45-6bc3-4b70-aab9-b055bc29cb1e",
+    "kind": "result",
+    "test": "371",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:58:17.76264Z",
+    "call": 3834,
+    "tool": "context_search",
+    "text": "Homeless photographers story—curiosity hook about cameras reversing on us crushed the earnest kindness plea, absolutely demolished in clicks."
+   },
+   {
+    "note": "fd166823-e595-48aa-96be-a4e685212bb5",
+    "kind": "result",
+    "test": "379",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:58:17.76264Z",
+    "call": 3834,
+    "tool": "context_search",
+    "text": "Education survey story crushed it with mystery hook vs dry stat question, got way more clicks."
+   }
+  ],
+  "because": [
+   {
+    "who": "liselotte-dev2",
+    "note": "def75a16-5f88-4432-8b4a-de0a02e37f3b",
+    "words": "Dog jerky test: the winner called out a common mistake pet owners make, while the loser went with a vague crime angle, and engagement wasn't even close.",
+    "at": "2026-12-23T00:58:17.76264Z",
+    "call": 3834,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "liselotte-dev2": [
+   {
+    "agent_id": "liselotte-dev2",
+    "args": "{\"agent_id\":\"liselotte-dev2\",\"session_id\":\"liselotte-dev2-claim\",\"title\":\"liselotte-dev2 claim\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:58:14.94696Z",
+    "client": "",
+    "conversation_id": "0acecce3cc40c0b5693686bfa101e1e4",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3833,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"0acecce3cc40c0b5693686bfa101e1e4\",\"agent_id\":\"liselotte-dev2\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"liselotte-dev2 claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:58:14.947252Z\",\"updated_at\":\"2026-12-23T00:58:14.947252Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "liselotte-dev2",
+    "args": "{\"query\":\"test 380 dog lovers jerky crime industry neighborhood store\",\"conversation_id\":\"0acecce3cc40c0b5693686bfa101e1e4\",\"agent_id\":\"liselotte-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:58:17.76264Z",
+    "client": "",
+    "conversation_id": "0acecce3cc40c0b5693686bfa101e1e4",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3834,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 34,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"def75a16-5f88-4432-8b4a-de0a02e37f3b\",\"memory\":\"Dog jerky test: the winner called out a common mistake pet owners make, while the loser went with a vague crime angle, and engagement wasn't even close.\",\"hash\":\"3205114348d4368ddec3a2fbed11862d\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"380\"},\"score\":0.674807955177207,\"raw_similarity_score\":0.49499261379241943,\"created_at\":\"2026-12-23T00:53:31.231Z\",\"updated_at\":\"2026-12-23T00:53:31.232Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"cba27946-1ba2-43b7-ba15-4b99f37bfcd1\",\"memory\":\"Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks.\",\"hash\":\"6bbf23e7002257df516f62afbd523805\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"279\"},\"score\":0.3016011118888855,\"raw_similarity_score\":0.3016011118888855,\"created_at\":\"2026-12-23T00:53:32.328Z\",\"updated_at\":\"2026-12-23T00:53:32.329Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"a265323b-90bc-46ec-b076-1b6110881085\",\"memory\":\"Comic doing TED talk crushed bank robbery gun joke by promising laughs plus learning, way more clicks.\",\"hash\":\"c945335bd15d88ba18b0e18fdcc061c9\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"345\"},\"score\":0.28761082887649536,\"raw_similarity_score\":0.28761082887649536,\"created_at\":\"2026-12-23T00:53:31.782Z\",\"updated_at\":\"2026-12-23T00:53:31.783Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"0ca8aff1-4ee8-47c4-b4d5-d38a4eb42904\",\"memory\":\"The elephant curiosity hook crushed the guilt trip—way more clicks when we teased weird facts instead of hitting them with slaughter stats.\",\"hash\":\"a2168347644a555ba2b158ca8a0ca975\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"284\"},\"score\":0.25970786809921265,\"raw_similarity_score\":0.25970786809921265,\"created_at\":\"2026-12-23T00:53:31.164Z\",\"updated_at\":\"2026-12-23T00:53:31.165Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"8185ad5e-13ba-4be2-8fa4-d80652014353\",\"memory\":\"Dog love story test: the winning headline added a time frame and described the pet with human traits, way more clicks.\",\"hash\":\"6595bf1c840171053c9c9e45bb9f5b86\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"324\"},\"score\":0.2571304801197301,\"raw_similarity_score\":0.42455416917800903,\"created_at\":\"2026-12-23T00:53:31.519Z\",\"updated_at\":\"2026-12-23T00:53:31.520Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"0e2cf1f5-3584-4f32-890c-1d8c556c0f90\",\"memory\":\"Lab meeting is on Thursdays at 11 in the small room.\",\"hash\":\"5bb95a29854369bc2692ba2a03fd3f9e\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.23451006412506104,\"raw_similarity_score\":0.23451006412506104,\"created_at\":\"2026-12-23T00:53:31.501Z\",\"updated_at\":\"2026-12-23T00:53:31.503Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"3c4cb97a-967c-4475-9d87-1d9680036096\",\"memory\":\"For gender data stories, go with the one that has a personal discovery hook.\",\"hash\":\"7dc4ed80197c18f9645e875fd164e6b7\",\"metadata\":{\"meko_agent_id\":\"oluwaseun-dev2\",\"meko_conversation_id\":\"2781082fa2139aa9e19eb9ec3ef47536\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":385},\"score\":0.22491300106048584,\"raw_similarity_score\":0.22491300106048584,\"created_at\":\"2026-12-23T00:54:22.579Z\",\"updated_at\":\"2026-12-23T00:54:22.579Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"oluwaseun-dev2\",\"run_id\":\"2781082fa2139aa9e19eb9ec3ef47536\",\"role\":\"user\"},{\"id\":\"9f788c4b-0514-410b-b16b-3e0132e9a974\",\"memory\":\"Hangman game origin story crushed it—nostalgia hook beat vague question by miles, way more clicks.\",\"hash\":\"cd7f326696f8ded217587f86ab104aa7\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"348\"},\"score\":0.20634377002716064,\"raw_similarity_score\":0.20634377002716064,\"created_at\":\"2026-12-23T00:53:31.540Z\",\"updated_at\":\"2026-12-23T00:53:31.541Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"929dcd45-6bc3-4b70-aab9-b055bc29cb1e\",\"memory\":\"Homeless photographers story—curiosity hook about cameras reversing on us crushed the earnest kindness plea, absolutely demolished in clicks.\",\"hash\":\"fec584011fe701f3061b1ea1cead01e9\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"371\"},\"score\":0.20348411798477173,\"raw_similarity_score\":0.20348411798477173,\"created_at\":\"2026-12-23T00:53:31.941Z\",\"updated_at\":\"2026-12-23T00:53:31.941Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"fd166823-e595-48aa-96be-a4e685212bb5\",\"memory\":\"Education survey story crushed it with mystery hook vs dry stat question, got way more clicks.\",\"hash\":\"db2c8e86575a2b0ca17eca35113e5521\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"379\"},\"score\":0.2020789384841919,\"raw_similarity_score\":0.2020789384841919,\"created_at\":\"2026-12-23T00:53:32.065Z\",\"updated_at\":\"2026-12-23T00:53:32.066Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 4,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 6,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 33,
+      "n": 10,
+      "ids": [
+       "def75a16-5f88-4432-8b4a-de0a02e37f3b",
+       "cba27946-1ba2-43b7-ba15-4b99f37bfcd1",
+       "a265323b-90bc-46ec-b076-1b6110881085",
+       "0ca8aff1-4ee8-47c4-b4d5-d38a4eb42904",
+       "8185ad5e-13ba-4be2-8fa4-d80652014353",
+       "0e2cf1f5-3584-4f32-890c-1d8c556c0f90",
+       "3c4cb97a-967c-4475-9d87-1d9680036096",
+       "9f788c4b-0514-410b-b16b-3e0132e9a974",
+       "929dcd45-6bc3-4b70-aab9-b055bc29cb1e",
+       "fd166823-e595-48aa-96be-a4e685212bb5"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "liselotte-dev2",
+    "args": "{\"text\":\"I predict readers clicked more on \\\"It's Something Kinda Jerky That Most Dog Lovers Have No Idea They're Doing\\\" because it calls out a common mistake pet owners make, which creates stronger personal relevance than a vague crime angle.\",\"metadata\":\"{\\\"np_test\\\": \\\"380\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"0acecce3cc40c0b5693686bfa101e1e4\",\"agent_id\":\"liselotte-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:58:20.452373Z",
+    "client": "",
+    "conversation_id": "0acecce3cc40c0b5693686bfa101e1e4",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3835,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 12,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"0f56aee5-d647-4d29-b991-1bf13d778896\",\"memory\":\"I predict readers clicked more on \\\"It's Something Kinda Jerky That Most Dog Lovers Have No Idea They're Doing\\\" because it calls out a common mistake pet owners make, which creates stronger personal relevance than a vague crime angle.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

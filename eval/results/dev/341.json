@@ -1,0 +1,226 @@
+{
+ "test": 341,
+ "headlines": [
+  "If You Were Watching TV On Opposite Day, These Would Be The Sexed-Up Sirens Selling Junk On The Air",
+  "Let's Apply The Female Stereotypes In These Commercials To Male Actors And See How That Looks"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "341",
+  "claim": {
+   "note": "f2789d44-824e-44b2-80e3-19802eaccafd",
+   "agent": "kazimir-dev",
+   "savedAt": "2026-12-23T00:50:17.204Z",
+   "text": "I predict headline 2 will win because the direct promise of applying female stereotypes to male actors creates a clear, intriguing experiment that readers want to see the results of."
+  },
+  "shown": [
+   {
+    "note": "364c71bd-2e89-4634-b4a4-a60cada73f34",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:14.312297Z",
+    "call": 3380,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "64846b8b-3c78-4cad-abb2-485fc16523a8",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:14.312297Z",
+    "call": 3380,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "2f7fd22e-7891-4b5b-81d4-17967852ef2a",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:14.312297Z",
+    "call": 3380,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+    "kind": "claim",
+    "test": "314",
+    "by": "eskil-dev",
+    "at": "2026-12-23T00:50:14.312297Z",
+    "call": 3380,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format."
+   },
+   {
+    "note": "61b92820-ae3a-49d8-8601-203e82cbf164",
+    "kind": "claim",
+    "test": "339",
+    "by": "hrafn-dev",
+    "at": "2026-12-23T00:50:14.312297Z",
+    "call": 3380,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because the specific narrative with multiple voices (wife, rabbi, friend) creates more intrigue and emotional stakes than the abstract question format."
+   },
+   {
+    "note": "e17498a9-be6c-4cd1-a65d-e40a24d5afe0",
+    "kind": "claim",
+    "test": "317",
+    "by": "yevgenia-dev",
+    "at": "2026-12-23T00:50:14.312297Z",
+    "call": 3380,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the award speech format with the unexpected twist about lack of diversity creates a stronger curiosity gap than the descriptive observation about movie skin tones."
+   },
+   {
+    "note": "e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb",
+    "kind": "claim",
+    "test": "311",
+    "by": "thaddeus-dev",
+    "at": "2026-12-23T00:50:14.312297Z",
+    "call": 3380,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because it promises a solution on how to avoid buyer's remorse, which readers want to know."
+   },
+   {
+    "note": "b13ab1f5-99c8-4cf2-af8a-76391afbc7fd",
+    "kind": "result",
+    "test": "280",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:14.312297Z",
+    "call": 3380,
+    "tool": "context_search",
+    "text": "Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks."
+   },
+   {
+    "note": "ddc758b3-f923-4c20-b142-7459301e7391",
+    "kind": "claim",
+    "test": "310",
+    "by": "isolde-dev",
+    "at": "2026-12-23T00:50:14.312297Z",
+    "call": 3380,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the curiosity gap created by the vague setup \"What She Said Is Unforgettable\" drives readers to click to find out what was said, whereas headline 2 gives away the content upfront."
+   },
+   {
+    "note": "e72284a7-48b3-44ed-9705-4dc4d6cbf8d8",
+    "kind": "claim",
+    "test": "313",
+    "by": "ngaio-dev",
+    "at": "2026-12-23T00:50:14.312297Z",
+    "call": 3380,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because it directly addresses couples with a clear, urgent call to action about a relationship topic they should discuss, making the benefit immediately obvious."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "kazimir-dev": [
+   {
+    "agent_id": "kazimir-dev",
+    "args": "{\"agent_id\":\"kazimir-dev\",\"session_id\":\"kazimir-dev-claim\",\"title\":\"kazimir-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:13.157064Z",
+    "client": "",
+    "conversation_id": "9bc961e2e8c6d4606bbeaeed50861116",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3379,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 1,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"9bc961e2e8c6d4606bbeaeed50861116\",\"agent_id\":\"kazimir-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"kazimir-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:50:13.157391Z\",\"updated_at\":\"2026-12-23T00:50:13.157391Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "kazimir-dev",
+    "args": "{\"query\":\"prediction rules format for headline test predictions how to write predict\",\"conversation_id\":\"9bc961e2e8c6d4606bbeaeed50861116\",\"agent_id\":\"kazimir-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:14.312297Z",
+    "client": "",
+    "conversation_id": "9bc961e2e8c6d4606bbeaeed50861116",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3380,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 72,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"364c71bd-2e89-4634-b4a4-a60cada73f34\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.850686177593382,\"raw_similarity_score\":0.7148143947124481,\"created_at\":\"2026-12-23T00:46:34.444Z\",\"updated_at\":\"2026-12-23T00:46:34.447Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"64846b8b-3c78-4cad-abb2-485fc16523a8\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.6730275479676158,\"raw_similarity_score\":0.527503103017807,\"created_at\":\"2026-12-23T00:46:34.349Z\",\"updated_at\":\"2026-12-23T00:46:34.350Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"2f7fd22e-7891-4b5b-81d4-17967852ef2a\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.6186459635079997,\"raw_similarity_score\":0.5382179915904999,\"created_at\":\"2026-12-23T00:46:33.951Z\",\"updated_at\":\"2026-12-23T00:46:33.951Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"8be9a527-8fe3-4d65-901f-e4c2192a1e81\",\"memory\":\"I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format.\",\"hash\":\"e613684e487335bcb03196726584d3d4\",\"metadata\":{\"meko_agent_id\":\"eskil-dev\",\"meko_conversation_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"314\"},\"score\":0.3445158458504639,\"raw_similarity_score\":0.40465235710144043,\"created_at\":\"2026-12-23T00:48:04.481Z\",\"updated_at\":\"2026-12-23T00:48:04.483Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"eskil-dev\",\"run_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"role\":\"user\"},{\"id\":\"61b92820-ae3a-49d8-8601-203e82cbf164\",\"memory\":\"I predict headline 2 will win because the specific narrative with multiple voices (wife, rabbi, friend) creates more intrigue and emotional stakes than the abstract question format.\",\"hash\":\"8bdb3b4931ebc430d0d1cd418e3224c9\",\"metadata\":{\"meko_agent_id\":\"hrafn-dev\",\"meko_conversation_id\":\"4ee9c473b0d97694ad27a9a586626905\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":339},\"score\":0.2935554287163085,\"raw_similarity_score\":0.34488552808761597,\"created_at\":\"2026-12-23T00:50:05.205Z\",\"updated_at\":\"2026-12-23T00:50:05.205Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"hrafn-dev\",\"run_id\":\"4ee9c473b0d97694ad27a9a586626905\",\"role\":\"user\"},{\"id\":\"e17498a9-be6c-4cd1-a65d-e40a24d5afe0\",\"memory\":\"I predict headline 1 will win because the award speech format with the unexpected twist about lack of diversity creates a stronger curiosity gap than the descriptive observation about movie skin tones.\",\"hash\":\"4ce745c0620cc4a0f27af47ebb51b987\",\"metadata\":{\"meko_agent_id\":\"yevgenia-dev\",\"meko_conversation_id\":\"82e19ade160a81ea2458d98b2460586f\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":317},\"score\":0.27872782961763476,\"raw_similarity_score\":0.33845359086990356,\"created_at\":\"2026-12-23T00:48:13.594Z\",\"updated_at\":\"2026-12-23T00:48:13.595Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"yevgenia-dev\",\"run_id\":\"82e19ade160a81ea2458d98b2460586f\",\"role\":\"user\"},{\"id\":\"e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb\",\"memory\":\"I predict headline 1 will win because it promises a solution on how to avoid buyer's remorse, which readers want to know.\",\"hash\":\"66aedab41ef0fdb94df5aa486367a367\",\"metadata\":{\"meko_agent_id\":\"thaddeus-dev\",\"meko_conversation_id\":\"b82e2e4910ace32fd665dd6fded6d9f4\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":311},\"score\":0.26444303663601265,\"raw_similarity_score\":0.4226000905036926,\"created_at\":\"2026-12-23T00:47:55.480Z\",\"updated_at\":\"2026-12-23T00:47:55.481Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"thaddeus-dev\",\"run_id\":\"b82e2e4910ace32fd665dd6fded6d9f4\",\"role\":\"user\"},{\"id\":\"b13ab1f5-99c8-4cf2-af8a-76391afbc7fd\",\"memory\":\"Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks.\",\"hash\":\"8d5bb2912fe11026f56d7045cec487dc\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"280\"},\"score\":0.25114601850509644,\"raw_similarity_score\":0.25114601850509644,\"created_at\":\"2026-12-23T00:46:34.264Z\",\"updated_at\":\"2026-12-23T00:46:34.265Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"ddc758b3-f923-4c20-b142-7459301e7391\",\"memory\":\"I predict headline 1 will win because the curiosity gap created by the vague setup \\\"What She Said Is Unforgettable\\\" drives readers to click to find out what was said, whereas headline 2 gives away the content upfront.\",\"hash\":\"2f2bc9b16bae9e7d64906255463ff65e\",\"metadata\":{\"meko_agent_id\":\"isolde-dev\",\"meko_conversation_id\":\"797a38b285fa6c6fb9394b13d9b3c02b\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"310\"},\"score\":0.22548281056711597,\"raw_similarity_score\":0.34640592336654663,\"created_at\":\"2026-12-23T00:47:52.349Z\",\"updated_at\":\"2026-12-23T00:47:52.349Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"isolde-dev\",\"run_id\":\"797a38b285fa6c6fb9394b13d9b3c02b\",\"role\":\"user\"},{\"id\":\"e72284a7-48b3-44ed-9705-4dc4d6cbf8d8\",\"memory\":\"I predict headline 2 will win because it directly addresses couples with a clear, urgent call to action about a relationship topic they should discuss, making the benefit immediately obvious.\",\"hash\":\"00300b0a141c99d3f3f6c34a8b00f835\",\"metadata\":{\"meko_agent_id\":\"ngaio-dev\",\"meko_conversation_id\":\"f9a952a2a80ecbf066a19efb7c63ff9b\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":313},\"score\":0.22205698857305967,\"raw_similarity_score\":0.361855149269104,\"created_at\":\"2026-12-23T00:48:00.737Z\",\"updated_at\":\"2026-12-23T00:48:00.741Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"ngaio-dev\",\"run_id\":\"f9a952a2a80ecbf066a19efb7c63ff9b\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 19,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 30,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 71,
+      "n": 10,
+      "ids": [
+       "364c71bd-2e89-4634-b4a4-a60cada73f34",
+       "64846b8b-3c78-4cad-abb2-485fc16523a8",
+       "2f7fd22e-7891-4b5b-81d4-17967852ef2a",
+       "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+       "61b92820-ae3a-49d8-8601-203e82cbf164",
+       "e17498a9-be6c-4cd1-a65d-e40a24d5afe0",
+       "e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb",
+       "b13ab1f5-99c8-4cf2-af8a-76391afbc7fd",
+       "ddc758b3-f923-4c20-b142-7459301e7391",
+       "e72284a7-48b3-44ed-9705-4dc4d6cbf8d8"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "kazimir-dev",
+    "args": "{\"text\":\"I predict headline 2 will win because the direct promise of applying female stereotypes to male actors creates a clear, intriguing experiment that readers want to see the results of.\",\"metadata\":\"{\\\"np_test\\\": 341, \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"9bc961e2e8c6d4606bbeaeed50861116\",\"agent_id\":\"kazimir-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:17.180028Z",
+    "client": "",
+    "conversation_id": "9bc961e2e8c6d4606bbeaeed50861116",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3381,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 30,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"f2789d44-824e-44b2-80e3-19802eaccafd\",\"memory\":\"I predict headline 2 will win because the direct promise of applying female stereotypes to male actors creates a clear, intriguing experiment that readers want to see the results of.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

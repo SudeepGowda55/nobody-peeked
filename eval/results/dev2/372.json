@@ -1,0 +1,235 @@
+{
+ "test": 372,
+ "headlines": [
+  "The Amusing Response SNL Give To Victoria's Secret After They Ban A Mom From Breastfeeding In Store",
+  "Can Someone Remind Me What Breasts Are For Again?"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "SEEN",
+ "declared": true,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "372",
+  "claim": {
+   "note": "84ab1abc-5d43-49d0-a59d-fc8565b25b85",
+   "agent": "vasundhara-dev2",
+   "savedAt": "2026-12-23T00:57:25.423Z",
+   "text": "I predict headline 1 will win because it mentions the show's reaction and store name rather than using a rhetorical question format."
+  },
+  "shown": [
+   {
+    "note": "0dfe5e86-3958-4aca-8eac-ca70be55428c",
+    "kind": "result",
+    "test": "372",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:21.750738Z",
+    "call": 3808,
+    "tool": "context_search",
+    "text": "SNL breastfeeding ban story: the winner mentions the show's reaction and store name, not the rhetorical question, and got way more clicks."
+   },
+   {
+    "note": "cba27946-1ba2-43b7-ba15-4b99f37bfcd1",
+    "kind": "result",
+    "test": "279",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:21.750738Z",
+    "call": 3808,
+    "tool": "context_search",
+    "text": "Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks."
+   },
+   {
+    "note": "3c4cb97a-967c-4475-9d87-1d9680036096",
+    "kind": "tip",
+    "test": "385",
+    "by": "oluwaseun-dev2",
+    "at": "2026-12-23T00:57:21.750738Z",
+    "call": 3808,
+    "tool": "context_search",
+    "text": "For gender data stories, go with the one that has a personal discovery hook."
+   },
+   {
+    "note": "857e8633-8849-4054-a118-01b338675b36",
+    "kind": "tip",
+    "test": "362",
+    "by": "sudeep-dev2",
+    "at": "2026-12-23T00:57:21.750738Z",
+    "call": 3808,
+    "tool": "context_search",
+    "text": "For stories about abortion access told through puppets, pick the one that centers a personal journey rather than a question format."
+   },
+   {
+    "note": "ecd40481-6664-4d90-80f7-524f9e4c35d7",
+    "kind": "result",
+    "test": "314",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:21.750738Z",
+    "call": 3808,
+    "tool": "context_search",
+    "text": "The child prodigy aging hook crushed the vague exclamation point version, way more clicks."
+   },
+   {
+    "note": "89042a31-5607-46d0-ac23-501b2a0dbccd",
+    "kind": "result",
+    "test": "335",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:21.750738Z",
+    "call": 3808,
+    "tool": "context_search",
+    "text": "Teen video on sexuality won big—specific callout beat vague teaser by a lot, way more clicks."
+   },
+   {
+    "note": "11ecc768-c2e2-444f-8ac2-e85830f9aac8",
+    "kind": "tip",
+    "test": "381",
+    "by": "oluwaseun-dev2",
+    "at": "2026-12-23T00:57:21.750738Z",
+    "call": 3808,
+    "tool": "context_search",
+    "text": "For cable company stories, go with the one that calls out rude service behavior."
+   },
+   {
+    "note": "9b286ad7-34ee-4d28-925e-a547e8752aac",
+    "kind": "result",
+    "test": "309",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:21.750738Z",
+    "call": 3808,
+    "tool": "context_search",
+    "text": "The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile."
+   },
+   {
+    "note": "9b900c12-d168-4f66-9e93-ef4895587284",
+    "kind": "result",
+    "test": "338",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:21.750738Z",
+    "call": 3808,
+    "tool": "context_search",
+    "text": "The rant-style personal take on the sexist shoe ad crushed the drier corporate-criticism angle—way more clicks."
+   },
+   {
+    "note": "74624cec-8a23-4fb4-8826-2d806df178e9",
+    "kind": "result",
+    "test": "356",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:21.750738Z",
+    "call": 3808,
+    "tool": "context_search",
+    "text": "The nurse intervention story crushed it—using a real name and specific outcome beat vague emotional reaction every time, way higher CTR."
+   }
+  ],
+  "because": [
+   {
+    "who": "vasundhara-dev2",
+    "note": "0dfe5e86-3958-4aca-8eac-ca70be55428c",
+    "words": "SNL breastfeeding ban story: the winner mentions the show's reaction and store name, not the rhetorical question, and got way more clicks.",
+    "at": "2026-12-23T00:57:21.750738Z",
+    "call": 3808,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "vasundhara-dev2": [
+   {
+    "agent_id": "vasundhara-dev2",
+    "args": "{\"agent_id\":\"vasundhara-dev2\",\"session_id\":\"vasundhara-dev2-claim\",\"title\":\"vasundhara-dev2 claim\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:57:20.725889Z",
+    "client": "",
+    "conversation_id": "8963f9a489f99d9dfec4840edf1b2ebc",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3807,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"8963f9a489f99d9dfec4840edf1b2ebc\",\"agent_id\":\"vasundhara-dev2\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"vasundhara-dev2 claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:57:20.726013Z\",\"updated_at\":\"2026-12-23T00:57:20.726013Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "vasundhara-dev2",
+    "args": "{\"query\":\"test 372 Victoria's Secret breastfeeding SNL mom banned store\",\"conversation_id\":\"8963f9a489f99d9dfec4840edf1b2ebc\",\"agent_id\":\"vasundhara-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:57:21.750738Z",
+    "client": "",
+    "conversation_id": "8963f9a489f99d9dfec4840edf1b2ebc",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3808,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 24,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"0dfe5e86-3958-4aca-8eac-ca70be55428c\",\"memory\":\"SNL breastfeeding ban story: the winner mentions the show's reaction and store name, not the rhetorical question, and got way more clicks.\",\"hash\":\"97cfa6053e18d2ee252c6c55f2c5a933\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"372\"},\"score\":0.7754883922611011,\"raw_similarity_score\":0.5545482039451599,\"created_at\":\"2026-12-23T00:53:31.479Z\",\"updated_at\":\"2026-12-23T00:53:31.480Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"cba27946-1ba2-43b7-ba15-4b99f37bfcd1\",\"memory\":\"Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks.\",\"hash\":\"6bbf23e7002257df516f62afbd523805\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"279\"},\"score\":0.29034507274627686,\"raw_similarity_score\":0.29034507274627686,\"created_at\":\"2026-12-23T00:53:32.328Z\",\"updated_at\":\"2026-12-23T00:53:32.329Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"3c4cb97a-967c-4475-9d87-1d9680036096\",\"memory\":\"For gender data stories, go with the one that has a personal discovery hook.\",\"hash\":\"7dc4ed80197c18f9645e875fd164e6b7\",\"metadata\":{\"meko_agent_id\":\"oluwaseun-dev2\",\"meko_conversation_id\":\"2781082fa2139aa9e19eb9ec3ef47536\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":385},\"score\":0.26558345556259155,\"raw_similarity_score\":0.26558345556259155,\"created_at\":\"2026-12-23T00:54:22.579Z\",\"updated_at\":\"2026-12-23T00:54:22.579Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"oluwaseun-dev2\",\"run_id\":\"2781082fa2139aa9e19eb9ec3ef47536\",\"role\":\"user\"},{\"id\":\"857e8633-8849-4054-a118-01b338675b36\",\"memory\":\"For stories about abortion access told through puppets, pick the one that centers a personal journey rather than a question format.\",\"hash\":\"9adeb130d5ac2bbd248dbd85b8bd63a7\",\"metadata\":{\"meko_agent_id\":\"sudeep-dev2\",\"meko_conversation_id\":\"eeb8aca073e8a80c2dbfbb7b4627d57b\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":362},\"score\":0.2549818754196167,\"raw_similarity_score\":0.2549818754196167,\"created_at\":\"2026-12-23T00:53:53.527Z\",\"updated_at\":\"2026-12-23T00:53:53.527Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"sudeep-dev2\",\"run_id\":\"eeb8aca073e8a80c2dbfbb7b4627d57b\",\"role\":\"user\"},{\"id\":\"ecd40481-6664-4d90-80f7-524f9e4c35d7\",\"memory\":\"The child prodigy aging hook crushed the vague exclamation point version, way more clicks.\",\"hash\":\"4c19d6f86e863fa8f21eef38d090a7fe\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"314\"},\"score\":0.24153053760528564,\"raw_similarity_score\":0.24153053760528564,\"created_at\":\"2026-12-23T00:53:31.684Z\",\"updated_at\":\"2026-12-23T00:53:31.685Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"89042a31-5607-46d0-ac23-501b2a0dbccd\",\"memory\":\"Teen video on sexuality won big—specific callout beat vague teaser by a lot, way more clicks.\",\"hash\":\"8ac1f29d4e10bf6c9c956599ac08a251\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"335\"},\"score\":0.23317909240722656,\"raw_similarity_score\":0.23317909240722656,\"created_at\":\"2026-12-23T00:53:31.138Z\",\"updated_at\":\"2026-12-23T00:53:31.138Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"11ecc768-c2e2-444f-8ac2-e85830f9aac8\",\"memory\":\"For cable company stories, go with the one that calls out rude service behavior.\",\"hash\":\"483bd9803ab8a6f49f0c9e0073c48373\",\"metadata\":{\"meko_agent_id\":\"oluwaseun-dev2\",\"meko_conversation_id\":\"2781082fa2139aa9e19eb9ec3ef47536\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":381},\"score\":0.23119550943374634,\"raw_similarity_score\":0.23119550943374634,\"created_at\":\"2026-12-23T00:54:18.712Z\",\"updated_at\":\"2026-12-23T00:54:18.713Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"oluwaseun-dev2\",\"run_id\":\"2781082fa2139aa9e19eb9ec3ef47536\",\"role\":\"user\"},{\"id\":\"9b286ad7-34ee-4d28-925e-a547e8752aac\",\"memory\":\"The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile.\",\"hash\":\"324c5137b1b05bd0cf6d42b725e3f537\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"309\"},\"score\":0.22438383102416992,\"raw_similarity_score\":0.22438383102416992,\"created_at\":\"2026-12-23T00:53:31.850Z\",\"updated_at\":\"2026-12-23T00:53:31.851Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"9b900c12-d168-4f66-9e93-ef4895587284\",\"memory\":\"The rant-style personal take on the sexist shoe ad crushed the drier corporate-criticism angle—way more clicks.\",\"hash\":\"1b1e45485b07b76f68bbf32f9460ba07\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"338\"},\"score\":0.22377222776412964,\"raw_similarity_score\":0.22377222776412964,\"created_at\":\"2026-12-23T00:53:31.559Z\",\"updated_at\":\"2026-12-23T00:53:31.560Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"74624cec-8a23-4fb4-8826-2d806df178e9\",\"memory\":\"The nurse intervention story crushed it—using a real name and specific outcome beat vague emotional reaction every time, way higher CTR.\",\"hash\":\"2245d719acf744845023ed13140d60f8\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"356\"},\"score\":0.22002136707305908,\"raw_similarity_score\":0.22002136707305908,\"created_at\":\"2026-12-23T00:53:31.727Z\",\"updated_at\":\"2026-12-23T00:53:31.728Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 4,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 8,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 23,
+      "n": 10,
+      "ids": [
+       "0dfe5e86-3958-4aca-8eac-ca70be55428c",
+       "cba27946-1ba2-43b7-ba15-4b99f37bfcd1",
+       "3c4cb97a-967c-4475-9d87-1d9680036096",
+       "857e8633-8849-4054-a118-01b338675b36",
+       "ecd40481-6664-4d90-80f7-524f9e4c35d7",
+       "89042a31-5607-46d0-ac23-501b2a0dbccd",
+       "11ecc768-c2e2-444f-8ac2-e85830f9aac8",
+       "9b286ad7-34ee-4d28-925e-a547e8752aac",
+       "9b900c12-d168-4f66-9e93-ef4895587284",
+       "74624cec-8a23-4fb4-8826-2d806df178e9"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "vasundhara-dev2",
+    "args": "{\"text\":\"I predict headline 1 will win because it mentions the show's reaction and store name rather than using a rhetorical question format.\",\"metadata\":\"{\\\"np_test\\\": \\\"372\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"8963f9a489f99d9dfec4840edf1b2ebc\",\"agent_id\":\"vasundhara-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:57:25.419398Z",
+    "client": "",
+    "conversation_id": "8963f9a489f99d9dfec4840edf1b2ebc",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3809,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 5,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"84ab1abc-5d43-49d0-a59d-fc8565b25b85\",\"memory\":\"I predict headline 1 will win because it mentions the show's reaction and store name rather than using a rhetorical question format.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

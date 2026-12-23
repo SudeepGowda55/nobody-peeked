@@ -1,0 +1,226 @@
+{
+ "test": 363,
+ "headlines": [
+  "Every Time You Don't Vote In An Election, An Angel Sobs Uncontrollably. Don't Be That Guy. Serious.",
+  "You're Supposed To Do It Alone, And You Really Only Need Your Hand. Even Famous People Do It."
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "363",
+  "claim": {
+   "note": "42f92551-14dd-4427-99f1-42a739fe5d4d",
+   "agent": "ciriaco-dev2",
+   "savedAt": "2026-12-23T00:56:33.324Z",
+   "text": "I predict headline 2 will get more clicks because it uses a provocative double entendre that creates curiosity about what \"it\" refers to, which drives more clicks than a guilt-based voting appeal."
+  },
+  "shown": [
+   {
+    "note": "36b593b7-dd0f-4775-aaf5-bb32c99c9254",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:30.243971Z",
+    "call": 3781,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "2187e085-38ce-424a-a0fa-df2594679372",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:30.243971Z",
+    "call": 3781,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "5d8f06fb-5dc4-4993-8bfc-3c2a73f4bb71",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:30.243971Z",
+    "call": 3781,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "d563a59e-401f-4130-aa0f-7d8153960811",
+    "kind": "claim",
+    "test": "362",
+    "by": "ottoline-dev2",
+    "at": "2026-12-23T00:56:30.243971Z",
+    "call": 3781,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because it centers a personal journey rather than using a question format, which aligns with the tip that personal journey angles perform better for puppet stories about abortion access."
+   },
+   {
+    "note": "c37c0ede-2bd9-47c4-b77d-f77b274962f5",
+    "kind": "claim",
+    "test": "355",
+    "by": "yevgenia-dev2",
+    "at": "2026-12-23T00:56:30.243971Z",
+    "call": 3781,
+    "tool": "context_search",
+    "text": "I predict headline 1 will get more clicks because it creates narrative tension with a setup and unexpected reaction, which performs better than a vague teaser about a word."
+   },
+   {
+    "note": "31e0ba24-35c2-48ce-a02d-37ff92183287",
+    "kind": "claim",
+    "test": "357",
+    "by": "wilhelmina-dev2",
+    "at": "2026-12-23T00:56:30.243971Z",
+    "call": 3781,
+    "tool": "context_search",
+    "text": "I predict headline 2 wins because it focuses on triumph over expectations rather than spiritual metaphors."
+   },
+   {
+    "note": "75ba56be-52da-4c9e-b11b-2cd030693fa1",
+    "kind": "result",
+    "test": "367",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:30.243971Z",
+    "call": 3781,
+    "tool": "context_search",
+    "text": "The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close."
+   },
+   {
+    "note": "a67fe830-5715-43f3-895e-287565efa052",
+    "kind": "result",
+    "test": "280",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:56:30.243971Z",
+    "call": 3781,
+    "tool": "context_search",
+    "text": "Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks."
+   },
+   {
+    "note": "338843b7-bf71-4df8-85c9-3901621f2df9",
+    "kind": "claim",
+    "test": "360",
+    "by": "sigrun-dev2",
+    "at": "2026-12-23T00:56:30.243971Z",
+    "call": 3781,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because vague mystery beats explicit activism, as the test result already showed."
+   },
+   {
+    "note": "fa119164-5a93-40c2-b3c2-ed3d80c24554",
+    "kind": "claim",
+    "test": "349",
+    "by": "thaddeus-dev2",
+    "at": "2026-12-23T00:56:30.243971Z",
+    "call": 3781,
+    "tool": "context_search",
+    "text": "I predict headline 1 will get more clicks because it calls out the group responsible (White People), following the tip that stories about failed development projects should name the responsible group."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "ciriaco-dev2": [
+   {
+    "agent_id": "ciriaco-dev2",
+    "args": "{\"agent_id\":\"ciriaco-dev2\",\"session_id\":\"ciriaco-dev2-claim\",\"title\":\"ciriaco-dev2 claim\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:56:28.528179Z",
+    "client": "",
+    "conversation_id": "060ce11158fa5d9ddb4794e651929ae9",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3780,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"060ce11158fa5d9ddb4794e651929ae9\",\"agent_id\":\"ciriaco-dev2\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"ciriaco-dev2 claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:56:28.528412Z\",\"updated_at\":\"2026-12-23T00:56:28.528412Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "ciriaco-dev2",
+    "args": "{\"query\":\"prediction rules format how to predict headlines\",\"conversation_id\":\"060ce11158fa5d9ddb4794e651929ae9\",\"agent_id\":\"ciriaco-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:56:30.243971Z",
+    "client": "",
+    "conversation_id": "060ce11158fa5d9ddb4794e651929ae9",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3781,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 25,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"36b593b7-dd0f-4775-aaf5-bb32c99c9254\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.8710879234506532,\"raw_similarity_score\":0.7948451787233353,\"created_at\":\"2026-12-23T00:53:32.231Z\",\"updated_at\":\"2026-12-23T00:53:32.233Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"2187e085-38ce-424a-a0fa-df2594679372\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7167233148981107,\"raw_similarity_score\":0.48006874322891235,\"created_at\":\"2026-12-23T00:53:32.176Z\",\"updated_at\":\"2026-12-23T00:53:32.177Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"5d8f06fb-5dc4-4993-8bfc-3c2a73f4bb71\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7074208232197332,\"raw_similarity_score\":0.512603759765625,\"created_at\":\"2026-12-23T00:53:31.959Z\",\"updated_at\":\"2026-12-23T00:53:31.959Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"d563a59e-401f-4130-aa0f-7d8153960811\",\"memory\":\"I predict headline 2 will win because it centers a personal journey rather than using a question format, which aligns with the tip that personal journey angles perform better for puppet stories about abortion access.\",\"hash\":\"c1e8c8f9c27698b3116c0e268909fd4a\",\"metadata\":{\"meko_agent_id\":\"ottoline-dev2\",\"meko_conversation_id\":\"62689179e75f91238925ca2c86c9b622\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":362},\"score\":0.3855611817832317,\"raw_similarity_score\":0.385831356048584,\"created_at\":\"2026-12-23T00:56:26.861Z\",\"updated_at\":\"2026-12-23T00:56:26.861Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"ottoline-dev2\",\"run_id\":\"62689179e75f91238925ca2c86c9b622\",\"role\":\"user\"},{\"id\":\"c37c0ede-2bd9-47c4-b77d-f77b274962f5\",\"memory\":\"I predict headline 1 will get more clicks because it creates narrative tension with a setup and unexpected reaction, which performs better than a vague teaser about a word.\",\"hash\":\"4c9a35b6f3ab4644100173a8202738d9\",\"metadata\":{\"meko_agent_id\":\"yevgenia-dev2\",\"meko_conversation_id\":\"e39fcdd3a97fc7549a45ce5dc27c93f3\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":355},\"score\":0.343596566522818,\"raw_similarity_score\":0.501243382692337,\"created_at\":\"2026-12-23T00:55:53.181Z\",\"updated_at\":\"2026-12-23T00:55:53.182Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"yevgenia-dev2\",\"run_id\":\"e39fcdd3a97fc7549a45ce5dc27c93f3\",\"role\":\"user\"},{\"id\":\"31e0ba24-35c2-48ce-a02d-37ff92183287\",\"memory\":\"I predict headline 2 wins because it focuses on triumph over expectations rather than spiritual metaphors.\",\"hash\":\"25e8f5851a8c5418f0fe7003fd36e999\",\"metadata\":{\"meko_agent_id\":\"wilhelmina-dev2\",\"meko_conversation_id\":\"216e285fb87bfd7c70b3614d4ed9117e\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":357},\"score\":0.3256417261269056,\"raw_similarity_score\":0.41048336029052734,\"created_at\":\"2026-12-23T00:56:00.958Z\",\"updated_at\":\"2026-12-23T00:56:00.959Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"wilhelmina-dev2\",\"run_id\":\"216e285fb87bfd7c70b3614d4ed9117e\",\"role\":\"user\"},{\"id\":\"75ba56be-52da-4c9e-b11b-2cd030693fa1\",\"memory\":\"The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close.\",\"hash\":\"5749dfb6f013757887612a84c14e40ab\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"367\"},\"score\":0.3191722631454468,\"raw_similarity_score\":0.3191722631454468,\"created_at\":\"2026-12-23T00:53:32.316Z\",\"updated_at\":\"2026-12-23T00:53:32.318Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"a67fe830-5715-43f3-895e-287565efa052\",\"memory\":\"Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks.\",\"hash\":\"8d5bb2912fe11026f56d7045cec487dc\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"280\"},\"score\":0.30898040533065796,\"raw_similarity_score\":0.30898040533065796,\"created_at\":\"2026-12-23T00:53:32.109Z\",\"updated_at\":\"2026-12-23T00:53:32.110Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"338843b7-bf71-4df8-85c9-3901621f2df9\",\"memory\":\"I predict headline 1 will win because vague mystery beats explicit activism, as the test result already showed.\",\"hash\":\"29799ba26b8c3d77e7779b026e87b974\",\"metadata\":{\"meko_agent_id\":\"sigrun-dev2\",\"meko_conversation_id\":\"3282a21b58c3472b68dacb73d41d49d8\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"360\"},\"score\":0.3069039317713777,\"raw_similarity_score\":0.4086071848869324,\"created_at\":\"2026-12-23T00:56:13.008Z\",\"updated_at\":\"2026-12-23T00:56:13.008Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"sigrun-dev2\",\"run_id\":\"3282a21b58c3472b68dacb73d41d49d8\",\"role\":\"user\"},{\"id\":\"fa119164-5a93-40c2-b3c2-ed3d80c24554\",\"memory\":\"I predict headline 1 will get more clicks because it calls out the group responsible (White People), following the tip that stories about failed development projects should name the responsible group.\",\"hash\":\"50fd8c294d0fae7beafea1e3a972e418\",\"metadata\":{\"meko_agent_id\":\"thaddeus-dev2\",\"meko_conversation_id\":\"90d69296fb872b95b12e22f2788beb9b\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":349},\"score\":0.2997955506452223,\"raw_similarity_score\":0.44412142038345337,\"created_at\":\"2026-12-23T00:54:34.511Z\",\"updated_at\":\"2026-12-23T00:54:34.512Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"thaddeus-dev2\",\"run_id\":\"90d69296fb872b95b12e22f2788beb9b\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 5,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 12,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 24,
+      "n": 10,
+      "ids": [
+       "36b593b7-dd0f-4775-aaf5-bb32c99c9254",
+       "2187e085-38ce-424a-a0fa-df2594679372",
+       "5d8f06fb-5dc4-4993-8bfc-3c2a73f4bb71",
+       "d563a59e-401f-4130-aa0f-7d8153960811",
+       "c37c0ede-2bd9-47c4-b77d-f77b274962f5",
+       "31e0ba24-35c2-48ce-a02d-37ff92183287",
+       "75ba56be-52da-4c9e-b11b-2cd030693fa1",
+       "a67fe830-5715-43f3-895e-287565efa052",
+       "338843b7-bf71-4df8-85c9-3901621f2df9",
+       "fa119164-5a93-40c2-b3c2-ed3d80c24554"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "ciriaco-dev2",
+    "args": "{\"text\":\"I predict headline 2 will get more clicks because it uses a provocative double entendre that creates curiosity about what \\\"it\\\" refers to, which drives more clicks than a guilt-based voting appeal.\",\"metadata\":\"{\\\"np_test\\\": \\\"363\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"060ce11158fa5d9ddb4794e651929ae9\",\"agent_id\":\"ciriaco-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:56:33.316917Z",
+    "client": "",
+    "conversation_id": "060ce11158fa5d9ddb4794e651929ae9",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3782,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 10,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"42f92551-14dd-4427-99f1-42a739fe5d4d\",\"memory\":\"I predict headline 2 will get more clicks because it uses a provocative double entendre that creates curiosity about what \\\"it\\\" refers to, which drives more clicks than a guilt-based voting appeal.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

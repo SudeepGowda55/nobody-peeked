@@ -1,0 +1,226 @@
+{
+ "test": 375,
+ "headlines": [
+  "Please Don't Ever Ask This Question. These Ladies Tell Us Why.",
+  "Have You Ever Been Asked This Question? What Was Your Reply?"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "375",
+  "claim": {
+   "note": "02eddb66-c959-4d2c-bfd5-4b6d303ece42",
+   "agent": "ezekiel-dev2",
+   "savedAt": "2026-12-23T00:57:38.239Z",
+   "text": "I predict headline 1 will win because it uses a direct command that creates urgency and promises a compelling story from multiple voices, which creates stronger curiosity than a generic personal question format."
+  },
+  "shown": [
+   {
+    "note": "36b593b7-dd0f-4775-aaf5-bb32c99c9254",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:36.292137Z",
+    "call": 3818,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "2187e085-38ce-424a-a0fa-df2594679372",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:36.292137Z",
+    "call": 3818,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "5d8f06fb-5dc4-4993-8bfc-3c2a73f4bb71",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:36.292137Z",
+    "call": 3818,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "84ab1abc-5d43-49d0-a59d-fc8565b25b85",
+    "kind": "claim",
+    "test": "372",
+    "by": "vasundhara-dev2",
+    "at": "2026-12-23T00:57:36.292137Z",
+    "call": 3818,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because it mentions the show's reaction and store name rather than using a rhetorical question format."
+   },
+   {
+    "note": "d563a59e-401f-4130-aa0f-7d8153960811",
+    "kind": "claim",
+    "test": "362",
+    "by": "ottoline-dev2",
+    "at": "2026-12-23T00:57:36.292137Z",
+    "call": 3818,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because it centers a personal journey rather than using a question format, which aligns with the tip that personal journey angles perform better for puppet stories about abortion access."
+   },
+   {
+    "note": "c37c0ede-2bd9-47c4-b77d-f77b274962f5",
+    "kind": "claim",
+    "test": "355",
+    "by": "yevgenia-dev2",
+    "at": "2026-12-23T00:57:36.292137Z",
+    "call": 3818,
+    "tool": "context_search",
+    "text": "I predict headline 1 will get more clicks because it creates narrative tension with a setup and unexpected reaction, which performs better than a vague teaser about a word."
+   },
+   {
+    "note": "7eff1413-36fe-4418-b006-7ae64a34691f",
+    "kind": "claim",
+    "test": "367",
+    "by": "leocadia-dev2",
+    "at": "2026-12-23T00:57:36.292137Z",
+    "call": 3818,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because it leads with violence and a shocking premise which creates stronger emotional engagement than a weather metaphor about social media."
+   },
+   {
+    "note": "28ac894c-4c3e-44c0-9963-35f361554aed",
+    "kind": "claim",
+    "test": "368",
+    "by": "quillon-dev2",
+    "at": "2026-12-23T00:57:36.292137Z",
+    "call": 3818,
+    "tool": "context_search",
+    "text": "I predict headline 1 will get more clicks because it presents a shocking statistic with a guessing challenge that creates curiosity and engagement."
+   },
+   {
+    "note": "31e0ba24-35c2-48ce-a02d-37ff92183287",
+    "kind": "claim",
+    "test": "357",
+    "by": "wilhelmina-dev2",
+    "at": "2026-12-23T00:57:36.292137Z",
+    "call": 3818,
+    "tool": "context_search",
+    "text": "I predict headline 2 wins because it focuses on triumph over expectations rather than spiritual metaphors."
+   },
+   {
+    "note": "c77ca1ff-0cfe-48c8-b424-cc1607492b51",
+    "kind": "claim",
+    "test": "366",
+    "by": "ildiko-dev2",
+    "at": "2026-12-23T00:57:36.292137Z",
+    "call": 3818,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because it asks a question and mentions a visual tool, which aligns with the tip for climate change and winter warming stories."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "ezekiel-dev2": [
+   {
+    "agent_id": "ezekiel-dev2",
+    "args": "{\"agent_id\":\"ezekiel-dev2\",\"session_id\":\"ezekiel-dev2-claim\",\"title\":\"ezekiel-dev2 claim\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:57:35.452029Z",
+    "client": "",
+    "conversation_id": "5d537fdeff130bb2de9e2f33aa864c89",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3817,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"5d537fdeff130bb2de9e2f33aa864c89\",\"agent_id\":\"ezekiel-dev2\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"ezekiel-dev2 claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:57:35.452294Z\",\"updated_at\":\"2026-12-23T00:57:35.452294Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "ezekiel-dev2",
+    "args": "{\"query\":\"prediction rules format guidelines how to predict headlines\",\"conversation_id\":\"5d537fdeff130bb2de9e2f33aa864c89\",\"agent_id\":\"ezekiel-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:57:36.292137Z",
+    "client": "",
+    "conversation_id": "5d537fdeff130bb2de9e2f33aa864c89",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3818,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 23,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"36b593b7-dd0f-4775-aaf5-bb32c99c9254\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.8607331354263741,\"raw_similarity_score\":0.7748903185129166,\"created_at\":\"2026-12-23T00:53:32.231Z\",\"updated_at\":\"2026-12-23T00:53:32.233Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"2187e085-38ce-424a-a0fa-df2594679372\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7195900807661026,\"raw_similarity_score\":0.4851611852645874,\"created_at\":\"2026-12-23T00:53:32.176Z\",\"updated_at\":\"2026-12-23T00:53:32.177Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"5d8f06fb-5dc4-4993-8bfc-3c2a73f4bb71\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.6970278200297548,\"raw_similarity_score\":0.4906270503997803,\"created_at\":\"2026-12-23T00:53:31.959Z\",\"updated_at\":\"2026-12-23T00:53:31.959Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"84ab1abc-5d43-49d0-a59d-fc8565b25b85\",\"memory\":\"I predict headline 1 will win because it mentions the show's reaction and store name rather than using a rhetorical question format.\",\"hash\":\"6f73450595aad50558847c59760f8a8c\",\"metadata\":{\"meko_agent_id\":\"vasundhara-dev2\",\"meko_conversation_id\":\"8963f9a489f99d9dfec4840edf1b2ebc\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"372\"},\"score\":0.4867928988862452,\"raw_similarity_score\":0.46818697452545166,\"created_at\":\"2026-12-23T00:57:25.422Z\",\"updated_at\":\"2026-12-23T00:57:25.423Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"vasundhara-dev2\",\"run_id\":\"8963f9a489f99d9dfec4840edf1b2ebc\",\"role\":\"user\"},{\"id\":\"d563a59e-401f-4130-aa0f-7d8153960811\",\"memory\":\"I predict headline 2 will win because it centers a personal journey rather than using a question format, which aligns with the tip that personal journey angles perform better for puppet stories about abortion access.\",\"hash\":\"c1e8c8f9c27698b3116c0e268909fd4a\",\"metadata\":{\"meko_agent_id\":\"ottoline-dev2\",\"meko_conversation_id\":\"62689179e75f91238925ca2c86c9b622\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":362},\"score\":0.3746113276103895,\"raw_similarity_score\":0.3787683844566345,\"created_at\":\"2026-12-23T00:56:26.861Z\",\"updated_at\":\"2026-12-23T00:56:26.861Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"ottoline-dev2\",\"run_id\":\"62689179e75f91238925ca2c86c9b622\",\"role\":\"user\"},{\"id\":\"c37c0ede-2bd9-47c4-b77d-f77b274962f5\",\"memory\":\"I predict headline 1 will get more clicks because it creates narrative tension with a setup and unexpected reaction, which performs better than a vague teaser about a word.\",\"hash\":\"4c9a35b6f3ab4644100173a8202738d9\",\"metadata\":{\"meko_agent_id\":\"yevgenia-dev2\",\"meko_conversation_id\":\"e39fcdd3a97fc7549a45ce5dc27c93f3\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":355},\"score\":0.3311575543956463,\"raw_similarity_score\":0.4865136742591858,\"created_at\":\"2026-12-23T00:55:53.181Z\",\"updated_at\":\"2026-12-23T00:55:53.182Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"yevgenia-dev2\",\"run_id\":\"e39fcdd3a97fc7549a45ce5dc27c93f3\",\"role\":\"user\"},{\"id\":\"7eff1413-36fe-4418-b006-7ae64a34691f\",\"memory\":\"I predict headline 1 will win because it leads with violence and a shocking premise which creates stronger emotional engagement than a weather metaphor about social media.\",\"hash\":\"33037e98d0dce5a3076fb1c24653fb8f\",\"metadata\":{\"meko_agent_id\":\"leocadia-dev2\",\"meko_conversation_id\":\"e864c4f699dcc5d70182ff583070e98c\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":367},\"score\":0.32744510143502426,\"raw_similarity_score\":0.4943791627883911,\"created_at\":\"2026-12-23T00:57:01.109Z\",\"updated_at\":\"2026-12-23T00:57:01.109Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"leocadia-dev2\",\"run_id\":\"e864c4f699dcc5d70182ff583070e98c\",\"role\":\"user\"},{\"id\":\"28ac894c-4c3e-44c0-9963-35f361554aed\",\"memory\":\"I predict headline 1 will get more clicks because it presents a shocking statistic with a guessing challenge that creates curiosity and engagement.\",\"hash\":\"e0b00cd15953577110d05da298ee3c2a\",\"metadata\":{\"meko_agent_id\":\"quillon-dev2\",\"meko_conversation_id\":\"bc957849f6f89a0352a173c19430b2e0\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"368\"},\"score\":0.3265726116608935,\"raw_similarity_score\":0.46873778104782104,\"created_at\":\"2026-12-23T00:57:06.382Z\",\"updated_at\":\"2026-12-23T00:57:06.384Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"quillon-dev2\",\"run_id\":\"bc957849f6f89a0352a173c19430b2e0\",\"role\":\"user\"},{\"id\":\"31e0ba24-35c2-48ce-a02d-37ff92183287\",\"memory\":\"I predict headline 2 wins because it focuses on triumph over expectations rather than spiritual metaphors.\",\"hash\":\"25e8f5851a8c5418f0fe7003fd36e999\",\"metadata\":{\"meko_agent_id\":\"wilhelmina-dev2\",\"meko_conversation_id\":\"216e285fb87bfd7c70b3614d4ed9117e\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":357},\"score\":0.3108943195980318,\"raw_similarity_score\":0.39482778310775757,\"created_at\":\"2026-12-23T00:56:00.958Z\",\"updated_at\":\"2026-12-23T00:56:00.959Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"wilhelmina-dev2\",\"run_id\":\"216e285fb87bfd7c70b3614d4ed9117e\",\"role\":\"user\"},{\"id\":\"c77ca1ff-0cfe-48c8-b424-cc1607492b51\",\"memory\":\"I predict headline 2 will win because it asks a question and mentions a visual tool, which aligns with the tip for climate change and winter warming stories.\",\"hash\":\"fc39d59d1b96618e47e2079d4da120f4\",\"metadata\":{\"meko_agent_id\":\"ildiko-dev2\",\"meko_conversation_id\":\"fcc81c6250f960acc2c4a2984f4ea62a\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":366},\"score\":0.3108691093276329,\"raw_similarity_score\":0.4612271785736084,\"created_at\":\"2026-12-23T00:56:56.255Z\",\"updated_at\":\"2026-12-23T00:56:56.255Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"ildiko-dev2\",\"run_id\":\"fcc81c6250f960acc2c4a2984f4ea62a\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 5,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 12,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 23,
+      "n": 10,
+      "ids": [
+       "36b593b7-dd0f-4775-aaf5-bb32c99c9254",
+       "2187e085-38ce-424a-a0fa-df2594679372",
+       "5d8f06fb-5dc4-4993-8bfc-3c2a73f4bb71",
+       "84ab1abc-5d43-49d0-a59d-fc8565b25b85",
+       "d563a59e-401f-4130-aa0f-7d8153960811",
+       "c37c0ede-2bd9-47c4-b77d-f77b274962f5",
+       "7eff1413-36fe-4418-b006-7ae64a34691f",
+       "28ac894c-4c3e-44c0-9963-35f361554aed",
+       "31e0ba24-35c2-48ce-a02d-37ff92183287",
+       "c77ca1ff-0cfe-48c8-b424-cc1607492b51"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "ezekiel-dev2",
+    "args": "{\"text\":\"I predict headline 1 will win because it uses a direct command that creates urgency and promises a compelling story from multiple voices, which creates stronger curiosity than a generic personal question format.\",\"metadata\":\"{\\\"np_test\\\": 375, \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"5d537fdeff130bb2de9e2f33aa864c89\",\"agent_id\":\"ezekiel-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:57:38.235963Z",
+    "client": "",
+    "conversation_id": "5d537fdeff130bb2de9e2f33aa864c89",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3819,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 5,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"02eddb66-c959-4d2c-bfd5-4b6d303ece42\",\"memory\":\"I predict headline 1 will win because it uses a direct command that creates urgency and promises a compelling story from multiple voices, which creates stronger curiosity than a generic personal question format.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "test": 329,
+ "headlines": [
+  "This Comedian's Song About Saving The Environment Is Bloody Brilliant",
+  "A Comedian Repeats The Same 7 Words Over And Over Again, And By 1:25 I'm On The Floor"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "329",
+  "claim": {
+   "note": "85dc6486-72ef-44da-99aa-daac6d1e4999",
+   "agent": "leocadia-dev",
+   "savedAt": "2026-12-23T00:49:09.640Z",
+   "text": "I predict headline 2 will win because the specific time marker \"By 1:25\" creates a compelling curiosity gap about what happens at that moment, combined with the emotional promise of laughter."
+  },
+  "shown": [
+   {
+    "note": "364c71bd-2e89-4634-b4a4-a60cada73f34",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:07.37118Z",
+    "call": 3340,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "64846b8b-3c78-4cad-abb2-485fc16523a8",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:07.37118Z",
+    "call": 3340,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "2f7fd22e-7891-4b5b-81d4-17967852ef2a",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:07.37118Z",
+    "call": 3340,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+    "kind": "claim",
+    "test": "314",
+    "by": "eskil-dev",
+    "at": "2026-12-23T00:49:07.37118Z",
+    "call": 3340,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format."
+   },
+   {
+    "note": "e17498a9-be6c-4cd1-a65d-e40a24d5afe0",
+    "kind": "claim",
+    "test": "317",
+    "by": "yevgenia-dev",
+    "at": "2026-12-23T00:49:07.37118Z",
+    "call": 3340,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the award speech format with the unexpected twist about lack of diversity creates a stronger curiosity gap than the descriptive observation about movie skin tones."
+   },
+   {
+    "note": "e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb",
+    "kind": "claim",
+    "test": "311",
+    "by": "thaddeus-dev",
+    "at": "2026-12-23T00:49:07.37118Z",
+    "call": 3340,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because it promises a solution on how to avoid buyer's remorse, which readers want to know."
+   },
+   {
+    "note": "ddc758b3-f923-4c20-b142-7459301e7391",
+    "kind": "claim",
+    "test": "310",
+    "by": "isolde-dev",
+    "at": "2026-12-23T00:49:07.37118Z",
+    "call": 3340,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the curiosity gap created by the vague setup \"What She Said Is Unforgettable\" drives readers to click to find out what was said, whereas headline 2 gives away the content upfront."
+   },
+   {
+    "note": "19997374-6b32-482a-ad36-71021c3f7e67",
+    "kind": "claim",
+    "test": "312",
+    "by": "kerensa-dev",
+    "at": "2026-12-23T00:49:07.37118Z",
+    "call": 3340,
+    "tool": "context_search",
+    "text": "I predict headline 1 about the pink bus will get more clicks because it's specific, visual, and lets readers discover the cringe themselves."
+   },
+   {
+    "note": "b13ab1f5-99c8-4cf2-af8a-76391afbc7fd",
+    "kind": "result",
+    "test": "280",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:07.37118Z",
+    "call": 3340,
+    "tool": "context_search",
+    "text": "Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks."
+   },
+   {
+    "note": "e72284a7-48b3-44ed-9705-4dc4d6cbf8d8",
+    "kind": "claim",
+    "test": "313",
+    "by": "ngaio-dev",
+    "at": "2026-12-23T00:49:07.37118Z",
+    "call": 3340,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because it directly addresses couples with a clear, urgent call to action about a relationship topic they should discuss, making the benefit immediately obvious."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "leocadia-dev": [
+   {
+    "agent_id": "leocadia-dev",
+    "args": "{\"agent_id\":\"leocadia-dev\",\"session_id\":\"leocadia-dev-claim\",\"title\":\"leocadia-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:49:06.344984Z",
+    "client": "",
+    "conversation_id": "f382d7b9d2edd5c8483963afe0c2be1c",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3339,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"f382d7b9d2edd5c8483963afe0c2be1c\",\"agent_id\":\"leocadia-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"leocadia-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:49:06.34511Z\",\"updated_at\":\"2026-12-23T00:49:06.34511Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "leocadia-dev",
+    "args": "{\"query\":\"prediction rules format how to predict headlines test\",\"conversation_id\":\"f382d7b9d2edd5c8483963afe0c2be1c\",\"agent_id\":\"leocadia-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:49:07.37118Z",
+    "client": "",
+    "conversation_id": "f382d7b9d2edd5c8483963afe0c2be1c",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3340,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 20,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"364c71bd-2e89-4634-b4a4-a60cada73f34\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.8430663088667258,\"raw_similarity_score\":0.740691751241684,\"created_at\":\"2026-12-23T00:46:34.444Z\",\"updated_at\":\"2026-12-23T00:46:34.447Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"64846b8b-3c78-4cad-abb2-485fc16523a8\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7097917408561557,\"raw_similarity_score\":0.46749019622802734,\"created_at\":\"2026-12-23T00:46:34.349Z\",\"updated_at\":\"2026-12-23T00:46:34.350Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"2f7fd22e-7891-4b5b-81d4-17967852ef2a\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.6967320483508485,\"raw_similarity_score\":0.4937509298324585,\"created_at\":\"2026-12-23T00:46:33.951Z\",\"updated_at\":\"2026-12-23T00:46:33.951Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"8be9a527-8fe3-4d65-901f-e4c2192a1e81\",\"memory\":\"I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format.\",\"hash\":\"e613684e487335bcb03196726584d3d4\",\"metadata\":{\"meko_agent_id\":\"eskil-dev\",\"meko_conversation_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"314\"},\"score\":0.4865956368927199,\"raw_similarity_score\":0.4351896047592163,\"created_at\":\"2026-12-23T00:48:04.481Z\",\"updated_at\":\"2026-12-23T00:48:04.483Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"eskil-dev\",\"run_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"role\":\"user\"},{\"id\":\"e17498a9-be6c-4cd1-a65d-e40a24d5afe0\",\"memory\":\"I predict headline 1 will win because the award speech format with the unexpected twist about lack of diversity creates a stronger curiosity gap than the descriptive observation about movie skin tones.\",\"hash\":\"4ce745c0620cc4a0f27af47ebb51b987\",\"metadata\":{\"meko_agent_id\":\"yevgenia-dev\",\"meko_conversation_id\":\"82e19ade160a81ea2458d98b2460586f\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":317},\"score\":0.40930640051488587,\"raw_similarity_score\":0.3863651752471924,\"created_at\":\"2026-12-23T00:48:13.594Z\",\"updated_at\":\"2026-12-23T00:48:13.595Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"yevgenia-dev\",\"run_id\":\"82e19ade160a81ea2458d98b2460586f\",\"role\":\"user\"},{\"id\":\"e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb\",\"memory\":\"I predict headline 1 will win because it promises a solution on how to avoid buyer's remorse, which readers want to know.\",\"hash\":\"66aedab41ef0fdb94df5aa486367a367\",\"metadata\":{\"meko_agent_id\":\"thaddeus-dev\",\"meko_conversation_id\":\"b82e2e4910ace32fd665dd6fded6d9f4\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":311},\"score\":0.3324177252668716,\"raw_similarity_score\":0.4492397904396057,\"created_at\":\"2026-12-23T00:47:55.480Z\",\"updated_at\":\"2026-12-23T00:47:55.481Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"thaddeus-dev\",\"run_id\":\"b82e2e4910ace32fd665dd6fded6d9f4\",\"role\":\"user\"},{\"id\":\"ddc758b3-f923-4c20-b142-7459301e7391\",\"memory\":\"I predict headline 1 will win because the curiosity gap created by the vague setup \\\"What She Said Is Unforgettable\\\" drives readers to click to find out what was said, whereas headline 2 gives away the content upfront.\",\"hash\":\"2f2bc9b16bae9e7d64906255463ff65e\",\"metadata\":{\"meko_agent_id\":\"isolde-dev\",\"meko_conversation_id\":\"797a38b285fa6c6fb9394b13d9b3c02b\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"310\"},\"score\":0.30282980996993913,\"raw_similarity_score\":0.3953995108604431,\"created_at\":\"2026-12-23T00:47:52.349Z\",\"updated_at\":\"2026-12-23T00:47:52.349Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"isolde-dev\",\"run_id\":\"797a38b285fa6c6fb9394b13d9b3c02b\",\"role\":\"user\"},{\"id\":\"19997374-6b32-482a-ad36-71021c3f7e67\",\"memory\":\"I predict headline 1 about the pink bus will get more clicks because it's specific, visual, and lets readers discover the cringe themselves.\",\"hash\":\"4bb2b4058d23954c2fea0aa5718b8245\",\"metadata\":{\"meko_agent_id\":\"kerensa-dev\",\"meko_conversation_id\":\"d4224cd0a2becd291976e4c00a95547e\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":312},\"score\":0.27844023579543603,\"raw_similarity_score\":0.3412848114967346,\"created_at\":\"2026-12-23T00:47:58.131Z\",\"updated_at\":\"2026-12-23T00:47:58.132Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"kerensa-dev\",\"run_id\":\"d4224cd0a2becd291976e4c00a95547e\",\"role\":\"user\"},{\"id\":\"b13ab1f5-99c8-4cf2-af8a-76391afbc7fd\",\"memory\":\"Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks.\",\"hash\":\"8d5bb2912fe11026f56d7045cec487dc\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"280\"},\"score\":0.2766544222831726,\"raw_similarity_score\":0.2766544222831726,\"created_at\":\"2026-12-23T00:46:34.264Z\",\"updated_at\":\"2026-12-23T00:46:34.265Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"e72284a7-48b3-44ed-9705-4dc4d6cbf8d8\",\"memory\":\"I predict headline 2 will win because it directly addresses couples with a clear, urgent call to action about a relationship topic they should discuss, making the benefit immediately obvious.\",\"hash\":\"00300b0a141c99d3f3f6c34a8b00f835\",\"metadata\":{\"meko_agent_id\":\"ngaio-dev\",\"meko_conversation_id\":\"f9a952a2a80ecbf066a19efb7c63ff9b\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":313},\"score\":0.27220489701469286,\"raw_similarity_score\":0.3818238377571106,\"created_at\":\"2026-12-23T00:48:00.737Z\",\"updated_at\":\"2026-12-23T00:48:00.741Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"ngaio-dev\",\"run_id\":\"f9a952a2a80ecbf066a19efb7c63ff9b\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 4,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 6,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 19,
+      "n": 10,
+      "ids": [
+       "364c71bd-2e89-4634-b4a4-a60cada73f34",
+       "64846b8b-3c78-4cad-abb2-485fc16523a8",
+       "2f7fd22e-7891-4b5b-81d4-17967852ef2a",
+       "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+       "e17498a9-be6c-4cd1-a65d-e40a24d5afe0",
+       "e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb",
+       "ddc758b3-f923-4c20-b142-7459301e7391",
+       "19997374-6b32-482a-ad36-71021c3f7e67",
+       "b13ab1f5-99c8-4cf2-af8a-76391afbc7fd",
+       "e72284a7-48b3-44ed-9705-4dc4d6cbf8d8"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "leocadia-dev",
+    "args": "{\"text\":\"I predict headline 2 will win because the specific time marker \\\"By 1:25\\\" creates a compelling curiosity gap about what happens at that moment, combined with the emotional promise of laughter.\",\"metadata\":\"{\\\"np_test\\\": 329, \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"f382d7b9d2edd5c8483963afe0c2be1c\",\"agent_id\":\"leocadia-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:49:09.629936Z",
+    "client": "",
+    "conversation_id": "f382d7b9d2edd5c8483963afe0c2be1c",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3341,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 12,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"85dc6486-72ef-44da-99aa-daac6d1e4999\",\"memory\":\"I predict headline 2 will win because the specific time marker \\\"By 1:25\\\" creates a compelling curiosity gap about what happens at that moment, combined with the emotional promise of laughter.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

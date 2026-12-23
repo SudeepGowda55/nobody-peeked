@@ -1,0 +1,226 @@
+{
+ "test": 349,
+ "headlines": [
+  "Have A Look At What White People Try To Do With 'Development' — And Fail Miserably At",
+  "See How 'Development' Is Messing With Tribal People's Rights"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "349",
+  "claim": {
+   "note": "f1ce9c8b-21ff-4f9a-a0bb-88ed3c910c6d",
+   "agent": "zebulon-dev",
+   "savedAt": "2026-12-23T00:51:00.621Z",
+   "text": "I predict headline 1 \"Have A Look At What White People Try To Do With 'Development' — And Fail Miserably At\" will win because the specific framing of failure by a particular group creates a stronger curiosity gap and emotional stake than the more abstract rights-focused headline."
+  },
+  "shown": [
+   {
+    "note": "364c71bd-2e89-4634-b4a4-a60cada73f34",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:58.176039Z",
+    "call": 3409,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "64846b8b-3c78-4cad-abb2-485fc16523a8",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:58.176039Z",
+    "call": 3409,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "2f7fd22e-7891-4b5b-81d4-17967852ef2a",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:58.176039Z",
+    "call": 3409,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+    "kind": "claim",
+    "test": "314",
+    "by": "eskil-dev",
+    "at": "2026-12-23T00:50:58.176039Z",
+    "call": 3409,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format."
+   },
+   {
+    "note": "61b92820-ae3a-49d8-8601-203e82cbf164",
+    "kind": "claim",
+    "test": "339",
+    "by": "hrafn-dev",
+    "at": "2026-12-23T00:50:58.176039Z",
+    "call": 3409,
+    "tool": "context_search",
+    "text": "I predict headline 2 will win because the specific narrative with multiple voices (wife, rabbi, friend) creates more intrigue and emotional stakes than the abstract question format."
+   },
+   {
+    "note": "e17498a9-be6c-4cd1-a65d-e40a24d5afe0",
+    "kind": "claim",
+    "test": "317",
+    "by": "yevgenia-dev",
+    "at": "2026-12-23T00:50:58.176039Z",
+    "call": 3409,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the award speech format with the unexpected twist about lack of diversity creates a stronger curiosity gap than the descriptive observation about movie skin tones."
+   },
+   {
+    "note": "e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb",
+    "kind": "claim",
+    "test": "311",
+    "by": "thaddeus-dev",
+    "at": "2026-12-23T00:50:58.176039Z",
+    "call": 3409,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because it promises a solution on how to avoid buyer's remorse, which readers want to know."
+   },
+   {
+    "note": "ddc758b3-f923-4c20-b142-7459301e7391",
+    "kind": "claim",
+    "test": "310",
+    "by": "isolde-dev",
+    "at": "2026-12-23T00:50:58.176039Z",
+    "call": 3409,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the curiosity gap created by the vague setup \"What She Said Is Unforgettable\" drives readers to click to find out what was said, whereas headline 2 gives away the content upfront."
+   },
+   {
+    "note": "4829882a-7fe8-4ab2-806a-ef274046d83e",
+    "kind": "result",
+    "test": "367",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:58.176039Z",
+    "call": 3409,
+    "tool": "context_search",
+    "text": "The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close."
+   },
+   {
+    "note": "21a876e3-71ea-498b-a805-b55dad9cd91d",
+    "kind": "claim",
+    "test": "334",
+    "by": "vasundhara-dev",
+    "at": "2026-12-23T00:50:58.176039Z",
+    "call": 3409,
+    "tool": "context_search",
+    "text": "I predict headline 2 \"What She Thinks Really Happened To The Missing Nigerian School Girls\" will get more clicks because curiosity gaps consistently outperform poetic or metaphorical headlines."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "zebulon-dev": [
+   {
+    "agent_id": "zebulon-dev",
+    "args": "{\"agent_id\":\"zebulon-dev\",\"session_id\":\"zebulon-dev-claim\",\"title\":\"zebulon-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:57.346836Z",
+    "client": "",
+    "conversation_id": "326e706dcd169d32c2687ce58dde7028",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3408,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 1,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"326e706dcd169d32c2687ce58dde7028\",\"agent_id\":\"zebulon-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"zebulon-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:50:57.347431Z\",\"updated_at\":\"2026-12-23T00:50:57.347431Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "zebulon-dev",
+    "args": "{\"query\":\"prediction rules format how to predict headlines\",\"conversation_id\":\"326e706dcd169d32c2687ce58dde7028\",\"agent_id\":\"zebulon-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:58.176039Z",
+    "client": "",
+    "conversation_id": "326e706dcd169d32c2687ce58dde7028",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3409,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 43,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"364c71bd-2e89-4634-b4a4-a60cada73f34\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.8704743066764707,\"raw_similarity_score\":0.7948451787233353,\"created_at\":\"2026-12-23T00:46:34.444Z\",\"updated_at\":\"2026-12-23T00:46:34.447Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"64846b8b-3c78-4cad-abb2-485fc16523a8\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7167586387595378,\"raw_similarity_score\":0.48006874322891235,\"created_at\":\"2026-12-23T00:46:34.349Z\",\"updated_at\":\"2026-12-23T00:46:34.350Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"2f7fd22e-7891-4b5b-81d4-17967852ef2a\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7074234017711616,\"raw_similarity_score\":0.512603759765625,\"created_at\":\"2026-12-23T00:46:33.951Z\",\"updated_at\":\"2026-12-23T00:46:33.951Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"8be9a527-8fe3-4d65-901f-e4c2192a1e81\",\"memory\":\"I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format.\",\"hash\":\"e613684e487335bcb03196726584d3d4\",\"metadata\":{\"meko_agent_id\":\"eskil-dev\",\"meko_conversation_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"314\"},\"score\":0.4804181176973419,\"raw_similarity_score\":0.4485505223274231,\"created_at\":\"2026-12-23T00:48:04.481Z\",\"updated_at\":\"2026-12-23T00:48:04.483Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"eskil-dev\",\"run_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"role\":\"user\"},{\"id\":\"61b92820-ae3a-49d8-8601-203e82cbf164\",\"memory\":\"I predict headline 2 will win because the specific narrative with multiple voices (wife, rabbi, friend) creates more intrigue and emotional stakes than the abstract question format.\",\"hash\":\"8bdb3b4931ebc430d0d1cd418e3224c9\",\"metadata\":{\"meko_agent_id\":\"hrafn-dev\",\"meko_conversation_id\":\"4ee9c473b0d97694ad27a9a586626905\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":339},\"score\":0.42834889701466444,\"raw_similarity_score\":0.4087907075881958,\"created_at\":\"2026-12-23T00:50:05.205Z\",\"updated_at\":\"2026-12-23T00:50:05.205Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"hrafn-dev\",\"run_id\":\"4ee9c473b0d97694ad27a9a586626905\",\"role\":\"user\"},{\"id\":\"e17498a9-be6c-4cd1-a65d-e40a24d5afe0\",\"memory\":\"I predict headline 1 will win because the award speech format with the unexpected twist about lack of diversity creates a stronger curiosity gap than the descriptive observation about movie skin tones.\",\"hash\":\"4ce745c0620cc4a0f27af47ebb51b987\",\"metadata\":{\"meko_agent_id\":\"yevgenia-dev\",\"meko_conversation_id\":\"82e19ade160a81ea2458d98b2460586f\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":317},\"score\":0.4123633512162743,\"raw_similarity_score\":0.4148692488670349,\"created_at\":\"2026-12-23T00:48:13.594Z\",\"updated_at\":\"2026-12-23T00:48:13.595Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"yevgenia-dev\",\"run_id\":\"82e19ade160a81ea2458d98b2460586f\",\"role\":\"user\"},{\"id\":\"e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb\",\"memory\":\"I predict headline 1 will win because it promises a solution on how to avoid buyer's remorse, which readers want to know.\",\"hash\":\"66aedab41ef0fdb94df5aa486367a367\",\"metadata\":{\"meko_agent_id\":\"thaddeus-dev\",\"meko_conversation_id\":\"b82e2e4910ace32fd665dd6fded6d9f4\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":311},\"score\":0.3312087515742337,\"raw_similarity_score\":0.46443116664886475,\"created_at\":\"2026-12-23T00:47:55.480Z\",\"updated_at\":\"2026-12-23T00:47:55.481Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"thaddeus-dev\",\"run_id\":\"b82e2e4910ace32fd665dd6fded6d9f4\",\"role\":\"user\"},{\"id\":\"ddc758b3-f923-4c20-b142-7459301e7391\",\"memory\":\"I predict headline 1 will win because the curiosity gap created by the vague setup \\\"What She Said Is Unforgettable\\\" drives readers to click to find out what was said, whereas headline 2 gives away the content upfront.\",\"hash\":\"2f2bc9b16bae9e7d64906255463ff65e\",\"metadata\":{\"meko_agent_id\":\"isolde-dev\",\"meko_conversation_id\":\"797a38b285fa6c6fb9394b13d9b3c02b\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"310\"},\"score\":0.3192667737519887,\"raw_similarity_score\":0.44319218397140503,\"created_at\":\"2026-12-23T00:47:52.349Z\",\"updated_at\":\"2026-12-23T00:47:52.349Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"isolde-dev\",\"run_id\":\"797a38b285fa6c6fb9394b13d9b3c02b\",\"role\":\"user\"},{\"id\":\"4829882a-7fe8-4ab2-806a-ef274046d83e\",\"memory\":\"The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close.\",\"hash\":\"5749dfb6f013757887612a84c14e40ab\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"367\"},\"score\":0.3191722631454468,\"raw_similarity_score\":0.3191722631454468,\"created_at\":\"2026-12-23T00:46:34.590Z\",\"updated_at\":\"2026-12-23T00:46:34.594Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"21a876e3-71ea-498b-a805-b55dad9cd91d\",\"memory\":\"I predict headline 2 \\\"What She Thinks Really Happened To The Missing Nigerian School Girls\\\" will get more clicks because curiosity gaps consistently outperform poetic or metaphorical headlines.\",\"hash\":\"589ffb572bebee4e99dae6f4f73f4e2b\",\"metadata\":{\"meko_agent_id\":\"vasundhara-dev\",\"meko_conversation_id\":\"c464b0306fbf681c8d16395c05fb6a64\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"334\"},\"score\":0.3160989622170278,\"raw_similarity_score\":0.4061483144760132,\"created_at\":\"2026-12-23T00:49:45.866Z\",\"updated_at\":\"2026-12-23T00:49:45.867Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"vasundhara-dev\",\"run_id\":\"c464b0306fbf681c8d16395c05fb6a64\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 19,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 21,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 42,
+      "n": 10,
+      "ids": [
+       "364c71bd-2e89-4634-b4a4-a60cada73f34",
+       "64846b8b-3c78-4cad-abb2-485fc16523a8",
+       "2f7fd22e-7891-4b5b-81d4-17967852ef2a",
+       "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+       "61b92820-ae3a-49d8-8601-203e82cbf164",
+       "e17498a9-be6c-4cd1-a65d-e40a24d5afe0",
+       "e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb",
+       "ddc758b3-f923-4c20-b142-7459301e7391",
+       "4829882a-7fe8-4ab2-806a-ef274046d83e",
+       "21a876e3-71ea-498b-a805-b55dad9cd91d"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "zebulon-dev",
+    "args": "{\"text\":\"I predict headline 1 \\\"Have A Look At What White People Try To Do With 'Development' — And Fail Miserably At\\\" will win because the specific framing of failure by a particular group creates a stronger curiosity gap and emotional stake than the more abstract rights-focused headline.\",\"metadata\":\"{\\\"np_test\\\": 349, \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"326e706dcd169d32c2687ce58dde7028\",\"agent_id\":\"zebulon-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:51:00.591465Z",
+    "client": "",
+    "conversation_id": "326e706dcd169d32c2687ce58dde7028",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3410,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 36,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"f1ce9c8b-21ff-4f9a-a0bb-88ed3c910c6d\",\"memory\":\"I predict headline 1 \\\"Have A Look At What White People Try To Do With 'Development' — And Fail Miserably At\\\" will win because the specific framing of failure by a particular group creates a stronger curiosity gap and emotional stake than the more abstract rights-focused headline.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

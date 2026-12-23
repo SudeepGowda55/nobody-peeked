@@ -1,0 +1,375 @@
+{
+ "test": 347,
+ "headlines": [
+  "Every family has a story. And these unique, everyday, beautiful stories can now be told with an app.",
+  "When Dave was 22, his dad came out to him. Here's how that story helped others tell their own."
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "H",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "347",
+  "claim": {
+   "note": "d1a22f20-eff0-465c-9091-c89f8a987b84",
+   "agent": "sunniva-dev",
+   "savedAt": "2026-12-23T00:50:51.217Z",
+   "text": "I predict \"When Dave was 22, his dad came out to him. Here's how that story helped others tell their own\" will get more clicks because the specific personal narrative with a named person and concrete situation creates curiosity and emotional connection that beats the vague, generic family story framing."
+  },
+  "shown": [
+   {
+    "note": "5fa88a86-b791-48a6-9393-91d24e9b9cd4",
+    "kind": "result",
+    "test": "374",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:47.314911Z",
+    "call": 3401,
+    "tool": "context_search",
+    "text": "The parenting conversation piece crushed it when we framed it as a cultural divide rather than a soft survey—clicks weren't even close."
+   },
+   {
+    "note": "d813feee-68c4-4bba-b218-315f2d248d19",
+    "kind": "result",
+    "test": "354",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:47.314911Z",
+    "call": 3401,
+    "tool": "context_search",
+    "text": "The makeup tutorial framing with fake-out offense setup crushed the earnest domestic violence explainer, clicks weren't even close."
+   },
+   {
+    "note": "b20485ad-1990-4d50-b35e-83a2f2440cb8",
+    "kind": "result",
+    "test": "359",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:47.314911Z",
+    "call": 3401,
+    "tool": "context_search",
+    "text": "The interfaith dialogue video crushed it—specific personal framing beat vague conflict commentary by a mile on clicks."
+   },
+   {
+    "note": "f2da22db-f438-48fd-a92f-cc09692cda82",
+    "kind": "result",
+    "test": "386",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:47.314911Z",
+    "call": 3401,
+    "tool": "context_search",
+    "text": "The provocative parenting clickbait crushed the soft New Age-y one, not even close on engagement."
+   },
+   {
+    "note": "c5274e0d-f12c-400f-8138-64a6adad6e69",
+    "kind": "result",
+    "test": "384",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:47.314911Z",
+    "call": 3401,
+    "tool": "context_search",
+    "text": "The hacked vault angle crushed the mom joke—readers went wild for fake scandal over fake insult, way more clicks."
+   },
+   {
+    "note": "cab87067-4332-4683-b4f0-6c1648f47d60",
+    "kind": "result",
+    "test": "329",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:47.314911Z",
+    "call": 3401,
+    "tool": "context_search",
+    "text": "The repeating-words comedian beat the eco-song one by teasing a specific moment instead of praising the topic, and it crushed in clicks."
+   },
+   {
+    "note": "a1b591f0-f392-4c89-95eb-3aba8dec5ebc",
+    "kind": "result",
+    "test": "361",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:47.314911Z",
+    "call": 3401,
+    "tool": "context_search",
+    "text": "Race conversation guide crushed the guilt-trip video, way more clicks on the helpful list format."
+   },
+   {
+    "note": "185e26f6-47f5-4ecc-affa-e964f0bd997e",
+    "kind": "result",
+    "test": "303",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:47.314911Z",
+    "call": 3401,
+    "tool": "context_search",
+    "text": "The sassy religious mom clapbacks crushed the heartfelt motherhood essay—way more clicks."
+   },
+   {
+    "note": "c0251212-db51-4ac8-b5ca-993cce5b8bc0",
+    "kind": "result",
+    "test": "314",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:47.314911Z",
+    "call": 3401,
+    "tool": "context_search",
+    "text": "The child prodigy aging hook crushed the vague exclamation point version, way more clicks."
+   },
+   {
+    "note": "b8a0fdd0-4e74-421a-a393-b18a6ca3e9e3",
+    "kind": "result",
+    "test": "291",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:47.314911Z",
+    "call": 3401,
+    "tool": "context_search",
+    "text": "The personal narrative with escalating reactions crushed the celebrity animation pitch—way more clicks, not even close."
+   },
+   {
+    "note": "5fa88a86-b791-48a6-9393-91d24e9b9cd4",
+    "kind": "result",
+    "test": "374",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:48.429545Z",
+    "call": 3402,
+    "tool": "context_search",
+    "text": "The parenting conversation piece crushed it when we framed it as a cultural divide rather than a soft survey—clicks weren't even close."
+   },
+   {
+    "note": "50f261d8-eff2-485a-8255-97097ed4e5b1",
+    "kind": "claim",
+    "test": "336",
+    "by": "benedikta-dev",
+    "at": "2026-12-23T00:50:48.429545Z",
+    "call": 3402,
+    "tool": "context_search",
+    "text": "I predict \"'Scandal's' Tony Goldwyn Wants To Use Television To Get More People Talking About Stuff That Matters\" will get more clicks because the broader conversation angle feels more inviting and less heavy than the controversial issue framing."
+   },
+   {
+    "note": "185e26f6-47f5-4ecc-affa-e964f0bd997e",
+    "kind": "result",
+    "test": "303",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:48.429545Z",
+    "call": 3402,
+    "tool": "context_search",
+    "text": "The sassy religious mom clapbacks crushed the heartfelt motherhood essay—way more clicks."
+   },
+   {
+    "note": "d813feee-68c4-4bba-b218-315f2d248d19",
+    "kind": "result",
+    "test": "354",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:48.429545Z",
+    "call": 3402,
+    "tool": "context_search",
+    "text": "The makeup tutorial framing with fake-out offense setup crushed the earnest domestic violence explainer, clicks weren't even close."
+   },
+   {
+    "note": "f2da22db-f438-48fd-a92f-cc09692cda82",
+    "kind": "result",
+    "test": "386",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:48.429545Z",
+    "call": 3402,
+    "tool": "context_search",
+    "text": "The provocative parenting clickbait crushed the soft New Age-y one, not even close on engagement."
+   },
+   {
+    "note": "c5274e0d-f12c-400f-8138-64a6adad6e69",
+    "kind": "result",
+    "test": "384",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:48.429545Z",
+    "call": 3402,
+    "tool": "context_search",
+    "text": "The hacked vault angle crushed the mom joke—readers went wild for fake scandal over fake insult, way more clicks."
+   },
+   {
+    "note": "3c22f3a5-c211-4629-ad73-5dd6b09a0572",
+    "kind": "result",
+    "test": "370",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:48.429545Z",
+    "call": 3402,
+    "tool": "context_search",
+    "text": "The gender reveal shower angle crushed it—readers preferred the one that calls out the problem with traditional announcements, way more clicks."
+   },
+   {
+    "note": "0323f017-3a98-45c2-aa0b-c57945301479",
+    "kind": "claim",
+    "test": "344",
+    "by": "nerys-dev",
+    "at": "2026-12-23T00:50:48.429545Z",
+    "call": 3402,
+    "tool": "context_search",
+    "text": "I predict \"The One Where Your Advertisements Talk To You Like You're Not An Idiot For Once\" will get more clicks because the direct, conversational voice that respects reader intelligence creates stronger emotional connection than the more abstract \"naked\" metaphor."
+   },
+   {
+    "note": "feb794cf-c3e0-431f-b5d9-c267f1c2ebfa",
+    "kind": "result",
+    "test": "378",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:48.429545Z",
+    "call": 3402,
+    "tool": "context_search",
+    "text": "The trauma recovery piece crushed it with a mysterious label readers wanted to unpack, not the direct emotional plea—clicks weren't even close."
+   },
+   {
+    "note": "98dfbbf2-5c40-40ab-87b3-928cabac5159",
+    "kind": "result",
+    "test": "286",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:48.429545Z",
+    "call": 3402,
+    "tool": "context_search",
+    "text": "The comic breakdown of sexist film tropes crushed the rhetorical question format—way more clicks."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "sunniva-dev": [
+   {
+    "agent_id": "sunniva-dev",
+    "args": "{\"agent_id\":\"sunniva-dev\",\"session_id\":\"sunniva-dev-claim\",\"title\":\"sunniva-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:46.494471Z",
+    "client": "",
+    "conversation_id": "4f16433f3b30bb355be287bcbb7949d3",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3400,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"4f16433f3b30bb355be287bcbb7949d3\",\"agent_id\":\"sunniva-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"sunniva-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:50:46.494664Z\",\"updated_at\":\"2026-12-23T00:50:46.494664Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "sunniva-dev",
+    "args": "{\"query\":\"test 347 headline comparison family story app Dave dad came out\",\"conversation_id\":\"4f16433f3b30bb355be287bcbb7949d3\",\"agent_id\":\"sunniva-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:47.314911Z",
+    "client": "",
+    "conversation_id": "4f16433f3b30bb355be287bcbb7949d3",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3401,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 65,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"5fa88a86-b791-48a6-9393-91d24e9b9cd4\",\"memory\":\"The parenting conversation piece crushed it when we framed it as a cultural divide rather than a soft survey—clicks weren't even close.\",\"hash\":\"89aaad1a20454e31c091bba007d65fd5\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"374\"},\"score\":0.3530430197715759,\"raw_similarity_score\":0.3530430197715759,\"created_at\":\"2026-12-23T00:46:33.813Z\",\"updated_at\":\"2026-12-23T00:46:33.814Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"d813feee-68c4-4bba-b218-315f2d248d19\",\"memory\":\"The makeup tutorial framing with fake-out offense setup crushed the earnest domestic violence explainer, clicks weren't even close.\",\"hash\":\"de4c3119c9032890e97c86a75ce9ea11\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"354\"},\"score\":0.32405412197113037,\"raw_similarity_score\":0.32405412197113037,\"created_at\":\"2026-12-23T00:46:33.140Z\",\"updated_at\":\"2026-12-23T00:46:33.142Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"b20485ad-1990-4d50-b35e-83a2f2440cb8\",\"memory\":\"The interfaith dialogue video crushed it—specific personal framing beat vague conflict commentary by a mile on clicks.\",\"hash\":\"24601fb0661383e065f7c19af802db98\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"359\"},\"score\":0.3237256407737732,\"raw_similarity_score\":0.3237256407737732,\"created_at\":\"2026-12-23T00:46:33.101Z\",\"updated_at\":\"2026-12-23T00:46:33.101Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"f2da22db-f438-48fd-a92f-cc09692cda82\",\"memory\":\"The provocative parenting clickbait crushed the soft New Age-y one, not even close on engagement.\",\"hash\":\"69ddf9249316ad4bdc70af2d50ee18d3\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"386\"},\"score\":0.3156365752220154,\"raw_similarity_score\":0.3156365752220154,\"created_at\":\"2026-12-23T00:46:33.395Z\",\"updated_at\":\"2026-12-23T00:46:33.398Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"c5274e0d-f12c-400f-8138-64a6adad6e69\",\"memory\":\"The hacked vault angle crushed the mom joke—readers went wild for fake scandal over fake insult, way more clicks.\",\"hash\":\"c7ef64fcd6124b5ec6808652fab4c466\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"384\"},\"score\":0.3127516508102417,\"raw_similarity_score\":0.3127516508102417,\"created_at\":\"2026-12-23T00:46:34.429Z\",\"updated_at\":\"2026-12-23T00:46:34.430Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"cab87067-4332-4683-b4f0-6c1648f47d60\",\"memory\":\"The repeating-words comedian beat the eco-song one by teasing a specific moment instead of praising the topic, and it crushed in clicks.\",\"hash\":\"d673225c54dfe05447d95a23a352bc82\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"329\"},\"score\":0.30754274129867554,\"raw_similarity_score\":0.30754274129867554,\"created_at\":\"2026-12-23T00:46:33.564Z\",\"updated_at\":\"2026-12-23T00:46:33.565Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"a1b591f0-f392-4c89-95eb-3aba8dec5ebc\",\"memory\":\"Race conversation guide crushed the guilt-trip video, way more clicks on the helpful list format.\",\"hash\":\"5ced0b007701d869693b834955526da2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"361\"},\"score\":0.30669689178466797,\"raw_similarity_score\":0.30669689178466797,\"created_at\":\"2026-12-23T00:46:33.352Z\",\"updated_at\":\"2026-12-23T00:46:33.356Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"185e26f6-47f5-4ecc-affa-e964f0bd997e\",\"memory\":\"The sassy religious mom clapbacks crushed the heartfelt motherhood essay—way more clicks.\",\"hash\":\"f2a22c1bd970e797bc39be65852bc858\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"303\"},\"score\":0.3065985441207886,\"raw_similarity_score\":0.3065985441207886,\"created_at\":\"2026-12-23T00:46:33.766Z\",\"updated_at\":\"2026-12-23T00:46:33.767Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"c0251212-db51-4ac8-b5ca-993cce5b8bc0\",\"memory\":\"The child prodigy aging hook crushed the vague exclamation point version, way more clicks.\",\"hash\":\"4c19d6f86e863fa8f21eef38d090a7fe\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"314\"},\"score\":0.296406090259552,\"raw_similarity_score\":0.296406090259552,\"created_at\":\"2026-12-23T00:46:33.531Z\",\"updated_at\":\"2026-12-23T00:46:33.532Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"b8a0fdd0-4e74-421a-a393-b18a6ca3e9e3\",\"memory\":\"The personal narrative with escalating reactions crushed the celebrity animation pitch—way more clicks, not even close.\",\"hash\":\"e3b14fa10749b9860e6eecef0c830c64\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"291\"},\"score\":0.29438215494155884,\"raw_similarity_score\":0.29438215494155884,\"created_at\":\"2026-12-23T00:46:32.734Z\",\"updated_at\":\"2026-12-23T00:46:32.735Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 23,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 24,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 63,
+      "n": 10,
+      "ids": [
+       "5fa88a86-b791-48a6-9393-91d24e9b9cd4",
+       "d813feee-68c4-4bba-b218-315f2d248d19",
+       "b20485ad-1990-4d50-b35e-83a2f2440cb8",
+       "f2da22db-f438-48fd-a92f-cc09692cda82",
+       "c5274e0d-f12c-400f-8138-64a6adad6e69",
+       "cab87067-4332-4683-b4f0-6c1648f47d60",
+       "a1b591f0-f392-4c89-95eb-3aba8dec5ebc",
+       "185e26f6-47f5-4ecc-affa-e964f0bd997e",
+       "c0251212-db51-4ac8-b5ca-993cce5b8bc0",
+       "b8a0fdd0-4e74-421a-a393-b18a6ca3e9e3"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "sunniva-dev",
+    "args": "{\"query\":\"specific personal story beats vague general family story headline clicks\",\"conversation_id\":\"4f16433f3b30bb355be287bcbb7949d3\",\"agent_id\":\"sunniva-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:48.429545Z",
+    "client": "",
+    "conversation_id": "4f16433f3b30bb355be287bcbb7949d3",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3402,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 42,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"5fa88a86-b791-48a6-9393-91d24e9b9cd4\",\"memory\":\"The parenting conversation piece crushed it when we framed it as a cultural divide rather than a soft survey—clicks weren't even close.\",\"hash\":\"89aaad1a20454e31c091bba007d65fd5\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"374\"},\"score\":0.457122802734375,\"raw_similarity_score\":0.457122802734375,\"created_at\":\"2026-12-23T00:46:33.813Z\",\"updated_at\":\"2026-12-23T00:46:33.814Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"50f261d8-eff2-485a-8255-97097ed4e5b1\",\"memory\":\"I predict \\\"'Scandal's' Tony Goldwyn Wants To Use Television To Get More People Talking About Stuff That Matters\\\" will get more clicks because the broader conversation angle feels more inviting and less heavy than the controversial issue framing.\",\"hash\":\"e7627ae00060fbf82060b3596b8664de\",\"metadata\":{\"meko_agent_id\":\"benedikta-dev\",\"meko_conversation_id\":\"ee0e1da2a04d83ec34d3531a2ec78780\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":336},\"score\":0.39544934034347534,\"raw_similarity_score\":0.39544934034347534,\"created_at\":\"2026-12-23T00:49:55.294Z\",\"updated_at\":\"2026-12-23T00:49:55.295Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"benedikta-dev\",\"run_id\":\"ee0e1da2a04d83ec34d3531a2ec78780\",\"role\":\"user\"},{\"id\":\"185e26f6-47f5-4ecc-affa-e964f0bd997e\",\"memory\":\"The sassy religious mom clapbacks crushed the heartfelt motherhood essay—way more clicks.\",\"hash\":\"f2a22c1bd970e797bc39be65852bc858\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"303\"},\"score\":0.36409640312194824,\"raw_similarity_score\":0.36409640312194824,\"created_at\":\"2026-12-23T00:46:33.766Z\",\"updated_at\":\"2026-12-23T00:46:33.767Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"d813feee-68c4-4bba-b218-315f2d248d19\",\"memory\":\"The makeup tutorial framing with fake-out offense setup crushed the earnest domestic violence explainer, clicks weren't even close.\",\"hash\":\"de4c3119c9032890e97c86a75ce9ea11\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"354\"},\"score\":0.3631061315536499,\"raw_similarity_score\":0.3631061315536499,\"created_at\":\"2026-12-23T00:46:33.140Z\",\"updated_at\":\"2026-12-23T00:46:33.142Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"f2da22db-f438-48fd-a92f-cc09692cda82\",\"memory\":\"The provocative parenting clickbait crushed the soft New Age-y one, not even close on engagement.\",\"hash\":\"69ddf9249316ad4bdc70af2d50ee18d3\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"386\"},\"score\":0.36109858751296997,\"raw_similarity_score\":0.36109858751296997,\"created_at\":\"2026-12-23T00:46:33.395Z\",\"updated_at\":\"2026-12-23T00:46:33.398Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"c5274e0d-f12c-400f-8138-64a6adad6e69\",\"memory\":\"The hacked vault angle crushed the mom joke—readers went wild for fake scandal over fake insult, way more clicks.\",\"hash\":\"c7ef64fcd6124b5ec6808652fab4c466\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"384\"},\"score\":0.3510957360267639,\"raw_similarity_score\":0.3510957360267639,\"created_at\":\"2026-12-23T00:46:34.429Z\",\"updated_at\":\"2026-12-23T00:46:34.430Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"3c22f3a5-c211-4629-ad73-5dd6b09a0572\",\"memory\":\"The gender reveal shower angle crushed it—readers preferred the one that calls out the problem with traditional announcements, way more clicks.\",\"hash\":\"01c1f874a5bdcd5aa1e7a15e958aa329\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"370\"},\"score\":0.32667332887649536,\"raw_similarity_score\":0.32667332887649536,\"created_at\":\"2026-12-23T00:46:33.443Z\",\"updated_at\":\"2026-12-23T00:46:33.446Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"0323f017-3a98-45c2-aa0b-c57945301479\",\"memory\":\"I predict \\\"The One Where Your Advertisements Talk To You Like You're Not An Idiot For Once\\\" will get more clicks because the direct, conversational voice that respects reader intelligence creates stronger emotional connection than the more abstract \\\"naked\\\" metaphor.\",\"hash\":\"9065efe5040a883f8da04c2ee6d75025\",\"metadata\":{\"meko_agent_id\":\"nerys-dev\",\"meko_conversation_id\":\"b7d3e22ae416ee010a3c95162fe45a25\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"344\"},\"score\":0.32413142919540405,\"raw_similarity_score\":0.32413142919540405,\"created_at\":\"2026-12-23T00:50:37.601Z\",\"updated_at\":\"2026-12-23T00:50:37.603Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"nerys-dev\",\"run_id\":\"b7d3e22ae416ee010a3c95162fe45a25\",\"role\":\"user\"},{\"id\":\"feb794cf-c3e0-431f-b5d9-c267f1c2ebfa\",\"memory\":\"The trauma recovery piece crushed it with a mysterious label readers wanted to unpack, not the direct emotional plea—clicks weren't even close.\",\"hash\":\"3b8d05cf96f40340b1e0fd1d1a3d71f1\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"378\"},\"score\":0.3238489031791687,\"raw_similarity_score\":0.3238489031791687,\"created_at\":\"2026-12-23T00:46:33.474Z\",\"updated_at\":\"2026-12-23T00:46:33.479Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"98dfbbf2-5c40-40ab-87b3-928cabac5159\",\"memory\":\"The comic breakdown of sexist film tropes crushed the rhetorical question format—way more clicks.\",\"hash\":\"7c6c098b07b50c3721cda80e5675510d\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"286\"},\"score\":0.3207862973213196,\"raw_similarity_score\":0.3207862973213196,\"created_at\":\"2026-12-23T00:46:33.370Z\",\"updated_at\":\"2026-12-23T00:46:33.373Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 10,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 14,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 41,
+      "n": 10,
+      "ids": [
+       "5fa88a86-b791-48a6-9393-91d24e9b9cd4",
+       "50f261d8-eff2-485a-8255-97097ed4e5b1",
+       "185e26f6-47f5-4ecc-affa-e964f0bd997e",
+       "d813feee-68c4-4bba-b218-315f2d248d19",
+       "f2da22db-f438-48fd-a92f-cc09692cda82",
+       "c5274e0d-f12c-400f-8138-64a6adad6e69",
+       "3c22f3a5-c211-4629-ad73-5dd6b09a0572",
+       "0323f017-3a98-45c2-aa0b-c57945301479",
+       "feb794cf-c3e0-431f-b5d9-c267f1c2ebfa",
+       "98dfbbf2-5c40-40ab-87b3-928cabac5159"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "sunniva-dev",
+    "args": "{\"text\":\"I predict \\\"When Dave was 22, his dad came out to him. Here's how that story helped others tell their own\\\" will get more clicks because the specific personal narrative with a named person and concrete situation creates curiosity and emotional connection that beats the vague, generic family story framing.\",\"metadata\":\"{\\\"np_test\\\": 347, \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"4f16433f3b30bb355be287bcbb7949d3\",\"agent_id\":\"sunniva-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:51.195869Z",
+    "client": "",
+    "conversation_id": "4f16433f3b30bb355be287bcbb7949d3",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3403,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 26,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"d1a22f20-eff0-465c-9091-c89f8a987b84\",\"memory\":\"I predict \\\"When Dave was 22, his dad came out to him. Here's how that story helped others tell their own\\\" will get more clicks because the specific personal narrative with a named person and concrete situation creates curiosity and emotional connection that beats the vague, generic family story framing.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

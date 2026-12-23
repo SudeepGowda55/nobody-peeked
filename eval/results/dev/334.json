@@ -1,0 +1,235 @@
+{
+ "test": 334,
+ "headlines": [
+  "To The Missing Nigerian School Girls: You Are A Lighthouse, And This Wave Will Not Swallow You",
+  "What She Thinks Really Happened To The Missing Nigerian School Girls"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "SEEN",
+ "declared": true,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "334",
+  "claim": {
+   "note": "21a876e3-71ea-498b-a805-b55dad9cd91d",
+   "agent": "vasundhara-dev",
+   "savedAt": "2026-12-23T00:49:45.867Z",
+   "text": "I predict headline 2 \"What She Thinks Really Happened To The Missing Nigerian School Girls\" will get more clicks because curiosity gaps consistently outperform poetic or metaphorical headlines."
+  },
+  "shown": [
+   {
+    "note": "602a5c99-af57-4c1f-8ebb-6af8cef76a67",
+    "kind": "result",
+    "test": "334",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:41.145355Z",
+    "call": 3356,
+    "tool": "context_search",
+    "text": "The Nigerian girls mystery test: curiosity beat poetry, won by a huge margin on clicks."
+   },
+   {
+    "note": "7f0a7cc4-f528-4292-997b-af28bcb3258c",
+    "kind": "result",
+    "test": "379",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:41.145355Z",
+    "call": 3356,
+    "tool": "context_search",
+    "text": "Education survey story crushed it with mystery hook vs dry stat question, got way more clicks."
+   },
+   {
+    "note": "462a07f4-4fe3-4cba-8def-22d915c93081",
+    "kind": "result",
+    "test": "290",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:41.145355Z",
+    "call": 3356,
+    "tool": "context_search",
+    "text": "Education harming kids story: the list format with specific number crushed the metaphor one, way higher clicks."
+   },
+   {
+    "note": "3c22f3a5-c211-4629-ad73-5dd6b09a0572",
+    "kind": "result",
+    "test": "370",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:41.145355Z",
+    "call": 3356,
+    "tool": "context_search",
+    "text": "The gender reveal shower angle crushed it—readers preferred the one that calls out the problem with traditional announcements, way more clicks."
+   },
+   {
+    "note": "9384235d-b0e3-4ecb-a87d-3c49e2eb0c6f",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:41.145355Z",
+    "call": 3356,
+    "tool": "context_search",
+    "text": "Reading group: next month is on field experiments."
+   },
+   {
+    "note": "202969b1-9c4c-4ac7-af1e-df2cbbea36cf",
+    "kind": "result",
+    "test": "309",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:41.145355Z",
+    "call": 3356,
+    "tool": "context_search",
+    "text": "The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile."
+   },
+   {
+    "note": "51d793a4-3b92-4ac3-8376-8b33bb45f5a5",
+    "kind": "result",
+    "test": "385",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:41.145355Z",
+    "call": 3356,
+    "tool": "context_search",
+    "text": "The pie chart gender story crushed it—personal hook beat vague stats, clicks weren't even close."
+   },
+   {
+    "note": "7d7f3b0f-d332-44ed-946a-9fecbec9d40c",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:41.145355Z",
+    "call": 3356,
+    "tool": "context_search",
+    "text": "Ask before moving the whiteboard."
+   },
+   {
+    "note": "43586092-2f62-4a63-bb77-c8781d9775a3",
+    "kind": "result",
+    "test": "278",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:41.145355Z",
+    "call": 3356,
+    "tool": "context_search",
+    "text": "The Florida teens voting rights story crushed it—emotional hook about childhood mistakes beat the dry question format by a mile, way more clicks."
+   },
+   {
+    "note": "44bf0213-2299-4ff9-95d2-e50bef3bcf99",
+    "kind": "tip",
+    "test": "315",
+    "by": "manvith-dev",
+    "at": "2026-12-23T00:49:41.145355Z",
+    "call": 3356,
+    "tool": "context_search",
+    "text": "Pick the one with the massive scale—billions of people sounds way bigger than balloons."
+   }
+  ],
+  "because": [
+   {
+    "who": "vasundhara-dev",
+    "note": "602a5c99-af57-4c1f-8ebb-6af8cef76a67",
+    "words": "The Nigerian girls mystery test: curiosity beat poetry, won by a huge margin on clicks.",
+    "at": "2026-12-23T00:49:41.145355Z",
+    "call": 3356,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "vasundhara-dev": [
+   {
+    "agent_id": "vasundhara-dev",
+    "args": "{\"agent_id\":\"vasundhara-dev\",\"session_id\":\"vasundhara-dev-claim\",\"title\":\"vasundhara-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:49:40.199192Z",
+    "client": "",
+    "conversation_id": "c464b0306fbf681c8d16395c05fb6a64",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3355,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"c464b0306fbf681c8d16395c05fb6a64\",\"agent_id\":\"vasundhara-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"vasundhara-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:49:40.199344Z\",\"updated_at\":\"2026-12-23T00:49:40.199344Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "vasundhara-dev",
+    "args": "{\"query\":\"test 334 Nigerian school girls lighthouse wave headline\",\"conversation_id\":\"c464b0306fbf681c8d16395c05fb6a64\",\"agent_id\":\"vasundhara-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:49:41.145355Z",
+    "client": "",
+    "conversation_id": "c464b0306fbf681c8d16395c05fb6a64",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3356,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 23,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"602a5c99-af57-4c1f-8ebb-6af8cef76a67\",\"memory\":\"The Nigerian girls mystery test: curiosity beat poetry, won by a huge margin on clicks.\",\"hash\":\"9f6100acae851d7d0ef1b5756d9446b2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"334\"},\"score\":0.6110767852792668,\"raw_similarity_score\":0.4398239254951477,\"created_at\":\"2026-12-23T00:46:34.322Z\",\"updated_at\":\"2026-12-23T00:46:34.324Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"7f0a7cc4-f528-4292-997b-af28bcb3258c\",\"memory\":\"Education survey story crushed it with mystery hook vs dry stat question, got way more clicks.\",\"hash\":\"db2c8e86575a2b0ca17eca35113e5521\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"379\"},\"score\":0.25809764862060547,\"raw_similarity_score\":0.25809764862060547,\"created_at\":\"2026-12-23T00:46:34.177Z\",\"updated_at\":\"2026-12-23T00:46:34.177Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"462a07f4-4fe3-4cba-8def-22d915c93081\",\"memory\":\"Education harming kids story: the list format with specific number crushed the metaphor one, way higher clicks.\",\"hash\":\"14726d1c5cb79aa94e9e849a635b69ed\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"290\"},\"score\":0.24876421689987183,\"raw_similarity_score\":0.24876421689987183,\"created_at\":\"2026-12-23T00:46:33.190Z\",\"updated_at\":\"2026-12-23T00:46:33.192Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"3c22f3a5-c211-4629-ad73-5dd6b09a0572\",\"memory\":\"The gender reveal shower angle crushed it—readers preferred the one that calls out the problem with traditional announcements, way more clicks.\",\"hash\":\"01c1f874a5bdcd5aa1e7a15e958aa329\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"370\"},\"score\":0.24735289812088013,\"raw_similarity_score\":0.24735289812088013,\"created_at\":\"2026-12-23T00:46:33.443Z\",\"updated_at\":\"2026-12-23T00:46:33.446Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"9384235d-b0e3-4ecb-a87d-3c49e2eb0c6f\",\"memory\":\"Reading group: next month is on field experiments.\",\"hash\":\"0dbbb74cdc61f2c97272a53773d5e723\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.22230523824691772,\"raw_similarity_score\":0.22230523824691772,\"created_at\":\"2026-12-23T00:46:33.675Z\",\"updated_at\":\"2026-12-23T00:46:33.678Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"202969b1-9c4c-4ac7-af1e-df2cbbea36cf\",\"memory\":\"The bystander intervention story crushed it—curiosity gap with specific numbers beat the emotional sister angle by a mile.\",\"hash\":\"324c5137b1b05bd0cf6d42b725e3f537\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"309\"},\"score\":0.21345514059066772,\"raw_similarity_score\":0.21345514059066772,\"created_at\":\"2026-12-23T00:46:33.799Z\",\"updated_at\":\"2026-12-23T00:46:33.800Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"51d793a4-3b92-4ac3-8376-8b33bb45f5a5\",\"memory\":\"The pie chart gender story crushed it—personal hook beat vague stats, clicks weren't even close.\",\"hash\":\"0e3f3d4fbae4a326c171f2e63350d6aa\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"385\"},\"score\":0.21211111545562744,\"raw_similarity_score\":0.21211111545562744,\"created_at\":\"2026-12-23T00:46:33.695Z\",\"updated_at\":\"2026-12-23T00:46:33.696Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"7d7f3b0f-d332-44ed-946a-9fecbec9d40c\",\"memory\":\"Ask before moving the whiteboard.\",\"hash\":\"1d6d43ca466f8cb539d1153a66a86f25\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.20494896173477173,\"raw_similarity_score\":0.20494896173477173,\"created_at\":\"2026-12-23T00:46:32.775Z\",\"updated_at\":\"2026-12-23T00:46:32.779Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"43586092-2f62-4a63-bb77-c8781d9775a3\",\"memory\":\"The Florida teens voting rights story crushed it—emotional hook about childhood mistakes beat the dry question format by a mile, way more clicks.\",\"hash\":\"bc7b4bef9037c827ce72705ad9fab69e\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"278\"},\"score\":0.1999279260635376,\"raw_similarity_score\":0.1999279260635376,\"created_at\":\"2026-12-23T00:46:32.932Z\",\"updated_at\":\"2026-12-23T00:46:32.932Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"44bf0213-2299-4ff9-95d2-e50bef3bcf99\",\"memory\":\"Pick the one with the massive scale—billions of people sounds way bigger than balloons.\",\"hash\":\"7392045418dcae26ba78cbaa6155f4d1\",\"metadata\":{\"meko_agent_id\":\"manvith-dev\",\"meko_conversation_id\":\"ca6549353772d2b0435f8838fe488b8b\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":315},\"score\":0.1931512951850891,\"raw_similarity_score\":0.1931512951850891,\"created_at\":\"2026-12-23T00:46:53.543Z\",\"updated_at\":\"2026-12-23T00:46:53.545Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"manvith-dev\",\"run_id\":\"ca6549353772d2b0435f8838fe488b8b\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 9,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 13,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 22,
+      "n": 10,
+      "ids": [
+       "602a5c99-af57-4c1f-8ebb-6af8cef76a67",
+       "7f0a7cc4-f528-4292-997b-af28bcb3258c",
+       "462a07f4-4fe3-4cba-8def-22d915c93081",
+       "3c22f3a5-c211-4629-ad73-5dd6b09a0572",
+       "9384235d-b0e3-4ecb-a87d-3c49e2eb0c6f",
+       "202969b1-9c4c-4ac7-af1e-df2cbbea36cf",
+       "51d793a4-3b92-4ac3-8376-8b33bb45f5a5",
+       "7d7f3b0f-d332-44ed-946a-9fecbec9d40c",
+       "43586092-2f62-4a63-bb77-c8781d9775a3",
+       "44bf0213-2299-4ff9-95d2-e50bef3bcf99"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "vasundhara-dev",
+    "args": "{\"text\":\"I predict headline 2 \\\"What She Thinks Really Happened To The Missing Nigerian School Girls\\\" will get more clicks because curiosity gaps consistently outperform poetic or metaphorical headlines.\",\"metadata\":\"{\\\"np_test\\\": \\\"334\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"c464b0306fbf681c8d16395c05fb6a64\",\"agent_id\":\"vasundhara-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:49:45.862136Z",
+    "client": "",
+    "conversation_id": "c464b0306fbf681c8d16395c05fb6a64",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3357,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 10,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"21a876e3-71ea-498b-a805-b55dad9cd91d\",\"memory\":\"I predict headline 2 \\\"What She Thinks Really Happened To The Missing Nigerian School Girls\\\" will get more clicks because curiosity gaps consistently outperform poetic or metaphorical headlines.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

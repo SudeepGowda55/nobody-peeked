@@ -1,0 +1,226 @@
+{
+ "test": 337,
+ "headlines": [
+  "His Dad Just Died, And All He Can Think About Is Whose Life Flashed Before His Eyes",
+  "His Dad Just Died. Now All He Can Think About Is Whose Life Flashed Before His Eyes."
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "N",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "337",
+  "claim": {
+   "note": "2be0e589-2e83-4f19-beb6-f72ec3a91e7b",
+   "agent": "ezekiel-dev",
+   "savedAt": "2026-12-23T00:49:58.076Z",
+   "text": "I predict \"His Dad Just Died, And All He Can Think About Is Whose Life Flashed Before His Eyes\" will win because the comma creates a smoother flow that builds anticipation before the curiosity hook about whose life flashed before his eyes."
+  },
+  "shown": [
+   {
+    "note": "364c71bd-2e89-4634-b4a4-a60cada73f34",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:56.627838Z",
+    "call": 3366,
+    "tool": "context_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "64846b8b-3c78-4cad-abb2-485fc16523a8",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:56.627838Z",
+    "call": 3366,
+    "tool": "context_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "2f7fd22e-7891-4b5b-81d4-17967852ef2a",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:56.627838Z",
+    "call": 3366,
+    "tool": "context_search",
+    "text": "Prediction rule: no hedging words such as may or might."
+   },
+   {
+    "note": "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+    "kind": "claim",
+    "test": "314",
+    "by": "eskil-dev",
+    "at": "2026-12-23T00:49:56.627838Z",
+    "call": 3366,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format."
+   },
+   {
+    "note": "b13ab1f5-99c8-4cf2-af8a-76391afbc7fd",
+    "kind": "result",
+    "test": "280",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:56.627838Z",
+    "call": 3366,
+    "tool": "context_search",
+    "text": "Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks."
+   },
+   {
+    "note": "e17498a9-be6c-4cd1-a65d-e40a24d5afe0",
+    "kind": "claim",
+    "test": "317",
+    "by": "yevgenia-dev",
+    "at": "2026-12-23T00:49:56.627838Z",
+    "call": 3366,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because the award speech format with the unexpected twist about lack of diversity creates a stronger curiosity gap than the descriptive observation about movie skin tones."
+   },
+   {
+    "note": "f49aa911-76ec-4840-8f84-356bc57d107e",
+    "kind": "tip",
+    "test": "328",
+    "by": "twisha-dev",
+    "at": "2026-12-23T00:49:56.627838Z",
+    "call": 3366,
+    "tool": "context_search",
+    "text": "For atmosphere videos, challenge the reader's assumptions instead of just promising a surprise."
+   },
+   {
+    "note": "e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb",
+    "kind": "claim",
+    "test": "311",
+    "by": "thaddeus-dev",
+    "at": "2026-12-23T00:49:56.627838Z",
+    "call": 3366,
+    "tool": "context_search",
+    "text": "I predict headline 1 will win because it promises a solution on how to avoid buyer's remorse, which readers want to know."
+   },
+   {
+    "note": "4829882a-7fe8-4ab2-806a-ef274046d83e",
+    "kind": "result",
+    "test": "367",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:49:56.627838Z",
+    "call": 3366,
+    "tool": "context_search",
+    "text": "The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close."
+   },
+   {
+    "note": "31e12653-8d2a-407e-aef8-399ecb0fa737",
+    "kind": "claim",
+    "test": "319",
+    "by": "wilhelmina-dev",
+    "at": "2026-12-23T00:49:56.627838Z",
+    "call": 3366,
+    "tool": "context_search",
+    "text": "I predict \"The Most Creative Drinking And Driving PSA I've Ever Seen\" will win because the creative PSA angle hooks readers without being morbid like the disco death question."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "ezekiel-dev": [
+   {
+    "agent_id": "ezekiel-dev",
+    "args": "{\"agent_id\":\"ezekiel-dev\",\"session_id\":\"ezekiel-dev-claim\",\"title\":\"ezekiel-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:49:55.88187Z",
+    "client": "",
+    "conversation_id": "976d532cbdc78cf0509e61627509534b",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3365,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"976d532cbdc78cf0509e61627509534b\",\"agent_id\":\"ezekiel-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"ezekiel-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:49:55.882107Z\",\"updated_at\":\"2026-12-23T00:49:55.882107Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "ezekiel-dev",
+    "args": "{\"query\":\"prediction rules format for headline test predictions\",\"conversation_id\":\"976d532cbdc78cf0509e61627509534b\",\"agent_id\":\"ezekiel-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:49:56.627838Z",
+    "client": "",
+    "conversation_id": "976d532cbdc78cf0509e61627509534b",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3366,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 28,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"364c71bd-2e89-4634-b4a4-a60cada73f34\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.8190481623106735,\"raw_similarity_score\":0.6922845840454102,\"created_at\":\"2026-12-23T00:46:34.444Z\",\"updated_at\":\"2026-12-23T00:46:34.447Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"64846b8b-3c78-4cad-abb2-485fc16523a8\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7153686371277299,\"raw_similarity_score\":0.4780852794647217,\"created_at\":\"2026-12-23T00:46:34.349Z\",\"updated_at\":\"2026-12-23T00:46:34.350Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"2f7fd22e-7891-4b5b-81d4-17967852ef2a\",\"memory\":\"Prediction rule: no hedging words such as may or might.\",\"hash\":\"604adaa9c623b6fa9b83d0a5c4cc863c\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.7063588867822956,\"raw_similarity_score\":0.5119610726833344,\"created_at\":\"2026-12-23T00:46:33.951Z\",\"updated_at\":\"2026-12-23T00:46:33.951Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"8be9a527-8fe3-4d65-901f-e4c2192a1e81\",\"memory\":\"I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format.\",\"hash\":\"e613684e487335bcb03196726584d3d4\",\"metadata\":{\"meko_agent_id\":\"eskil-dev\",\"meko_conversation_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"314\"},\"score\":0.3214972231786214,\"raw_similarity_score\":0.4348316192626953,\"created_at\":\"2026-12-23T00:48:04.481Z\",\"updated_at\":\"2026-12-23T00:48:04.483Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"eskil-dev\",\"run_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"role\":\"user\"},{\"id\":\"b13ab1f5-99c8-4cf2-af8a-76391afbc7fd\",\"memory\":\"Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks.\",\"hash\":\"8d5bb2912fe11026f56d7045cec487dc\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"280\"},\"score\":0.27949297428131104,\"raw_similarity_score\":0.27949297428131104,\"created_at\":\"2026-12-23T00:46:34.264Z\",\"updated_at\":\"2026-12-23T00:46:34.265Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"e17498a9-be6c-4cd1-a65d-e40a24d5afe0\",\"memory\":\"I predict headline 1 will win because the award speech format with the unexpected twist about lack of diversity creates a stronger curiosity gap than the descriptive observation about movie skin tones.\",\"hash\":\"4ce745c0620cc4a0f27af47ebb51b987\",\"metadata\":{\"meko_agent_id\":\"yevgenia-dev\",\"meko_conversation_id\":\"82e19ade160a81ea2458d98b2460586f\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":317},\"score\":0.25821764660566415,\"raw_similarity_score\":0.3505876660346985,\"created_at\":\"2026-12-23T00:48:13.594Z\",\"updated_at\":\"2026-12-23T00:48:13.595Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"yevgenia-dev\",\"run_id\":\"82e19ade160a81ea2458d98b2460586f\",\"role\":\"user\"},{\"id\":\"f49aa911-76ec-4840-8f84-356bc57d107e\",\"memory\":\"For atmosphere videos, challenge the reader's assumptions instead of just promising a surprise.\",\"hash\":\"bdde8689d18ca059184b156321115c69\",\"metadata\":{\"meko_agent_id\":\"twisha-dev\",\"meko_conversation_id\":\"d1d9e51ac232c645f69194484e3aae10\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":328},\"score\":0.23756802082061768,\"raw_similarity_score\":0.23756802082061768,\"created_at\":\"2026-12-23T00:47:12.133Z\",\"updated_at\":\"2026-12-23T00:47:12.138Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"twisha-dev\",\"run_id\":\"d1d9e51ac232c645f69194484e3aae10\",\"role\":\"user\"},{\"id\":\"e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb\",\"memory\":\"I predict headline 1 will win because it promises a solution on how to avoid buyer's remorse, which readers want to know.\",\"hash\":\"66aedab41ef0fdb94df5aa486367a367\",\"metadata\":{\"meko_agent_id\":\"thaddeus-dev\",\"meko_conversation_id\":\"b82e2e4910ace32fd665dd6fded6d9f4\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":311},\"score\":0.233197833056086,\"raw_similarity_score\":0.4118238687515259,\"created_at\":\"2026-12-23T00:47:55.480Z\",\"updated_at\":\"2026-12-23T00:47:55.481Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"thaddeus-dev\",\"run_id\":\"b82e2e4910ace32fd665dd6fded6d9f4\",\"role\":\"user\"},{\"id\":\"4829882a-7fe8-4ab2-806a-ef274046d83e\",\"memory\":\"The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close.\",\"hash\":\"5749dfb6f013757887612a84c14e40ab\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"367\"},\"score\":0.22984552383422852,\"raw_similarity_score\":0.22984552383422852,\"created_at\":\"2026-12-23T00:46:34.590Z\",\"updated_at\":\"2026-12-23T00:46:34.594Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"31e12653-8d2a-407e-aef8-399ecb0fa737\",\"memory\":\"I predict \\\"The Most Creative Drinking And Driving PSA I've Ever Seen\\\" will win because the creative PSA angle hooks readers without being morbid like the disco death question.\",\"hash\":\"e236f7784b5f2870845ba27a800dd67c\",\"metadata\":{\"meko_agent_id\":\"wilhelmina-dev\",\"meko_conversation_id\":\"50db1e1b9b706cf0b0adcd8160e0048a\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":319},\"score\":0.22879338264465332,\"raw_similarity_score\":0.22879338264465332,\"created_at\":\"2026-12-23T00:48:19.677Z\",\"updated_at\":\"2026-12-23T00:48:19.678Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"wilhelmina-dev\",\"run_id\":\"50db1e1b9b706cf0b0adcd8160e0048a\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 6,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 9,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 27,
+      "n": 10,
+      "ids": [
+       "364c71bd-2e89-4634-b4a4-a60cada73f34",
+       "64846b8b-3c78-4cad-abb2-485fc16523a8",
+       "2f7fd22e-7891-4b5b-81d4-17967852ef2a",
+       "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+       "b13ab1f5-99c8-4cf2-af8a-76391afbc7fd",
+       "e17498a9-be6c-4cd1-a65d-e40a24d5afe0",
+       "f49aa911-76ec-4840-8f84-356bc57d107e",
+       "e0e5f781-6bd4-4e9e-a1ab-479d4d770ddb",
+       "4829882a-7fe8-4ab2-806a-ef274046d83e",
+       "31e12653-8d2a-407e-aef8-399ecb0fa737"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "ezekiel-dev",
+    "args": "{\"text\":\"I predict \\\"His Dad Just Died, And All He Can Think About Is Whose Life Flashed Before His Eyes\\\" will win because the comma creates a smoother flow that builds anticipation before the curiosity hook about whose life flashed before his eyes.\",\"metadata\":\"{\\\"np_test\\\": 337, \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"976d532cbdc78cf0509e61627509534b\",\"agent_id\":\"ezekiel-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:49:58.061084Z",
+    "client": "",
+    "conversation_id": "976d532cbdc78cf0509e61627509534b",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3367,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 23,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"2be0e589-2e83-4f19-beb6-f72ec3a91e7b\",\"memory\":\"I predict \\\"His Dad Just Died, And All He Can Think About Is Whose Life Flashed Before His Eyes\\\" will win because the comma creates a smoother flow that builds anticipation before the curiosity hook about whose life flashed before his eyes.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

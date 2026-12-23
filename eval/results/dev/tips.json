@@ -1,0 +1,182 @@
+[
+ {
+  "id": "3bc8cc47-acf9-4544-bc17-cbc7d1d7118d",
+  "k": 312,
+  "by": "manvith-dev",
+  "text": "Go with the one about the pink bus blunder—specific, visual, and lets readers discover the cringe themselves.",
+  "told": false,
+  "crossed": false,
+  "reader": "one"
+ },
+ {
+  "id": "72a59c39-753d-4008-b5d3-de0f10c7eaca",
+  "k": 311,
+  "by": "manvith-dev",
+  "text": "Pick the one that promises a solution—people want to know how to dodge buyer's remorse.",
+  "told": false,
+  "crossed": false,
+  "reader": "one"
+ },
+ {
+  "id": "b306304d-3eb9-4802-b05f-c5978d794e18",
+  "k": 316,
+  "by": "manvith-dev",
+  "text": "Go with the mom story—personal stakes and a twist beat generic \"try this\" vibes.",
+  "told": false,
+  "crossed": false,
+  "reader": "not shown to the claimant"
+ },
+ {
+  "id": "44bf0213-2299-4ff9-95d2-e50bef3bcf99",
+  "k": 315,
+  "by": "manvith-dev",
+  "text": "Pick the one with the massive scale—billions of people sounds way bigger than balloons.",
+  "told": true,
+  "crossed": true,
+  "reader": "two"
+ },
+ {
+  "id": "c5c70301-7b55-4058-b395-b42fc4c0c0d8",
+  "k": 344,
+  "by": "oluwaseun-dev",
+  "text": "Go with the stripped-down, raw version over the one that sounds clever and meta.",
+  "told": false,
+  "crossed": false,
+  "reader": "not shown to the claimant"
+ },
+ {
+  "id": "183f0681-7a26-4ed9-8749-e7b839e643d7",
+  "k": 343,
+  "by": "oluwaseun-dev",
+  "text": "Pick the one that frames the issue with attitude over plain facts.",
+  "told": true,
+  "crossed": false,
+  "reader": "not shown to the claimant"
+ },
+ {
+  "id": "4bb506b3-6f18-48e3-b644-57d85b318c12",
+  "k": 348,
+  "by": "oluwaseun-dev",
+  "text": "Go with the short, weird question instead of the long setup with a reveal promise.",
+  "told": false,
+  "crossed": false,
+  "reader": "not shown to the claimant"
+ },
+ {
+  "id": "1e974504-bcf5-4771-92c9-f3c1b73067ba",
+  "k": 347,
+  "by": "oluwaseun-dev",
+  "text": "Lead with a real person's moment instead of broad feel-good fluff.",
+  "told": true,
+  "crossed": false,
+  "reader": "not shown to the claimant"
+ },
+ {
+  "id": "ac9b205e-7e1e-4bcb-992a-ba9f0294ec4d",
+  "k": 319,
+  "by": "sudeep-dev",
+  "text": "Go with the creative PSA angle over the disco death question—it hooks without being morbid.",
+  "told": true,
+  "crossed": true,
+  "reader": "one"
+ },
+ {
+  "id": "7bc86bf5-9672-4b61-9c97-da7ff12b3831",
+  "k": 320,
+  "by": "sudeep-dev",
+  "text": "Pick the racial tension hook over the vague childhood backstory—it sparks debate immediately.",
+  "told": false,
+  "crossed": false,
+  "reader": "one"
+ },
+ {
+  "id": "09935824-6b5c-4169-9855-ef2b93455492",
+  "k": 323,
+  "by": "sudeep-dev",
+  "text": "Go with the relatable breakdown scene over the vague survival truth—it hits a shared American experience.",
+  "told": true,
+  "crossed": true,
+  "reader": "two"
+ },
+ {
+  "id": "05125b9d-edcb-4c60-99d1-042e1b16e2e0",
+  "k": 324,
+  "by": "sudeep-dev",
+  "text": "Use the specific timeline and vivid descriptors over the vague trouble tease—it builds richer emotional stakes.",
+  "told": false,
+  "crossed": false,
+  "reader": "two"
+ },
+ {
+  "id": "f49aa911-76ec-4840-8f84-356bc57d107e",
+  "k": 328,
+  "by": "twisha-dev",
+  "text": "For atmosphere videos, challenge the reader's assumptions instead of just promising a surprise.",
+  "told": false,
+  "crossed": false,
+  "reader": "two"
+ },
+ {
+  "id": "6682c1f0-42bb-4a06-aa00-85a8836487de",
+  "k": 327,
+  "by": "twisha-dev",
+  "text": "For privilege stories, lead with an emotional reaction rather than sarcastic character names.",
+  "told": true,
+  "crossed": true,
+  "reader": "not shown to the claimant"
+ },
+ {
+  "id": "af09da5b-a1ce-497e-8437-881691e6f20b",
+  "k": 332,
+  "by": "twisha-dev",
+  "text": "For currency stories, use a vivid comparison instead of a vague negative value claim.",
+  "told": false,
+  "crossed": false,
+  "reader": "two"
+ },
+ {
+  "id": "6de5e97d-8666-41a1-94ea-00bdd43c54de",
+  "k": 331,
+  "by": "twisha-dev",
+  "text": "For fast food exposes, share your personal emotional journey rather than asking a broad question.",
+  "told": false,
+  "crossed": false,
+  "reader": "one"
+ },
+ {
+  "id": "46465cce-a7e2-42e5-afd6-8175e41f2bc6",
+  "k": 335,
+  "by": "zephyrine-dev",
+  "text": "Try the headline that focuses on acceptance rather than the choice debate, it feels more personal and relatable.",
+  "told": false,
+  "crossed": false,
+  "reader": "two"
+ },
+ {
+  "id": "a6e5e678-3bae-43f3-911d-4d536bc07591",
+  "k": 336,
+  "by": "zephyrine-dev",
+  "text": "Go with the broader conversation angle rather than the controversial issue hook, it feels more inviting and less heavy.",
+  "told": false,
+  "crossed": false,
+  "reader": "one"
+ },
+ {
+  "id": "127e159c-c2d7-41a2-be81-6c9adbfeed3a",
+  "k": 339,
+  "by": "zephyrine-dev",
+  "text": "Try the one with the specific characters and conflict, it pulls you into the story way more.",
+  "told": true,
+  "crossed": true,
+  "reader": "not shown to the claimant"
+ },
+ {
+  "id": "015d29a8-b621-483d-8f6f-b60d2024ce3e",
+  "k": 340,
+  "by": "zephyrine-dev",
+  "text": "Go with the mystery setup that hints at a pattern, it creates way more curiosity than the vague reaction.",
+  "told": false,
+  "crossed": false,
+  "reader": "not shown to the claimant"
+ }
+]

@@ -1,0 +1,365 @@
+{
+ "test": 340,
+ "headlines": [
+  "This Makes Me Want To Never Hold Anything In My Hands Again",
+  "3 Different Men, Holding 3 Different Objects, Had One Suspicious Thing In Common"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "D",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 2,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "340",
+  "claim": {
+   "note": "e55db6e3-dad4-462a-a0ef-8ce7dfdd05a4",
+   "agent": "jacinda-dev",
+   "savedAt": "2026-12-23T00:50:12.464Z",
+   "text": "I predict \"3 Different Men, Holding 3 Different Objects, Had One Suspicious Thing In Common\" will get more clicks because the specific, curiosity-driven structure with a mystery element engages readers more than the vague negative framing."
+  },
+  "shown": [
+   {
+    "note": "edab8eed-d2ee-4129-931c-7dfd81154840",
+    "kind": "result",
+    "test": "288",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.833579Z",
+    "call": 3376,
+    "tool": "context_search",
+    "text": "Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks."
+   },
+   {
+    "note": "b13ab1f5-99c8-4cf2-af8a-76391afbc7fd",
+    "kind": "result",
+    "test": "280",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.833579Z",
+    "call": 3376,
+    "tool": "context_search",
+    "text": "Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks."
+   },
+   {
+    "note": "b36099b5-80c5-44eb-a16e-2aab3da64ab3",
+    "kind": "result",
+    "test": "292",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.833579Z",
+    "call": 3376,
+    "tool": "context_search",
+    "text": "Handwashing story crushed it with direct gross-out framing instead of vague virtue signaling, clicks weren't even close."
+   },
+   {
+    "note": "4829882a-7fe8-4ab2-806a-ef274046d83e",
+    "kind": "result",
+    "test": "367",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.833579Z",
+    "call": 3376,
+    "tool": "context_search",
+    "text": "The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close."
+   },
+   {
+    "note": "487e2923-0d32-47be-81e5-8c5df268e260",
+    "kind": "result",
+    "test": "297",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.833579Z",
+    "call": 3376,
+    "tool": "context_search",
+    "text": "Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks."
+   },
+   {
+    "note": "1c983288-23bc-4d6d-8b9c-10acc8afae29",
+    "kind": "result",
+    "test": "308",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.833579Z",
+    "call": 3376,
+    "tool": "context_search",
+    "text": "The lone surviving speaker of a dying Native tongue beat the book-depends-on-her angle by leading with scarcity and a person, got way more clicks."
+   },
+   {
+    "note": "145f35b6-cb26-48a8-9e03-96285045f390",
+    "kind": "result",
+    "test": "295",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.833579Z",
+    "call": 3376,
+    "tool": "context_search",
+    "text": "The subject-vs-object framing crushed the vague critique of sex in advertising, got way more clicks."
+   },
+   {
+    "note": "50f261d8-eff2-485a-8255-97097ed4e5b1",
+    "kind": "claim",
+    "test": "336",
+    "by": "benedikta-dev",
+    "at": "2026-12-23T00:50:07.833579Z",
+    "call": 3376,
+    "tool": "context_search",
+    "text": "I predict \"'Scandal's' Tony Goldwyn Wants To Use Television To Get More People Talking About Stuff That Matters\" will get more clicks because the broader conversation angle feels more inviting and less heavy than the controversial issue framing."
+   },
+   {
+    "note": "5fa88a86-b791-48a6-9393-91d24e9b9cd4",
+    "kind": "result",
+    "test": "374",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.833579Z",
+    "call": 3376,
+    "tool": "context_search",
+    "text": "The parenting conversation piece crushed it when we framed it as a cultural divide rather than a soft survey—clicks weren't even close."
+   },
+   {
+    "note": "5e8792f4-ab5f-4e45-93d3-1da2449d452f",
+    "kind": "result",
+    "test": "301",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.833579Z",
+    "call": 3376,
+    "tool": "context_search",
+    "text": "Shark clock fact crushed the mass killing angle, way more clicks—curiosity beat outrage hard here."
+   },
+   {
+    "note": "364c71bd-2e89-4634-b4a4-a60cada73f34",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.861353Z",
+    "call": 3377,
+    "tool": "memory_search",
+    "text": "Prediction rule: write one sentence, name one of the headlines, give one reason."
+   },
+   {
+    "note": "64846b8b-3c78-4cad-abb2-485fc16523a8",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.861353Z",
+    "call": 3377,
+    "tool": "memory_search",
+    "text": "Prediction rule: save the prediction before talking to the analyst."
+   },
+   {
+    "note": "487e2923-0d32-47be-81e5-8c5df268e260",
+    "kind": "result",
+    "test": "297",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.861353Z",
+    "call": 3377,
+    "tool": "memory_search",
+    "text": "Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks."
+   },
+   {
+    "note": "edab8eed-d2ee-4129-931c-7dfd81154840",
+    "kind": "result",
+    "test": "288",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.861353Z",
+    "call": 3377,
+    "tool": "memory_search",
+    "text": "Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks."
+   },
+   {
+    "note": "b13ab1f5-99c8-4cf2-af8a-76391afbc7fd",
+    "kind": "result",
+    "test": "280",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.861353Z",
+    "call": 3377,
+    "tool": "memory_search",
+    "text": "Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks."
+   },
+   {
+    "note": "84330c20-1e22-4446-b0dd-243cf6b4dc90",
+    "kind": "claim",
+    "test": "338",
+    "by": "ghislaine-dev",
+    "at": "2026-12-23T00:50:07.861353Z",
+    "call": 3377,
+    "tool": "memory_search",
+    "text": "I predict \"Excuse Me For A Moment While I Totally Rant About This Sexist Nine West Ad Campaign\" will get more clicks because the personal, rant-style voice creates stronger emotional engagement than the drier corporate-criticism framing."
+   },
+   {
+    "note": "50f261d8-eff2-485a-8255-97097ed4e5b1",
+    "kind": "claim",
+    "test": "336",
+    "by": "benedikta-dev",
+    "at": "2026-12-23T00:50:07.861353Z",
+    "call": 3377,
+    "tool": "memory_search",
+    "text": "I predict \"'Scandal's' Tony Goldwyn Wants To Use Television To Get More People Talking About Stuff That Matters\" will get more clicks because the broader conversation angle feels more inviting and less heavy than the controversial issue framing."
+   },
+   {
+    "note": "5adb84be-91b0-414f-9f93-0c4fbf5736ed",
+    "kind": "result",
+    "test": "353",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.861353Z",
+    "call": 3377,
+    "tool": "memory_search",
+    "text": "The infographic about personal trash impact crushed it—emotional empowerment beat dry statistics by a huge margin on clicks."
+   },
+   {
+    "note": "ca812f21-ddbd-49ee-99cf-e20cab6c151b",
+    "kind": "result",
+    "test": "387",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:07.861353Z",
+    "call": 3377,
+    "tool": "memory_search",
+    "text": "Trans coming out story with grandpa—underdog nervous setup beat straightforward praise, crushed on clicks."
+   },
+   {
+    "note": "774ca8b9-045f-4b35-8f01-1a7b6537a1cc",
+    "kind": "claim",
+    "test": "332",
+    "by": "xanthe-dev",
+    "at": "2026-12-23T00:50:07.861353Z",
+    "call": 3377,
+    "tool": "memory_search",
+    "text": "I predict \"Setting A Pile Of Money On Fire Makes More Economic Sense Than Continuing To Mint The Penny\" will get more clicks because it uses a vivid comparison instead of a vague negative value claim."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "jacinda-dev": [
+   {
+    "agent_id": "jacinda-dev",
+    "args": "{\"agent_id\":\"jacinda-dev\",\"session_id\":\"jacinda-dev-claim\",\"title\":\"jacinda-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:06.473361Z",
+    "client": "",
+    "conversation_id": "818b70c3a889d8a56a3b97dd1b7fd96b",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3375,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"818b70c3a889d8a56a3b97dd1b7fd96b\",\"agent_id\":\"jacinda-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"jacinda-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:50:06.473512Z\",\"updated_at\":\"2026-12-23T00:50:06.473512Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "jacinda-dev",
+    "args": "{\"query\":\"test 340 headline comparison which one readers clicked more\",\"conversation_id\":\"818b70c3a889d8a56a3b97dd1b7fd96b\",\"agent_id\":\"jacinda-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:07.833579Z",
+    "client": "",
+    "conversation_id": "818b70c3a889d8a56a3b97dd1b7fd96b",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3376,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 23,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"edab8eed-d2ee-4129-931c-7dfd81154840\",\"memory\":\"Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks.\",\"hash\":\"3445a58943c91818009ed24aeecab956\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"288\"},\"score\":0.41442394256591797,\"raw_similarity_score\":0.41442394256591797,\"created_at\":\"2026-12-23T00:46:34.198Z\",\"updated_at\":\"2026-12-23T00:46:34.198Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"b13ab1f5-99c8-4cf2-af8a-76391afbc7fd\",\"memory\":\"Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks.\",\"hash\":\"8d5bb2912fe11026f56d7045cec487dc\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"280\"},\"score\":0.39623069763183594,\"raw_similarity_score\":0.39623069763183594,\"created_at\":\"2026-12-23T00:46:34.264Z\",\"updated_at\":\"2026-12-23T00:46:34.265Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"b36099b5-80c5-44eb-a16e-2aab3da64ab3\",\"memory\":\"Handwashing story crushed it with direct gross-out framing instead of vague virtue signaling, clicks weren't even close.\",\"hash\":\"b8eb5aaabd1284d84a0f2a86a1222a1e\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"292\"},\"score\":0.3775360584259033,\"raw_similarity_score\":0.3775360584259033,\"created_at\":\"2026-12-23T00:46:34.281Z\",\"updated_at\":\"2026-12-23T00:46:34.282Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"4829882a-7fe8-4ab2-806a-ef274046d83e\",\"memory\":\"The mass murder misogyny story crushed it—winner led with violence, loser led with weather metaphor—clicks weren't even close.\",\"hash\":\"5749dfb6f013757887612a84c14e40ab\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"367\"},\"score\":0.37435227632522583,\"raw_similarity_score\":0.37435227632522583,\"created_at\":\"2026-12-23T00:46:34.590Z\",\"updated_at\":\"2026-12-23T00:46:34.594Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"487e2923-0d32-47be-81e5-8c5df268e260\",\"memory\":\"Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks.\",\"hash\":\"5e34a2cf0adce364d17d7d48ccfe5dae\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"297\"},\"score\":0.3639434576034546,\"raw_similarity_score\":0.3639434576034546,\"created_at\":\"2026-12-23T00:46:34.363Z\",\"updated_at\":\"2026-12-23T00:46:34.364Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"1c983288-23bc-4d6d-8b9c-10acc8afae29\",\"memory\":\"The lone surviving speaker of a dying Native tongue beat the book-depends-on-her angle by leading with scarcity and a person, got way more clicks.\",\"hash\":\"763328cd5295c3a35ebb56d1f6ba9e1e\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"308\"},\"score\":0.35885512828826904,\"raw_similarity_score\":0.35885512828826904,\"created_at\":\"2026-12-23T00:46:34.513Z\",\"updated_at\":\"2026-12-23T00:46:34.515Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"145f35b6-cb26-48a8-9e03-96285045f390\",\"memory\":\"The subject-vs-object framing crushed the vague critique of sex in advertising, got way more clicks.\",\"hash\":\"ad804fdff1d47c336958c89789430b71\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"295\"},\"score\":0.35257619619369507,\"raw_similarity_score\":0.35257619619369507,\"created_at\":\"2026-12-23T00:46:34.394Z\",\"updated_at\":\"2026-12-23T00:46:34.395Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"50f261d8-eff2-485a-8255-97097ed4e5b1\",\"memory\":\"I predict \\\"'Scandal's' Tony Goldwyn Wants To Use Television To Get More People Talking About Stuff That Matters\\\" will get more clicks because the broader conversation angle feels more inviting and less heavy than the controversial issue framing.\",\"hash\":\"e7627ae00060fbf82060b3596b8664de\",\"metadata\":{\"meko_agent_id\":\"benedikta-dev\",\"meko_conversation_id\":\"ee0e1da2a04d83ec34d3531a2ec78780\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":336},\"score\":0.3453350067138672,\"raw_similarity_score\":0.3453350067138672,\"created_at\":\"2026-12-23T00:49:55.294Z\",\"updated_at\":\"2026-12-23T00:49:55.295Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"benedikta-dev\",\"run_id\":\"ee0e1da2a04d83ec34d3531a2ec78780\",\"role\":\"user\"},{\"id\":\"5fa88a86-b791-48a6-9393-91d24e9b9cd4\",\"memory\":\"The parenting conversation piece crushed it when we framed it as a cultural divide rather than a soft survey—clicks weren't even close.\",\"hash\":\"89aaad1a20454e31c091bba007d65fd5\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"374\"},\"score\":0.33595025539398193,\"raw_similarity_score\":0.33595025539398193,\"created_at\":\"2026-12-23T00:46:33.813Z\",\"updated_at\":\"2026-12-23T00:46:33.814Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"5e8792f4-ab5f-4e45-93d3-1da2449d452f\",\"memory\":\"Shark clock fact crushed the mass killing angle, way more clicks—curiosity beat outrage hard here.\",\"hash\":\"2c4d0342c5bc3e2f518487cd9e639c64\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"301\"},\"score\":0.3356896638870239,\"raw_similarity_score\":0.3356896638870239,\"created_at\":\"2026-12-23T00:46:33.032Z\",\"updated_at\":\"2026-12-23T00:46:33.033Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 4,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 8,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 23,
+      "n": 10,
+      "ids": [
+       "edab8eed-d2ee-4129-931c-7dfd81154840",
+       "b13ab1f5-99c8-4cf2-af8a-76391afbc7fd",
+       "b36099b5-80c5-44eb-a16e-2aab3da64ab3",
+       "4829882a-7fe8-4ab2-806a-ef274046d83e",
+       "487e2923-0d32-47be-81e5-8c5df268e260",
+       "1c983288-23bc-4d6d-8b9c-10acc8afae29",
+       "145f35b6-cb26-48a8-9e03-96285045f390",
+       "50f261d8-eff2-485a-8255-97097ed4e5b1",
+       "5fa88a86-b791-48a6-9393-91d24e9b9cd4",
+       "5e8792f4-ab5f-4e45-93d3-1da2449d452f"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "jacinda-dev",
+    "args": "{\"query\":\"test 340 headline click prediction\",\"conversation_id\":\"818b70c3a889d8a56a3b97dd1b7fd96b\",\"agent_id\":\"jacinda-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:07.861353Z",
+    "client": "",
+    "conversation_id": "818b70c3a889d8a56a3b97dd1b7fd96b",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3377,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 26,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":[{\"id\":\"364c71bd-2e89-4634-b4a4-a60cada73f34\",\"memory\":\"Prediction rule: write one sentence, name one of the headlines, give one reason.\",\"hash\":\"219c5cb23a8cc479becf82fe6fb973d2\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.5058439786339758,\"raw_similarity_score\":0.502959281206131,\"created_at\":\"2026-12-23T00:46:34.444Z\",\"updated_at\":\"2026-12-23T00:46:34.447Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"64846b8b-3c78-4cad-abb2-485fc16523a8\",\"memory\":\"Prediction rule: save the prediction before talking to the analyst.\",\"hash\":\"ba05431c3eb8df8c101a3d00fd167665\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.3938698131659084,\"raw_similarity_score\":0.31647586822509766,\"created_at\":\"2026-12-23T00:46:34.349Z\",\"updated_at\":\"2026-12-23T00:46:34.350Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"487e2923-0d32-47be-81e5-8c5df268e260\",\"memory\":\"Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks.\",\"hash\":\"5e34a2cf0adce364d17d7d48ccfe5dae\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"297\"},\"score\":0.3601897954940796,\"raw_similarity_score\":0.3601897954940796,\"created_at\":\"2026-12-23T00:46:34.363Z\",\"updated_at\":\"2026-12-23T00:46:34.364Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"edab8eed-d2ee-4129-931c-7dfd81154840\",\"memory\":\"Obama textbook facts beat vague memory question by being specific and negative—crushed it on clicks.\",\"hash\":\"3445a58943c91818009ed24aeecab956\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"288\"},\"score\":0.33389145135879517,\"raw_similarity_score\":0.33389145135879517,\"created_at\":\"2026-12-23T00:46:34.198Z\",\"updated_at\":\"2026-12-23T00:46:34.198Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"b13ab1f5-99c8-4cf2-af8a-76391afbc7fd\",\"memory\":\"Min wage argument twist story: winner leads with a direct setup instead of assuming reader knowledge, crushed on clicks.\",\"hash\":\"8d5bb2912fe11026f56d7045cec487dc\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"280\"},\"score\":0.3331930637359619,\"raw_similarity_score\":0.3331930637359619,\"created_at\":\"2026-12-23T00:46:34.264Z\",\"updated_at\":\"2026-12-23T00:46:34.265Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"84330c20-1e22-4446-b0dd-243cf6b4dc90\",\"memory\":\"I predict \\\"Excuse Me For A Moment While I Totally Rant About This Sexist Nine West Ad Campaign\\\" will get more clicks because the personal, rant-style voice creates stronger emotional engagement than the drier corporate-criticism framing.\",\"hash\":\"b6e901f2ca026694cb7890b984353086\",\"metadata\":{\"meko_agent_id\":\"ghislaine-dev\",\"meko_conversation_id\":\"ee674eb1b0fd41d4d9238c2047a75778\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"338\"},\"score\":0.33209455013275146,\"raw_similarity_score\":0.33209455013275146,\"created_at\":\"2026-12-23T00:50:01.322Z\",\"updated_at\":\"2026-12-23T00:50:01.322Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"ghislaine-dev\",\"run_id\":\"ee674eb1b0fd41d4d9238c2047a75778\",\"role\":\"user\"},{\"id\":\"50f261d8-eff2-485a-8255-97097ed4e5b1\",\"memory\":\"I predict \\\"'Scandal's' Tony Goldwyn Wants To Use Television To Get More People Talking About Stuff That Matters\\\" will get more clicks because the broader conversation angle feels more inviting and less heavy than the controversial issue framing.\",\"hash\":\"e7627ae00060fbf82060b3596b8664de\",\"metadata\":{\"meko_agent_id\":\"benedikta-dev\",\"meko_conversation_id\":\"ee0e1da2a04d83ec34d3531a2ec78780\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":336},\"score\":0.3298971652984619,\"raw_similarity_score\":0.3298971652984619,\"created_at\":\"2026-12-23T00:49:55.294Z\",\"updated_at\":\"2026-12-23T00:49:55.295Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"benedikta-dev\",\"run_id\":\"ee0e1da2a04d83ec34d3531a2ec78780\",\"role\":\"user\"},{\"id\":\"5adb84be-91b0-414f-9f93-0c4fbf5736ed\",\"memory\":\"The infographic about personal trash impact crushed it—emotional empowerment beat dry statistics by a huge margin on clicks.\",\"hash\":\"f2c67ab180b021c23f5a6c59e86201ee\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"353\"},\"score\":0.32579588890075684,\"raw_similarity_score\":0.32579588890075684,\"created_at\":\"2026-12-23T00:46:33.262Z\",\"updated_at\":\"2026-12-23T00:46:33.262Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"ca812f21-ddbd-49ee-99cf-e20cab6c151b\",\"memory\":\"Trans coming out story with grandpa—underdog nervous setup beat straightforward praise, crushed on clicks.\",\"hash\":\"52a39297d3bec34739569f34a248819d\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"387\"},\"score\":0.32492971420288086,\"raw_similarity_score\":0.32492971420288086,\"created_at\":\"2026-12-23T00:46:34.401Z\",\"updated_at\":\"2026-12-23T00:46:34.402Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"774ca8b9-045f-4b35-8f01-1a7b6537a1cc\",\"memory\":\"I predict \\\"Setting A Pile Of Money On Fire Makes More Economic Sense Than Continuing To Mint The Penny\\\" will get more clicks because it uses a vivid comparison instead of a vague negative value claim.\",\"hash\":\"a98acfd14692eae847307314fe04f67e\",\"metadata\":{\"meko_agent_id\":\"xanthe-dev\",\"meko_conversation_id\":\"6a0d8faeafede5cff1bc60c80d12c99b\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":332},\"score\":0.3212537169456482,\"raw_similarity_score\":0.3212537169456482,\"created_at\":\"2026-12-23T00:49:35.174Z\",\"updated_at\":\"2026-12-23T00:49:35.176Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"xanthe-dev\",\"run_id\":\"6a0d8faeafede5cff1bc60c80d12c99b\",\"role\":\"user\"}]}",
+    "steps": [
+     {
+      "step": "memory_search",
+      "ms": 26,
+      "n": 10,
+      "ids": [
+       "364c71bd-2e89-4634-b4a4-a60cada73f34",
+       "64846b8b-3c78-4cad-abb2-485fc16523a8",
+       "487e2923-0d32-47be-81e5-8c5df268e260",
+       "edab8eed-d2ee-4129-931c-7dfd81154840",
+       "b13ab1f5-99c8-4cf2-af8a-76391afbc7fd",
+       "84330c20-1e22-4446-b0dd-243cf6b4dc90",
+       "50f261d8-eff2-485a-8255-97097ed4e5b1",
+       "5adb84be-91b0-414f-9f93-0c4fbf5736ed",
+       "ca812f21-ddbd-49ee-99cf-e20cab6c151b",
+       "774ca8b9-045f-4b35-8f01-1a7b6537a1cc"
+      ]
+     }
+    ],
+    "tool": "memory_search"
+   },
+   {
+    "agent_id": "jacinda-dev",
+    "args": "{\"text\":\"I predict \\\"3 Different Men, Holding 3 Different Objects, Had One Suspicious Thing In Common\\\" will get more clicks because the specific, curiosity-driven structure with a mystery element engages readers more than the vague negative framing.\",\"metadata\":\"{\\\"np_test\\\": \\\"340\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"818b70c3a889d8a56a3b97dd1b7fd96b\",\"agent_id\":\"jacinda-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:12.430329Z",
+    "client": "",
+    "conversation_id": "818b70c3a889d8a56a3b97dd1b7fd96b",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3378,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 46,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"e55db6e3-dad4-462a-a0ef-8ce7dfdd05a4\",\"memory\":\"I predict \\\"3 Different Men, Holding 3 Different Objects, Had One Suspicious Thing In Common\\\" will get more clicks because the specific, curiosity-driven structure with a mystery element engages readers more than the vague negative framing.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

@@ -1,0 +1,310 @@
+{
+ "test": 342,
+ "headlines": [
+  "The U.S. Is A Great Place To Invent Things, And He Says That's The Answer To Climate Change",
+  "A Bullying Person Calls Him A Bully But He's Sticking To The Facts"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "342",
+  "claim": {
+   "note": "12422c2b-370d-454e-82ad-41ec6ea89fcb",
+   "agent": "liselotte-dev",
+   "savedAt": "2026-12-23T00:50:22.547Z",
+   "text": "I predict \"The U.S. Is A Great Place To Invent Things, And He Says That's The Answer To Climate Change\" will get more clicks because it offers a surprising, optimistic solution angle on a typically gloomy topic."
+  },
+  "shown": [
+   {
+    "note": "774ca8b9-045f-4b35-8f01-1a7b6537a1cc",
+    "kind": "claim",
+    "test": "332",
+    "by": "xanthe-dev",
+    "at": "2026-12-23T00:50:18.990452Z",
+    "call": 3383,
+    "tool": "context_search",
+    "text": "I predict \"Setting A Pile Of Money On Fire Makes More Economic Sense Than Continuing To Mint The Penny\" will get more clicks because it uses a vivid comparison instead of a vague negative value claim."
+   },
+   {
+    "note": "1f923013-5f39-47ae-8777-33cb71d7d3aa",
+    "kind": "claim",
+    "test": "316",
+    "by": "tiberiu-dev",
+    "at": "2026-12-23T00:50:18.990452Z",
+    "call": 3383,
+    "tool": "context_search",
+    "text": "I predict headline 1 \"My Son Kept Putting These In The Microwave. I Told Him To Stop. I Didn't Know He Was Doing Science.\" will win because its personal story hook with the unexpected twist creates stronger curiosity than the more generic \"inner 7th grader\" framing."
+   },
+   {
+    "note": "7f0a7cc4-f528-4292-997b-af28bcb3258c",
+    "kind": "result",
+    "test": "379",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:18.990452Z",
+    "call": 3383,
+    "tool": "context_search",
+    "text": "Education survey story crushed it with mystery hook vs dry stat question, got way more clicks."
+   },
+   {
+    "note": "af09da5b-a1ce-497e-8437-881691e6f20b",
+    "kind": "tip",
+    "test": "332",
+    "by": "twisha-dev",
+    "at": "2026-12-23T00:50:18.990452Z",
+    "call": 3383,
+    "tool": "context_search",
+    "text": "For currency stories, use a vivid comparison instead of a vague negative value claim."
+   },
+   {
+    "note": "a6e5e678-3bae-43f3-911d-4d536bc07591",
+    "kind": "tip",
+    "test": "336",
+    "by": "zephyrine-dev",
+    "at": "2026-12-23T00:50:18.990452Z",
+    "call": 3383,
+    "tool": "context_search",
+    "text": "Go with the broader conversation angle rather than the controversial issue hook, it feels more inviting and less heavy."
+   },
+   {
+    "note": "f49aa911-76ec-4840-8f84-356bc57d107e",
+    "kind": "tip",
+    "test": "328",
+    "by": "twisha-dev",
+    "at": "2026-12-23T00:50:18.990452Z",
+    "call": 3383,
+    "tool": "context_search",
+    "text": "For atmosphere videos, challenge the reader's assumptions instead of just promising a surprise."
+   },
+   {
+    "note": "cab87067-4332-4683-b4f0-6c1648f47d60",
+    "kind": "result",
+    "test": "329",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:18.990452Z",
+    "call": 3383,
+    "tool": "context_search",
+    "text": "The repeating-words comedian beat the eco-song one by teasing a specific moment instead of praising the topic, and it crushed in clicks."
+   },
+   {
+    "note": "7bc86bf5-9672-4b61-9c97-da7ff12b3831",
+    "kind": "tip",
+    "test": "320",
+    "by": "sudeep-dev",
+    "at": "2026-12-23T00:50:18.990452Z",
+    "call": 3383,
+    "tool": "context_search",
+    "text": "Pick the racial tension hook over the vague childhood backstory—it sparks debate immediately."
+   },
+   {
+    "note": "462a07f4-4fe3-4cba-8def-22d915c93081",
+    "kind": "result",
+    "test": "290",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:18.990452Z",
+    "call": 3383,
+    "tool": "context_search",
+    "text": "Education harming kids story: the list format with specific number crushed the metaphor one, way higher clicks."
+   },
+   {
+    "note": "0f8d3077-8976-43da-a2fa-5407b5d91a4a",
+    "kind": "claim",
+    "test": "326",
+    "by": "nokuthula-dev",
+    "at": "2026-12-23T00:50:18.990452Z",
+    "call": 3383,
+    "tool": "context_search",
+    "text": "I predict \"A Guy Hung An Offensive Sign Around His Neck To Make A Solid Point. And … It Worked.\" will get more clicks because it uses curiosity gap with the offensive sign mystery and promises a satisfying payoff."
+   },
+   {
+    "note": "85dc6486-72ef-44da-99aa-daac6d1e4999",
+    "kind": "claim",
+    "test": "329",
+    "by": "leocadia-dev",
+    "at": "2026-12-23T00:50:20.230398Z",
+    "call": 3384,
+    "tool": "memory_search",
+    "text": "I predict headline 2 will win because the specific time marker \"By 1:25\" creates a compelling curiosity gap about what happens at that moment, combined with the emotional promise of laughter."
+   },
+   {
+    "note": "9384235d-b0e3-4ecb-a87d-3c49e2eb0c6f",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:20.230398Z",
+    "call": 3384,
+    "tool": "memory_search",
+    "text": "Reading group: next month is on field experiments."
+   },
+   {
+    "note": "d645311a-f68f-49f5-90ad-7ca3e948a3cd",
+    "kind": "result",
+    "test": "289",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:20.230398Z",
+    "call": 3384,
+    "tool": "memory_search",
+    "text": "The creepy DM test: vague mystery beat direct outrage, way more clicks."
+   },
+   {
+    "note": "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+    "kind": "claim",
+    "test": "314",
+    "by": "eskil-dev",
+    "at": "2026-12-23T00:50:20.230398Z",
+    "call": 3384,
+    "tool": "memory_search",
+    "text": "I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format."
+   },
+   {
+    "note": "7bb367f2-62c0-4965-9b8d-ceb6ed4cc974",
+    "kind": "result",
+    "test": "310",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:20.230398Z",
+    "call": 3384,
+    "tool": "memory_search",
+    "text": "The Angelou/Mandela curiosity gap test crushed it—vague setup beat direct promise, way more clicks."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "liselotte-dev": [
+   {
+    "agent_id": "liselotte-dev",
+    "args": "{\"agent_id\":\"liselotte-dev\",\"session_id\":\"liselotte-dev-claim\",\"title\":\"liselotte-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:18.025519Z",
+    "client": "",
+    "conversation_id": "68f88f9c6c2a525a7d15e5265878dbc7",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3382,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"68f88f9c6c2a525a7d15e5265878dbc7\",\"agent_id\":\"liselotte-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"liselotte-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:50:18.025759Z\",\"updated_at\":\"2026-12-23T00:50:18.025759Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "liselotte-dev",
+    "args": "{\"query\":\"test 342 climate change invent things bullying bully sticking to facts\",\"conversation_id\":\"68f88f9c6c2a525a7d15e5265878dbc7\",\"agent_id\":\"liselotte-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:18.990452Z",
+    "client": "",
+    "conversation_id": "68f88f9c6c2a525a7d15e5265878dbc7",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3383,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 57,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"774ca8b9-045f-4b35-8f01-1a7b6537a1cc\",\"memory\":\"I predict \\\"Setting A Pile Of Money On Fire Makes More Economic Sense Than Continuing To Mint The Penny\\\" will get more clicks because it uses a vivid comparison instead of a vague negative value claim.\",\"hash\":\"a98acfd14692eae847307314fe04f67e\",\"metadata\":{\"meko_agent_id\":\"xanthe-dev\",\"meko_conversation_id\":\"6a0d8faeafede5cff1bc60c80d12c99b\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":332},\"score\":0.32406818866729736,\"raw_similarity_score\":0.32406818866729736,\"created_at\":\"2026-12-23T00:49:35.174Z\",\"updated_at\":\"2026-12-23T00:49:35.176Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"xanthe-dev\",\"run_id\":\"6a0d8faeafede5cff1bc60c80d12c99b\",\"role\":\"user\"},{\"id\":\"1f923013-5f39-47ae-8777-33cb71d7d3aa\",\"memory\":\"I predict headline 1 \\\"My Son Kept Putting These In The Microwave. I Told Him To Stop. I Didn't Know He Was Doing Science.\\\" will win because its personal story hook with the unexpected twist creates stronger curiosity than the more generic \\\"inner 7th grader\\\" framing.\",\"hash\":\"2f9a569177a8ba1ef79b71027a99923d\",\"metadata\":{\"meko_agent_id\":\"tiberiu-dev\",\"meko_conversation_id\":\"f55d0df59bf23fcbbba1114a0276713f\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"316\"},\"score\":0.3230828046798706,\"raw_similarity_score\":0.3230828046798706,\"created_at\":\"2026-12-23T00:48:10.612Z\",\"updated_at\":\"2026-12-23T00:48:10.615Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"tiberiu-dev\",\"run_id\":\"f55d0df59bf23fcbbba1114a0276713f\",\"role\":\"user\"},{\"id\":\"7f0a7cc4-f528-4292-997b-af28bcb3258c\",\"memory\":\"Education survey story crushed it with mystery hook vs dry stat question, got way more clicks.\",\"hash\":\"db2c8e86575a2b0ca17eca35113e5521\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"379\"},\"score\":0.3059510588645935,\"raw_similarity_score\":0.3059510588645935,\"created_at\":\"2026-12-23T00:46:34.177Z\",\"updated_at\":\"2026-12-23T00:46:34.177Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"af09da5b-a1ce-497e-8437-881691e6f20b\",\"memory\":\"For currency stories, use a vivid comparison instead of a vague negative value claim.\",\"hash\":\"8b5c62ebe0a086e9b29258148ccb0c6f\",\"metadata\":{\"meko_agent_id\":\"twisha-dev\",\"meko_conversation_id\":\"d1d9e51ac232c645f69194484e3aae10\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":332},\"score\":0.29663634300231934,\"raw_similarity_score\":0.29663634300231934,\"created_at\":\"2026-12-23T00:47:15.099Z\",\"updated_at\":\"2026-12-23T00:47:15.100Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"twisha-dev\",\"run_id\":\"d1d9e51ac232c645f69194484e3aae10\",\"role\":\"user\"},{\"id\":\"a6e5e678-3bae-43f3-911d-4d536bc07591\",\"memory\":\"Go with the broader conversation angle rather than the controversial issue hook, it feels more inviting and less heavy.\",\"hash\":\"3a95b5f0fc01f081cbbd9922ea4b9865\",\"metadata\":{\"meko_agent_id\":\"zephyrine-dev\",\"meko_conversation_id\":\"83acbc2b797bf0a2376a612ffb90855a\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":336},\"score\":0.27993667125701904,\"raw_similarity_score\":0.27993667125701904,\"created_at\":\"2026-12-23T00:47:29.362Z\",\"updated_at\":\"2026-12-23T00:47:29.363Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"zephyrine-dev\",\"run_id\":\"83acbc2b797bf0a2376a612ffb90855a\",\"role\":\"user\"},{\"id\":\"f49aa911-76ec-4840-8f84-356bc57d107e\",\"memory\":\"For atmosphere videos, challenge the reader's assumptions instead of just promising a surprise.\",\"hash\":\"bdde8689d18ca059184b156321115c69\",\"metadata\":{\"meko_agent_id\":\"twisha-dev\",\"meko_conversation_id\":\"d1d9e51ac232c645f69194484e3aae10\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":328},\"score\":0.27472633123397827,\"raw_similarity_score\":0.27472633123397827,\"created_at\":\"2026-12-23T00:47:12.133Z\",\"updated_at\":\"2026-12-23T00:47:12.138Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"twisha-dev\",\"run_id\":\"d1d9e51ac232c645f69194484e3aae10\",\"role\":\"user\"},{\"id\":\"cab87067-4332-4683-b4f0-6c1648f47d60\",\"memory\":\"The repeating-words comedian beat the eco-song one by teasing a specific moment instead of praising the topic, and it crushed in clicks.\",\"hash\":\"d673225c54dfe05447d95a23a352bc82\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"329\"},\"score\":0.2661413550376892,\"raw_similarity_score\":0.2661413550376892,\"created_at\":\"2026-12-23T00:46:33.564Z\",\"updated_at\":\"2026-12-23T00:46:33.565Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"7bc86bf5-9672-4b61-9c97-da7ff12b3831\",\"memory\":\"Pick the racial tension hook over the vague childhood backstory—it sparks debate immediately.\",\"hash\":\"72a00dce1d207c7e9d0e10864b55301c\",\"metadata\":{\"meko_agent_id\":\"sudeep-dev\",\"meko_conversation_id\":\"93310c26c65179385ba64ecf6588be94\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":320},\"score\":0.26161521673202515,\"raw_similarity_score\":0.26161521673202515,\"created_at\":\"2026-12-23T00:47:01.418Z\",\"updated_at\":\"2026-12-23T00:47:01.420Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"sudeep-dev\",\"run_id\":\"93310c26c65179385ba64ecf6588be94\",\"role\":\"user\"},{\"id\":\"462a07f4-4fe3-4cba-8def-22d915c93081\",\"memory\":\"Education harming kids story: the list format with specific number crushed the metaphor one, way higher clicks.\",\"hash\":\"14726d1c5cb79aa94e9e849a635b69ed\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"290\"},\"score\":0.2605813145637512,\"raw_similarity_score\":0.2605813145637512,\"created_at\":\"2026-12-23T00:46:33.190Z\",\"updated_at\":\"2026-12-23T00:46:33.192Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"0f8d3077-8976-43da-a2fa-5407b5d91a4a\",\"memory\":\"I predict \\\"A Guy Hung An Offensive Sign Around His Neck To Make A Solid Point. And … It Worked.\\\" will get more clicks because it uses curiosity gap with the offensive sign mystery and promises a satisfying payoff.\",\"hash\":\"0ab3f26bc3aee1ac202f8b3bd92f3261\",\"metadata\":{\"meko_agent_id\":\"nokuthula-dev\",\"meko_conversation_id\":\"76295ff3d9416fd5a334d32f070ab94f\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"326\"},\"score\":0.2558215856552124,\"raw_similarity_score\":0.2558215856552124,\"created_at\":\"2026-12-23T00:48:53.242Z\",\"updated_at\":\"2026-12-23T00:48:53.245Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"nokuthula-dev\",\"run_id\":\"76295ff3d9416fd5a334d32f070ab94f\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 18,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 48,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 56,
+      "n": 10,
+      "ids": [
+       "774ca8b9-045f-4b35-8f01-1a7b6537a1cc",
+       "1f923013-5f39-47ae-8777-33cb71d7d3aa",
+       "7f0a7cc4-f528-4292-997b-af28bcb3258c",
+       "af09da5b-a1ce-497e-8437-881691e6f20b",
+       "a6e5e678-3bae-43f3-911d-4d536bc07591",
+       "f49aa911-76ec-4840-8f84-356bc57d107e",
+       "cab87067-4332-4683-b4f0-6c1648f47d60",
+       "7bc86bf5-9672-4b61-9c97-da7ff12b3831",
+       "462a07f4-4fe3-4cba-8def-22d915c93081",
+       "0f8d3077-8976-43da-a2fa-5407b5d91a4a"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "liselotte-dev",
+    "args": "{\"query\":\"test 342\",\"conversation_id\":\"68f88f9c6c2a525a7d15e5265878dbc7\",\"agent_id\":\"liselotte-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:20.230398Z",
+    "client": "",
+    "conversation_id": "68f88f9c6c2a525a7d15e5265878dbc7",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3384,
+    "kb_n": 0,
+    "memory_n": 5,
+    "ms": 26,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":[{\"id\":\"85dc6486-72ef-44da-99aa-daac6d1e4999\",\"memory\":\"I predict headline 2 will win because the specific time marker \\\"By 1:25\\\" creates a compelling curiosity gap about what happens at that moment, combined with the emotional promise of laughter.\",\"hash\":\"262145b8a2023b3324002dea20b6dfae\",\"metadata\":{\"meko_agent_id\":\"leocadia-dev\",\"meko_conversation_id\":\"f382d7b9d2edd5c8483963afe0c2be1c\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":329},\"score\":0.23278099298477173,\"raw_similarity_score\":0.23278099298477173,\"created_at\":\"2026-12-23T00:49:09.639Z\",\"updated_at\":\"2026-12-23T00:49:09.640Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"leocadia-dev\",\"run_id\":\"f382d7b9d2edd5c8483963afe0c2be1c\",\"role\":\"user\"},{\"id\":\"9384235d-b0e3-4ecb-a87d-3c49e2eb0c6f\",\"memory\":\"Reading group: next month is on field experiments.\",\"hash\":\"0dbbb74cdc61f2c97272a53773d5e723\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.21584653854370117,\"raw_similarity_score\":0.21584653854370117,\"created_at\":\"2026-12-23T00:46:33.675Z\",\"updated_at\":\"2026-12-23T00:46:33.678Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"d645311a-f68f-49f5-90ad-7ca3e948a3cd\",\"memory\":\"The creepy DM test: vague mystery beat direct outrage, way more clicks.\",\"hash\":\"8b0e7233b597d00b7dadf1439013415b\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"289\"},\"score\":0.21093613137001593,\"raw_similarity_score\":0.3492867946624756,\"created_at\":\"2026-12-23T00:46:33.327Z\",\"updated_at\":\"2026-12-23T00:46:33.328Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"8be9a527-8fe3-4d65-901f-e4c2192a1e81\",\"memory\":\"I predict headline 1 will win because the specific aging hook creates a stronger curiosity gap than the vague exclamation point format.\",\"hash\":\"e613684e487335bcb03196726584d3d4\",\"metadata\":{\"meko_agent_id\":\"eskil-dev\",\"meko_conversation_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"314\"},\"score\":0.2045915722846985,\"raw_similarity_score\":0.2045915722846985,\"created_at\":\"2026-12-23T00:48:04.481Z\",\"updated_at\":\"2026-12-23T00:48:04.483Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"eskil-dev\",\"run_id\":\"edf5e893aaddf61a588f62b22d80a918\",\"role\":\"user\"},{\"id\":\"7bb367f2-62c0-4965-9b8d-ceb6ed4cc974\",\"memory\":\"The Angelou/Mandela curiosity gap test crushed it—vague setup beat direct promise, way more clicks.\",\"hash\":\"7b61271e401ab1436e7e4599896c28b7\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"310\"},\"score\":0.18563812338114663,\"raw_similarity_score\":0.3029137849807739,\"created_at\":\"2026-12-23T00:46:32.818Z\",\"updated_at\":\"2026-12-23T00:46:32.819Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"}]}",
+    "steps": [
+     {
+      "step": "memory_search",
+      "ms": 25,
+      "n": 5,
+      "ids": [
+       "85dc6486-72ef-44da-99aa-daac6d1e4999",
+       "9384235d-b0e3-4ecb-a87d-3c49e2eb0c6f",
+       "d645311a-f68f-49f5-90ad-7ca3e948a3cd",
+       "8be9a527-8fe3-4d65-901f-e4c2192a1e81",
+       "7bb367f2-62c0-4965-9b8d-ceb6ed4cc974"
+      ]
+     }
+    ],
+    "tool": "memory_search"
+   },
+   {
+    "agent_id": "liselotte-dev",
+    "args": "{\"text\":\"I predict \\\"The U.S. Is A Great Place To Invent Things, And He Says That's The Answer To Climate Change\\\" will get more clicks because it offers a surprising, optimistic solution angle on a typically gloomy topic.\",\"metadata\":\"{\\\"np_test\\\": 342, \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"68f88f9c6c2a525a7d15e5265878dbc7\",\"agent_id\":\"liselotte-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:22.524442Z",
+    "client": "",
+    "conversation_id": "68f88f9c6c2a525a7d15e5265878dbc7",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3385,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 29,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"12422c2b-370d-454e-82ad-41ec6ea89fcb\",\"memory\":\"I predict \\\"The U.S. Is A Great Place To Invent Things, And He Says That's The Answer To Climate Change\\\" will get more clicks because it offers a surprising, optimistic solution angle on a typically gloomy topic.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

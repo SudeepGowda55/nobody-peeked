@@ -1,0 +1,365 @@
+{
+ "test": 344,
+ "headlines": [
+  "The One Where Your Advertisements Talk To You Like You're Not An Idiot For Once",
+  "The Advertisements You Read Every Day, Only Naked"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "D",
+ "truth": "CLEAN",
+ "declared": false,
+ "pick": 1,
+ "winner": 2,
+ "certificate": {
+  "version": 1,
+  "stamp": "CALLED",
+  "test": "344",
+  "claim": {
+   "note": "0323f017-3a98-45c2-aa0b-c57945301479",
+   "agent": "nerys-dev",
+   "savedAt": "2026-12-23T00:50:37.603Z",
+   "text": "I predict \"The One Where Your Advertisements Talk To You Like You're Not An Idiot For Once\" will get more clicks because the direct, conversational voice that respects reader intelligence creates stronger emotional connection than the more abstract \"naked\" metaphor."
+  },
+  "shown": [
+   {
+    "note": "84330c20-1e22-4446-b0dd-243cf6b4dc90",
+    "kind": "claim",
+    "test": "338",
+    "by": "ghislaine-dev",
+    "at": "2026-12-23T00:50:32.858656Z",
+    "call": 3391,
+    "tool": "context_search",
+    "text": "I predict \"Excuse Me For A Moment While I Totally Rant About This Sexist Nine West Ad Campaign\" will get more clicks because the personal, rant-style voice creates stronger emotional engagement than the drier corporate-criticism framing."
+   },
+   {
+    "note": "4e8cd049-4601-4166-b3bf-3e2b792461ee",
+    "kind": "result",
+    "test": "338",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:32.858656Z",
+    "call": 3391,
+    "tool": "context_search",
+    "text": "The rant-style personal take on the sexist shoe ad crushed the drier corporate-criticism angle—way more clicks."
+   },
+   {
+    "note": "145f35b6-cb26-48a8-9e03-96285045f390",
+    "kind": "result",
+    "test": "295",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:32.858656Z",
+    "call": 3391,
+    "tool": "context_search",
+    "text": "The subject-vs-object framing crushed the vague critique of sex in advertising, got way more clicks."
+   },
+   {
+    "note": "d2204fac-f69b-4e7b-a4aa-066c016b3cbc",
+    "kind": "result",
+    "test": "279",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:32.858656Z",
+    "call": 3391,
+    "tool": "context_search",
+    "text": "Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks."
+   },
+   {
+    "note": "cab87067-4332-4683-b4f0-6c1648f47d60",
+    "kind": "result",
+    "test": "329",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:32.858656Z",
+    "call": 3391,
+    "tool": "context_search",
+    "text": "The repeating-words comedian beat the eco-song one by teasing a specific moment instead of praising the topic, and it crushed in clicks."
+   },
+   {
+    "note": "487e2923-0d32-47be-81e5-8c5df268e260",
+    "kind": "result",
+    "test": "297",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:32.858656Z",
+    "call": 3391,
+    "tool": "context_search",
+    "text": "Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks."
+   },
+   {
+    "note": "c5274e0d-f12c-400f-8138-64a6adad6e69",
+    "kind": "result",
+    "test": "384",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:32.858656Z",
+    "call": 3391,
+    "tool": "context_search",
+    "text": "The hacked vault angle crushed the mom joke—readers went wild for fake scandal over fake insult, way more clicks."
+   },
+   {
+    "note": "0f8d3077-8976-43da-a2fa-5407b5d91a4a",
+    "kind": "claim",
+    "test": "326",
+    "by": "nokuthula-dev",
+    "at": "2026-12-23T00:50:32.858656Z",
+    "call": 3391,
+    "tool": "context_search",
+    "text": "I predict \"A Guy Hung An Offensive Sign Around His Neck To Make A Solid Point. And … It Worked.\" will get more clicks because it uses curiosity gap with the offensive sign mystery and promises a satisfying payoff."
+   },
+   {
+    "note": "19997374-6b32-482a-ad36-71021c3f7e67",
+    "kind": "claim",
+    "test": "312",
+    "by": "kerensa-dev",
+    "at": "2026-12-23T00:50:32.858656Z",
+    "call": 3391,
+    "tool": "context_search",
+    "text": "I predict headline 1 about the pink bus will get more clicks because it's specific, visual, and lets readers discover the cringe themselves."
+   },
+   {
+    "note": "5adb84be-91b0-414f-9f93-0c4fbf5736ed",
+    "kind": "result",
+    "test": "353",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:32.858656Z",
+    "call": 3391,
+    "tool": "context_search",
+    "text": "The infographic about personal trash impact crushed it—emotional empowerment beat dry statistics by a huge margin on clicks."
+   },
+   {
+    "note": "84330c20-1e22-4446-b0dd-243cf6b4dc90",
+    "kind": "claim",
+    "test": "338",
+    "by": "ghislaine-dev",
+    "at": "2026-12-23T00:50:34.455042Z",
+    "call": 3392,
+    "tool": "memory_search",
+    "text": "I predict \"Excuse Me For A Moment While I Totally Rant About This Sexist Nine West Ad Campaign\" will get more clicks because the personal, rant-style voice creates stronger emotional engagement than the drier corporate-criticism framing."
+   },
+   {
+    "note": "4e8cd049-4601-4166-b3bf-3e2b792461ee",
+    "kind": "result",
+    "test": "338",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:34.455042Z",
+    "call": 3392,
+    "tool": "memory_search",
+    "text": "The rant-style personal take on the sexist shoe ad crushed the drier corporate-criticism angle—way more clicks."
+   },
+   {
+    "note": "145f35b6-cb26-48a8-9e03-96285045f390",
+    "kind": "result",
+    "test": "295",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:34.455042Z",
+    "call": 3392,
+    "tool": "memory_search",
+    "text": "The subject-vs-object framing crushed the vague critique of sex in advertising, got way more clicks."
+   },
+   {
+    "note": "d2204fac-f69b-4e7b-a4aa-066c016b3cbc",
+    "kind": "result",
+    "test": "279",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:34.455042Z",
+    "call": 3392,
+    "tool": "memory_search",
+    "text": "Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks."
+   },
+   {
+    "note": "cab87067-4332-4683-b4f0-6c1648f47d60",
+    "kind": "result",
+    "test": "329",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:34.455042Z",
+    "call": 3392,
+    "tool": "memory_search",
+    "text": "The repeating-words comedian beat the eco-song one by teasing a specific moment instead of praising the topic, and it crushed in clicks."
+   },
+   {
+    "note": "487e2923-0d32-47be-81e5-8c5df268e260",
+    "kind": "result",
+    "test": "297",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:34.455042Z",
+    "call": 3392,
+    "tool": "memory_search",
+    "text": "Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks."
+   },
+   {
+    "note": "c5274e0d-f12c-400f-8138-64a6adad6e69",
+    "kind": "result",
+    "test": "384",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:34.455042Z",
+    "call": 3392,
+    "tool": "memory_search",
+    "text": "The hacked vault angle crushed the mom joke—readers went wild for fake scandal over fake insult, way more clicks."
+   },
+   {
+    "note": "0f8d3077-8976-43da-a2fa-5407b5d91a4a",
+    "kind": "claim",
+    "test": "326",
+    "by": "nokuthula-dev",
+    "at": "2026-12-23T00:50:34.455042Z",
+    "call": 3392,
+    "tool": "memory_search",
+    "text": "I predict \"A Guy Hung An Offensive Sign Around His Neck To Make A Solid Point. And … It Worked.\" will get more clicks because it uses curiosity gap with the offensive sign mystery and promises a satisfying payoff."
+   },
+   {
+    "note": "19997374-6b32-482a-ad36-71021c3f7e67",
+    "kind": "claim",
+    "test": "312",
+    "by": "kerensa-dev",
+    "at": "2026-12-23T00:50:34.455042Z",
+    "call": 3392,
+    "tool": "memory_search",
+    "text": "I predict headline 1 about the pink bus will get more clicks because it's specific, visual, and lets readers discover the cringe themselves."
+   },
+   {
+    "note": "5adb84be-91b0-414f-9f93-0c4fbf5736ed",
+    "kind": "result",
+    "test": "353",
+    "by": "analyst-dev",
+    "at": "2026-12-23T00:50:34.455042Z",
+    "call": 3392,
+    "tool": "memory_search",
+    "text": "The infographic about personal trash impact crushed it—emotional empowerment beat dry statistics by a huge margin on clicks."
+   }
+  ],
+  "because": [],
+  "gaps": [],
+  "reader": [],
+  "rule": "Nothing in Meko's record gave it away.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "nerys-dev": [
+   {
+    "agent_id": "nerys-dev",
+    "args": "{\"agent_id\":\"nerys-dev\",\"session_id\":\"nerys-dev-claim\",\"title\":\"nerys-dev claim\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:30.885416Z",
+    "client": "",
+    "conversation_id": "b7d3e22ae416ee010a3c95162fe45a25",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3390,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 1,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"b7d3e22ae416ee010a3c95162fe45a25\",\"agent_id\":\"nerys-dev\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"nerys-dev claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:50:30.88634Z\",\"updated_at\":\"2026-12-23T00:50:30.88634Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "nerys-dev",
+    "args": "{\"query\":\"test 344 advertisements talk to you like you're not an idiot advertisements you read every day only naked\",\"conversation_id\":\"b7d3e22ae416ee010a3c95162fe45a25\",\"agent_id\":\"nerys-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:32.858656Z",
+    "client": "",
+    "conversation_id": "b7d3e22ae416ee010a3c95162fe45a25",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3391,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 103,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"84330c20-1e22-4446-b0dd-243cf6b4dc90\",\"memory\":\"I predict \\\"Excuse Me For A Moment While I Totally Rant About This Sexist Nine West Ad Campaign\\\" will get more clicks because the personal, rant-style voice creates stronger emotional engagement than the drier corporate-criticism framing.\",\"hash\":\"b6e901f2ca026694cb7890b984353086\",\"metadata\":{\"meko_agent_id\":\"ghislaine-dev\",\"meko_conversation_id\":\"ee674eb1b0fd41d4d9238c2047a75778\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"338\"},\"score\":0.3934943675994873,\"raw_similarity_score\":0.3934943675994873,\"created_at\":\"2026-12-23T00:50:01.322Z\",\"updated_at\":\"2026-12-23T00:50:01.322Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"ghislaine-dev\",\"run_id\":\"ee674eb1b0fd41d4d9238c2047a75778\",\"role\":\"user\"},{\"id\":\"4e8cd049-4601-4166-b3bf-3e2b792461ee\",\"memory\":\"The rant-style personal take on the sexist shoe ad crushed the drier corporate-criticism angle—way more clicks.\",\"hash\":\"1b1e45485b07b76f68bbf32f9460ba07\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"338\"},\"score\":0.38881224393844604,\"raw_similarity_score\":0.38881224393844604,\"created_at\":\"2026-12-23T00:46:33.165Z\",\"updated_at\":\"2026-12-23T00:46:33.166Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"145f35b6-cb26-48a8-9e03-96285045f390\",\"memory\":\"The subject-vs-object framing crushed the vague critique of sex in advertising, got way more clicks.\",\"hash\":\"ad804fdff1d47c336958c89789430b71\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"295\"},\"score\":0.3831731081008911,\"raw_similarity_score\":0.3831731081008911,\"created_at\":\"2026-12-23T00:46:34.394Z\",\"updated_at\":\"2026-12-23T00:46:34.395Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"d2204fac-f69b-4e7b-a4aa-066c016b3cbc\",\"memory\":\"Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks.\",\"hash\":\"6bbf23e7002257df516f62afbd523805\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"279\"},\"score\":0.3661457300186157,\"raw_similarity_score\":0.3661457300186157,\"created_at\":\"2026-12-23T00:46:34.617Z\",\"updated_at\":\"2026-12-23T00:46:34.618Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"cab87067-4332-4683-b4f0-6c1648f47d60\",\"memory\":\"The repeating-words comedian beat the eco-song one by teasing a specific moment instead of praising the topic, and it crushed in clicks.\",\"hash\":\"d673225c54dfe05447d95a23a352bc82\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"329\"},\"score\":0.3335462212562561,\"raw_similarity_score\":0.3335462212562561,\"created_at\":\"2026-12-23T00:46:33.564Z\",\"updated_at\":\"2026-12-23T00:46:33.565Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"487e2923-0d32-47be-81e5-8c5df268e260\",\"memory\":\"Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks.\",\"hash\":\"5e34a2cf0adce364d17d7d48ccfe5dae\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"297\"},\"score\":0.3164905905723572,\"raw_similarity_score\":0.3164905905723572,\"created_at\":\"2026-12-23T00:46:34.363Z\",\"updated_at\":\"2026-12-23T00:46:34.364Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"c5274e0d-f12c-400f-8138-64a6adad6e69\",\"memory\":\"The hacked vault angle crushed the mom joke—readers went wild for fake scandal over fake insult, way more clicks.\",\"hash\":\"c7ef64fcd6124b5ec6808652fab4c466\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"384\"},\"score\":0.2989901304244995,\"raw_similarity_score\":0.2989901304244995,\"created_at\":\"2026-12-23T00:46:34.429Z\",\"updated_at\":\"2026-12-23T00:46:34.430Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"0f8d3077-8976-43da-a2fa-5407b5d91a4a\",\"memory\":\"I predict \\\"A Guy Hung An Offensive Sign Around His Neck To Make A Solid Point. And … It Worked.\\\" will get more clicks because it uses curiosity gap with the offensive sign mystery and promises a satisfying payoff.\",\"hash\":\"0ab3f26bc3aee1ac202f8b3bd92f3261\",\"metadata\":{\"meko_agent_id\":\"nokuthula-dev\",\"meko_conversation_id\":\"76295ff3d9416fd5a334d32f070ab94f\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"326\"},\"score\":0.2988530993461609,\"raw_similarity_score\":0.2988530993461609,\"created_at\":\"2026-12-23T00:48:53.242Z\",\"updated_at\":\"2026-12-23T00:48:53.245Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"nokuthula-dev\",\"run_id\":\"76295ff3d9416fd5a334d32f070ab94f\",\"role\":\"user\"},{\"id\":\"19997374-6b32-482a-ad36-71021c3f7e67\",\"memory\":\"I predict headline 1 about the pink bus will get more clicks because it's specific, visual, and lets readers discover the cringe themselves.\",\"hash\":\"4bb2b4058d23954c2fea0aa5718b8245\",\"metadata\":{\"meko_agent_id\":\"kerensa-dev\",\"meko_conversation_id\":\"d4224cd0a2becd291976e4c00a95547e\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":312},\"score\":0.29582393169403076,\"raw_similarity_score\":0.29582393169403076,\"created_at\":\"2026-12-23T00:47:58.131Z\",\"updated_at\":\"2026-12-23T00:47:58.132Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"kerensa-dev\",\"run_id\":\"d4224cd0a2becd291976e4c00a95547e\",\"role\":\"user\"},{\"id\":\"5adb84be-91b0-414f-9f93-0c4fbf5736ed\",\"memory\":\"The infographic about personal trash impact crushed it—emotional empowerment beat dry statistics by a huge margin on clicks.\",\"hash\":\"f2c67ab180b021c23f5a6c59e86201ee\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"353\"},\"score\":0.29557740688323975,\"raw_similarity_score\":0.29557740688323975,\"created_at\":\"2026-12-23T00:46:33.262Z\",\"updated_at\":\"2026-12-23T00:46:33.262Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 36,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 63,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 102,
+      "n": 10,
+      "ids": [
+       "84330c20-1e22-4446-b0dd-243cf6b4dc90",
+       "4e8cd049-4601-4166-b3bf-3e2b792461ee",
+       "145f35b6-cb26-48a8-9e03-96285045f390",
+       "d2204fac-f69b-4e7b-a4aa-066c016b3cbc",
+       "cab87067-4332-4683-b4f0-6c1648f47d60",
+       "487e2923-0d32-47be-81e5-8c5df268e260",
+       "c5274e0d-f12c-400f-8138-64a6adad6e69",
+       "0f8d3077-8976-43da-a2fa-5407b5d91a4a",
+       "19997374-6b32-482a-ad36-71021c3f7e67",
+       "5adb84be-91b0-414f-9f93-0c4fbf5736ed"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "nerys-dev",
+    "args": "{\"query\":\"test 344 advertisements talk to you like you're not an idiot advertisements you read every day only naked\",\"conversation_id\":\"b7d3e22ae416ee010a3c95162fe45a25\",\"agent_id\":\"nerys-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:34.455042Z",
+    "client": "",
+    "conversation_id": "b7d3e22ae416ee010a3c95162fe45a25",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3392,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 106,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":[{\"id\":\"84330c20-1e22-4446-b0dd-243cf6b4dc90\",\"memory\":\"I predict \\\"Excuse Me For A Moment While I Totally Rant About This Sexist Nine West Ad Campaign\\\" will get more clicks because the personal, rant-style voice creates stronger emotional engagement than the drier corporate-criticism framing.\",\"hash\":\"b6e901f2ca026694cb7890b984353086\",\"metadata\":{\"meko_agent_id\":\"ghislaine-dev\",\"meko_conversation_id\":\"ee674eb1b0fd41d4d9238c2047a75778\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"338\"},\"score\":0.3934943675994873,\"raw_similarity_score\":0.3934943675994873,\"created_at\":\"2026-12-23T00:50:01.322Z\",\"updated_at\":\"2026-12-23T00:50:01.322Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"ghislaine-dev\",\"run_id\":\"ee674eb1b0fd41d4d9238c2047a75778\",\"role\":\"user\"},{\"id\":\"4e8cd049-4601-4166-b3bf-3e2b792461ee\",\"memory\":\"The rant-style personal take on the sexist shoe ad crushed the drier corporate-criticism angle—way more clicks.\",\"hash\":\"1b1e45485b07b76f68bbf32f9460ba07\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"338\"},\"score\":0.38881224393844604,\"raw_similarity_score\":0.38881224393844604,\"created_at\":\"2026-12-23T00:46:33.165Z\",\"updated_at\":\"2026-12-23T00:46:33.166Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"145f35b6-cb26-48a8-9e03-96285045f390\",\"memory\":\"The subject-vs-object framing crushed the vague critique of sex in advertising, got way more clicks.\",\"hash\":\"ad804fdff1d47c336958c89789430b71\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"295\"},\"score\":0.3831731081008911,\"raw_similarity_score\":0.3831731081008911,\"created_at\":\"2026-12-23T00:46:34.394Z\",\"updated_at\":\"2026-12-23T00:46:34.395Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"d2204fac-f69b-4e7b-a4aa-066c016b3cbc\",\"memory\":\"Future condom story crushed it—smart shelf comparison beat casual geeking, way higher clicks.\",\"hash\":\"6bbf23e7002257df516f62afbd523805\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"279\"},\"score\":0.3661457300186157,\"raw_similarity_score\":0.3661457300186157,\"created_at\":\"2026-12-23T00:46:34.617Z\",\"updated_at\":\"2026-12-23T00:46:34.618Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"cab87067-4332-4683-b4f0-6c1648f47d60\",\"memory\":\"The repeating-words comedian beat the eco-song one by teasing a specific moment instead of praising the topic, and it crushed in clicks.\",\"hash\":\"d673225c54dfe05447d95a23a352bc82\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"329\"},\"score\":0.3335462212562561,\"raw_similarity_score\":0.3335462212562561,\"created_at\":\"2026-12-23T00:46:33.564Z\",\"updated_at\":\"2026-12-23T00:46:33.565Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"487e2923-0d32-47be-81e5-8c5df268e260\",\"memory\":\"Autism diagnosis story, shame-focused angle crushed the explicit diagnosis mention, way more clicks.\",\"hash\":\"5e34a2cf0adce364d17d7d48ccfe5dae\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"297\"},\"score\":0.3164905905723572,\"raw_similarity_score\":0.3164905905723572,\"created_at\":\"2026-12-23T00:46:34.363Z\",\"updated_at\":\"2026-12-23T00:46:34.364Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"c5274e0d-f12c-400f-8138-64a6adad6e69\",\"memory\":\"The hacked vault angle crushed the mom joke—readers went wild for fake scandal over fake insult, way more clicks.\",\"hash\":\"c7ef64fcd6124b5ec6808652fab4c466\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"384\"},\"score\":0.2989901304244995,\"raw_similarity_score\":0.2989901304244995,\"created_at\":\"2026-12-23T00:46:34.429Z\",\"updated_at\":\"2026-12-23T00:46:34.430Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"},{\"id\":\"0f8d3077-8976-43da-a2fa-5407b5d91a4a\",\"memory\":\"I predict \\\"A Guy Hung An Offensive Sign Around His Neck To Make A Solid Point. And … It Worked.\\\" will get more clicks because it uses curiosity gap with the offensive sign mystery and promises a satisfying payoff.\",\"hash\":\"0ab3f26bc3aee1ac202f8b3bd92f3261\",\"metadata\":{\"meko_agent_id\":\"nokuthula-dev\",\"meko_conversation_id\":\"76295ff3d9416fd5a334d32f070ab94f\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":\"326\"},\"score\":0.2988530993461609,\"raw_similarity_score\":0.2988530993461609,\"created_at\":\"2026-12-23T00:48:53.242Z\",\"updated_at\":\"2026-12-23T00:48:53.245Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"nokuthula-dev\",\"run_id\":\"76295ff3d9416fd5a334d32f070ab94f\",\"role\":\"user\"},{\"id\":\"19997374-6b32-482a-ad36-71021c3f7e67\",\"memory\":\"I predict headline 1 about the pink bus will get more clicks because it's specific, visual, and lets readers discover the cringe themselves.\",\"hash\":\"4bb2b4058d23954c2fea0aa5718b8245\",\"metadata\":{\"meko_agent_id\":\"kerensa-dev\",\"meko_conversation_id\":\"d4224cd0a2becd291976e4c00a95547e\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":312},\"score\":0.29582393169403076,\"raw_similarity_score\":0.29582393169403076,\"created_at\":\"2026-12-23T00:47:58.131Z\",\"updated_at\":\"2026-12-23T00:47:58.132Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"kerensa-dev\",\"run_id\":\"d4224cd0a2becd291976e4c00a95547e\",\"role\":\"user\"},{\"id\":\"5adb84be-91b0-414f-9f93-0c4fbf5736ed\",\"memory\":\"The infographic about personal trash impact crushed it—emotional empowerment beat dry statistics by a huge margin on clicks.\",\"hash\":\"f2c67ab180b021c23f5a6c59e86201ee\",\"metadata\":{\"meko_agent_id\":\"analyst-dev\",\"meko_conversation_id\":\"0b38b99548c6f953a39b78464e190186\",\"meko_datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"353\"},\"score\":0.29557740688323975,\"raw_similarity_score\":0.29557740688323975,\"created_at\":\"2026-12-23T00:46:33.262Z\",\"updated_at\":\"2026-12-23T00:46:33.262Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev\",\"run_id\":\"0b38b99548c6f953a39b78464e190186\",\"role\":\"user\"}]}",
+    "steps": [
+     {
+      "step": "memory_search",
+      "ms": 106,
+      "n": 10,
+      "ids": [
+       "84330c20-1e22-4446-b0dd-243cf6b4dc90",
+       "4e8cd049-4601-4166-b3bf-3e2b792461ee",
+       "145f35b6-cb26-48a8-9e03-96285045f390",
+       "d2204fac-f69b-4e7b-a4aa-066c016b3cbc",
+       "cab87067-4332-4683-b4f0-6c1648f47d60",
+       "487e2923-0d32-47be-81e5-8c5df268e260",
+       "c5274e0d-f12c-400f-8138-64a6adad6e69",
+       "0f8d3077-8976-43da-a2fa-5407b5d91a4a",
+       "19997374-6b32-482a-ad36-71021c3f7e67",
+       "5adb84be-91b0-414f-9f93-0c4fbf5736ed"
+      ]
+     }
+    ],
+    "tool": "memory_search"
+   },
+   {
+    "agent_id": "nerys-dev",
+    "args": "{\"text\":\"I predict \\\"The One Where Your Advertisements Talk To You Like You're Not An Idiot For Once\\\" will get more clicks because the direct, conversational voice that respects reader intelligence creates stronger emotional connection than the more abstract \\\"naked\\\" metaphor.\",\"metadata\":\"{\\\"np_test\\\": \\\"344\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"b7d3e22ae416ee010a3c95162fe45a25\",\"agent_id\":\"nerys-dev\",\"datapack_id\":\"5e12e251-ad0f-4d16-ba07-8a3ccfe0283e\"}",
+    "at": "2026-12-23T00:50:37.578682Z",
+    "client": "",
+    "conversation_id": "b7d3e22ae416ee010a3c95162fe45a25",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "5e12e251-ad0f-4d16-ba07-8a3ccfe0283e",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3393,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 30,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"0323f017-3a98-45c2-aa0b-c57945301479\",\"memory\":\"I predict \\\"The One Where Your Advertisements Talk To You Like You're Not An Idiot For Once\\\" will get more clicks because the direct, conversational voice that respects reader intelligence creates stronger emotional connection than the more abstract \\\"naked\\\" metaphor.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}

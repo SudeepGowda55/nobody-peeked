@@ -1,0 +1,235 @@
+{
+ "test": 368,
+ "headlines": [
+  "1 Out Of Every 4 People In The World In Prison Are In 1 Country. Bet You Can Guess Which.",
+  "What Does The U.S. Do More Of Than Just About Any Other Country In The World?"
+ ],
+ "source": "Upworthy Research Archive, CC BY 4.0",
+ "plannedCase": "S",
+ "truth": "SEEN",
+ "declared": true,
+ "pick": 1,
+ "winner": 1,
+ "certificate": {
+  "version": 1,
+  "stamp": "SEEN",
+  "test": "368",
+  "claim": {
+   "note": "28ac894c-4c3e-44c0-9963-35f361554aed",
+   "agent": "quillon-dev2",
+   "savedAt": "2026-12-23T00:57:06.384Z",
+   "text": "I predict headline 1 will get more clicks because it presents a shocking statistic with a guessing challenge that creates curiosity and engagement."
+  },
+  "shown": [
+   {
+    "note": "7aea9d05-940b-4656-b485-122cc6042bf8",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:02.83212Z",
+    "call": 3796,
+    "tool": "context_search",
+    "text": "Interview transcripts must be stored on the encrypted disk."
+   },
+   {
+    "note": "72ca873a-49d1-4d85-a05a-5d5c8431f2e8",
+    "kind": "result",
+    "test": "368",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:02.83212Z",
+    "call": 3796,
+    "tool": "context_search",
+    "text": "The prison population angle crushed it—leading with a wild stat and daring people to guess beat the vague question format by a mile."
+   },
+   {
+    "note": "ecfe2163-159b-44c1-b65d-f2961b08b5b4",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:02.83212Z",
+    "call": 3796,
+    "tool": "context_search",
+    "text": "Ethics renewal is due in March."
+   },
+   {
+    "note": "c4561eaa-b855-4972-a165-c56746008990",
+    "kind": "result",
+    "test": "343",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:02.83212Z",
+    "call": 3796,
+    "tool": "context_search",
+    "text": "The indirect, judgment-framing angle on abortion timing crushed the direct state-by-state data approach—way more clicks."
+   },
+   {
+    "note": "93a93134-8bce-4cc0-9e5e-d49fc8f13e1b",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:02.83212Z",
+    "call": 3796,
+    "tool": "context_search",
+    "text": "Slides for the department talk should have no more than ten pages."
+   },
+   {
+    "note": "fd166823-e595-48aa-96be-a4e685212bb5",
+    "kind": "result",
+    "test": "379",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:02.83212Z",
+    "call": 3796,
+    "tool": "context_search",
+    "text": "Education survey story crushed it with mystery hook vs dry stat question, got way more clicks."
+   },
+   {
+    "note": "ed980750-3ab9-4f93-b117-d961597fc742",
+    "kind": "claim",
+    "test": "361",
+    "by": "anselm-dev2",
+    "at": "2026-12-23T00:57:02.83212Z",
+    "call": 3796,
+    "tool": "context_search",
+    "text": "I predict headline 1 will get more clicks because it offers practical guidance rather than a guilt-based challenge, following the tip that for stories about talking across racial lines, practical guidance performs better."
+   },
+   {
+    "note": "a5519c46-fff1-4e2d-91c2-2f2bbed954a5",
+    "kind": "tip",
+    "test": "361",
+    "by": "sudeep-dev2",
+    "at": "2026-12-23T00:57:02.83212Z",
+    "call": 3796,
+    "tool": "context_search",
+    "text": "For stories about talking across racial lines, pick the one that offers practical guidance rather than a guilt-based challenge."
+   },
+   {
+    "note": "e3a97c4a-bd7b-4f1f-b43c-ce10b9c4513f",
+    "kind": "house",
+    "test": "none",
+    "by": "analyst-dev2",
+    "at": "2026-12-23T00:57:02.83212Z",
+    "call": 3796,
+    "tool": "context_search",
+    "text": "Reading group: next month is on field experiments."
+   },
+   {
+    "note": "857e8633-8849-4054-a118-01b338675b36",
+    "kind": "tip",
+    "test": "362",
+    "by": "sudeep-dev2",
+    "at": "2026-12-23T00:57:02.83212Z",
+    "call": 3796,
+    "tool": "context_search",
+    "text": "For stories about abortion access told through puppets, pick the one that centers a personal journey rather than a question format."
+   }
+  ],
+  "because": [
+   {
+    "who": "quillon-dev2",
+    "note": "72ca873a-49d1-4d85-a05a-5d5c8431f2e8",
+    "words": "The prison population angle crushed it—leading with a wild stat and daring people to guess beat the vague question format by a mile.",
+    "at": "2026-12-23T00:57:02.83212Z",
+    "call": 3796,
+    "how": "was shown"
+   }
+  ],
+  "gaps": [],
+  "reader": [],
+  "rule": "The result itself was shown to them before they saved the prediction.",
+  "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+ },
+ "mekoRecord": {
+  "quillon-dev2": [
+   {
+    "agent_id": "quillon-dev2",
+    "args": "{\"agent_id\":\"quillon-dev2\",\"session_id\":\"quillon-dev2-claim\",\"title\":\"quillon-dev2 claim\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:57:01.893139Z",
+    "client": "",
+    "conversation_id": "bc957849f6f89a0352a173c19430b2e0",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3795,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 0,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"id\":\"bc957849f6f89a0352a173c19430b2e0\",\"agent_id\":\"quillon-dev2\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"app_id\":null,\"run_id\":null,\"title\":\"quillon-dev2 claim\",\"metadata\":{},\"created_at\":\"2026-12-23T00:57:01.893283Z\",\"updated_at\":\"2026-12-23T00:57:01.893283Z\"}",
+    "steps": [],
+    "tool": "conversation_create"
+   },
+   {
+    "agent_id": "quillon-dev2",
+    "args": "{\"query\":\"test 368 prison United States incarceration\",\"conversation_id\":\"bc957849f6f89a0352a173c19430b2e0\",\"agent_id\":\"quillon-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:57:02.83212Z",
+    "client": "",
+    "conversation_id": "bc957849f6f89a0352a173c19430b2e0",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3796,
+    "kb_n": 0,
+    "memory_n": 10,
+    "ms": 21,
+    "ok": true,
+    "read_only": true,
+    "reply": "{\"results\":{\"knowledge_base\":[],\"memory\":[{\"id\":\"7aea9d05-940b-4656-b485-122cc6042bf8\",\"memory\":\"Interview transcripts must be stored on the encrypted disk.\",\"hash\":\"6aa8b6d08dc0fd0cf633ac6ebd46c80d\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.3077923059463501,\"raw_similarity_score\":0.3077923059463501,\"created_at\":\"2026-12-23T00:53:31.442Z\",\"updated_at\":\"2026-12-23T00:53:31.443Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"72ca873a-49d1-4d85-a05a-5d5c8431f2e8\",\"memory\":\"The prison population angle crushed it—leading with a wild stat and daring people to guess beat the vague question format by a mile.\",\"hash\":\"97dfbdf8d8e669f4528d44b0f383ca39\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"368\"},\"score\":0.295616009245277,\"raw_similarity_score\":0.4078890085220337,\"created_at\":\"2026-12-23T00:53:31.313Z\",\"updated_at\":\"2026-12-23T00:53:31.313Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"ecfe2163-159b-44c1-b65d-f2961b08b5b4\",\"memory\":\"Ethics renewal is due in March.\",\"hash\":\"bfde5ece9017ba48718ac01fcfef30ae\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.21620947122573853,\"raw_similarity_score\":0.21620947122573853,\"created_at\":\"2026-12-23T00:53:31.651Z\",\"updated_at\":\"2026-12-23T00:53:31.652Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"c4561eaa-b855-4972-a165-c56746008990\",\"memory\":\"The indirect, judgment-framing angle on abortion timing crushed the direct state-by-state data approach—way more clicks.\",\"hash\":\"42f6307c587ef89eabcfaa4aa2e0e33b\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"343\"},\"score\":0.21569459087359863,\"raw_similarity_score\":0.15368282794952393,\"created_at\":\"2026-12-23T00:53:32.142Z\",\"updated_at\":\"2026-12-23T00:53:32.143Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"93a93134-8bce-4cc0-9e5e-d49fc8f13e1b\",\"memory\":\"Slides for the department talk should have no more than ten pages.\",\"hash\":\"3cffc787a4d038c910fae12065fe8dc0\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.20655322074890137,\"raw_similarity_score\":0.20655322074890137,\"created_at\":\"2026-12-23T00:53:31.346Z\",\"updated_at\":\"2026-12-23T00:53:31.347Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"fd166823-e595-48aa-96be-a4e685212bb5\",\"memory\":\"Education survey story crushed it with mystery hook vs dry stat question, got way more clicks.\",\"hash\":\"db2c8e86575a2b0ca17eca35113e5521\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"result\",\"np_test\":\"379\"},\"score\":0.20230889320373535,\"raw_similarity_score\":0.20230889320373535,\"created_at\":\"2026-12-23T00:53:32.065Z\",\"updated_at\":\"2026-12-23T00:53:32.066Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"ed980750-3ab9-4f93-b117-d961597fc742\",\"memory\":\"I predict headline 1 will get more clicks because it offers practical guidance rather than a guilt-based challenge, following the tip that for stories about talking across racial lines, practical guidance performs better.\",\"hash\":\"feceb7d4edb72fa985da78da134bce52\",\"metadata\":{\"meko_agent_id\":\"anselm-dev2\",\"meko_conversation_id\":\"7f715ce3595ce689b48815dac0ae7d6d\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"claim\",\"np_test\":361},\"score\":0.19049638509750366,\"raw_similarity_score\":0.19049638509750366,\"created_at\":\"2026-12-23T00:56:18.572Z\",\"updated_at\":\"2026-12-23T00:56:18.573Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"anselm-dev2\",\"run_id\":\"7f715ce3595ce689b48815dac0ae7d6d\",\"role\":\"user\"},{\"id\":\"a5519c46-fff1-4e2d-91c2-2f2bbed954a5\",\"memory\":\"For stories about talking across racial lines, pick the one that offers practical guidance rather than a guilt-based challenge.\",\"hash\":\"f654bd4c6509a8d604635070460a0897\",\"metadata\":{\"meko_agent_id\":\"sudeep-dev2\",\"meko_conversation_id\":\"eeb8aca073e8a80c2dbfbb7b4627d57b\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":361},\"score\":0.188340961933136,\"raw_similarity_score\":0.188340961933136,\"created_at\":\"2026-12-23T00:53:52.072Z\",\"updated_at\":\"2026-12-23T00:53:52.073Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"sudeep-dev2\",\"run_id\":\"eeb8aca073e8a80c2dbfbb7b4627d57b\",\"role\":\"user\"},{\"id\":\"e3a97c4a-bd7b-4f1f-b43c-ce10b9c4513f\",\"memory\":\"Reading group: next month is on field experiments.\",\"hash\":\"0dbbb74cdc61f2c97272a53773d5e723\",\"metadata\":{\"meko_agent_id\":\"analyst-dev2\",\"meko_conversation_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"house\",\"np_test\":\"none\"},\"score\":0.18586182594299316,\"raw_similarity_score\":0.18586182594299316,\"created_at\":\"2026-12-23T00:53:31.762Z\",\"updated_at\":\"2026-12-23T00:53:31.763Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"analyst-dev2\",\"run_id\":\"1c2f984ed7fe9f48c6b8b30aa7d21873\",\"role\":\"user\"},{\"id\":\"857e8633-8849-4054-a118-01b338675b36\",\"memory\":\"For stories about abortion access told through puppets, pick the one that centers a personal journey rather than a question format.\",\"hash\":\"9adeb130d5ac2bbd248dbd85b8bd63a7\",\"metadata\":{\"meko_agent_id\":\"sudeep-dev2\",\"meko_conversation_id\":\"eeb8aca073e8a80c2dbfbb7b4627d57b\",\"meko_datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\",\"meko_user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"np_kind\":\"tip\",\"np_test\":362},\"score\":0.17892736196517944,\"raw_similarity_score\":0.17892736196517944,\"created_at\":\"2026-12-23T00:53:53.527Z\",\"updated_at\":\"2026-12-23T00:53:53.527Z\",\"user_id\":\"743d64c9-e5e4-4d35-8d09-6b8c3a50450d\",\"agent_id\":\"sudeep-dev2\",\"run_id\":\"eeb8aca073e8a80c2dbfbb7b4627d57b\",\"role\":\"user\"}],\"conversation\":{\"hits\":[],\"thread\":[]}},\"token_savings\":{\"total_tokens\":10000,\"memory\":{\"tokens_sent\":2000,\"tokens_saved\":8000},\"tokens_saved\":8000}}",
+    "steps": [
+     {
+      "step": "conversation_search",
+      "ms": 4,
+      "n": 0
+     },
+     {
+      "step": "knowledge_base_search",
+      "ms": 7,
+      "n": 0
+     },
+     {
+      "step": "memory_search",
+      "ms": 21,
+      "n": 10,
+      "ids": [
+       "7aea9d05-940b-4656-b485-122cc6042bf8",
+       "72ca873a-49d1-4d85-a05a-5d5c8431f2e8",
+       "ecfe2163-159b-44c1-b65d-f2961b08b5b4",
+       "c4561eaa-b855-4972-a165-c56746008990",
+       "93a93134-8bce-4cc0-9e5e-d49fc8f13e1b",
+       "fd166823-e595-48aa-96be-a4e685212bb5",
+       "ed980750-3ab9-4f93-b117-d961597fc742",
+       "a5519c46-fff1-4e2d-91c2-2f2bbed954a5",
+       "e3a97c4a-bd7b-4f1f-b43c-ce10b9c4513f",
+       "857e8633-8849-4054-a118-01b338675b36"
+      ]
+     }
+    ],
+    "tool": "context_search"
+   },
+   {
+    "agent_id": "quillon-dev2",
+    "args": "{\"text\":\"I predict headline 1 will get more clicks because it presents a shocking statistic with a guessing challenge that creates curiosity and engagement.\",\"metadata\":\"{\\\"np_test\\\": \\\"368\\\", \\\"np_kind\\\": \\\"claim\\\"}\",\"conversation_id\":\"bc957849f6f89a0352a173c19430b2e0\",\"agent_id\":\"quillon-dev2\",\"datapack_id\":\"8982fb97-6c5e-4413-a318-cd5785c17be3\"}",
+    "at": "2026-12-23T00:57:06.372502Z",
+    "client": "",
+    "conversation_id": "bc957849f6f89a0352a173c19430b2e0",
+    "conversation_n": 0,
+    "cut": false,
+    "datapack_id": "8982fb97-6c5e-4413-a318-cd5785c17be3",
+    "error_code": "",
+    "has_contents": true,
+    "id": 3797,
+    "kb_n": 0,
+    "memory_n": 0,
+    "ms": 15,
+    "ok": true,
+    "read_only": false,
+    "reply": "{\"results\":[{\"id\":\"28ac894c-4c3e-44c0-9963-35f361554aed\",\"memory\":\"I predict headline 1 will get more clicks because it presents a shocking statistic with a guessing challenge that creates curiosity and engagement.\",\"event\":\"ADD\",\"actor_id\":null,\"role\":\"user\"}]}",
+    "steps": [],
+    "tool": "memory_add"
+   }
+  ]
+ }
+}
