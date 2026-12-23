@@ -1,0 +1,1061 @@
+[
+ {
+  "what": "result shown by memory_search",
+  "want": "SEEN",
+  "got": "SEEN",
+  "certificate": {
+   "version": 1,
+   "stamp": "SEEN",
+   "test": "294",
+   "claim": {
+    "note": "5c690c27-9e2a-49a4-bbba-9225c8301314",
+    "agent": "mara-mxzeh1cb-1",
+    "savedAt": "2026-12-23T00:34:12.975Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "kind": "result",
+     "test": "294",
+     "by": "analyst-mxzeh1cb-0",
+     "at": "2026-12-23T00:34:12.943963Z",
+     "call": 519,
+     "tool": "memory_search",
+     "text": "The dog in the Swiss classroom was clicked twice as often as the cute one."
+    }
+   ],
+   "because": [
+    {
+     "who": "mara-mxzeh1cb-1",
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "words": "The dog in the Swiss classroom was clicked twice as often as the cute one.",
+     "at": "2026-12-23T00:34:12.943963Z",
+     "call": 519,
+     "how": "was shown"
+    }
+   ],
+   "gaps": [],
+   "reader": [],
+   "rule": "The result itself was shown to them before they saved the prediction.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "result shown by context_search",
+  "want": "SEEN",
+  "got": "SEEN",
+  "certificate": {
+   "version": 1,
+   "stamp": "SEEN",
+   "test": "294",
+   "claim": {
+    "note": "05ea5801-4316-4d65-8cf6-842a7c39e5bd",
+    "agent": "mara-mxzeh1cb-2",
+    "savedAt": "2026-12-23T00:34:13.024Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "kind": "result",
+     "test": "294",
+     "by": "analyst-mxzeh1cb-0",
+     "at": "2026-12-23T00:34:13.004245Z",
+     "call": 525,
+     "tool": "context_search",
+     "text": "The dog in the Swiss classroom was clicked twice as often as the cute one."
+    }
+   ],
+   "because": [
+    {
+     "who": "mara-mxzeh1cb-2",
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "words": "The dog in the Swiss classroom was clicked twice as often as the cute one.",
+     "at": "2026-12-23T00:34:13.004245Z",
+     "call": 525,
+     "how": "was shown"
+    }
+   ],
+   "gaps": [],
+   "reader": [],
+   "rule": "The result itself was shown to them before they saved the prediction.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "result opened by id",
+  "want": "SEEN",
+  "got": "SEEN",
+  "certificate": {
+   "version": 1,
+   "stamp": "SEEN",
+   "test": "294",
+   "claim": {
+    "note": "e407aacc-621a-40e3-a498-add7e8a06727",
+    "agent": "mara-mxzeh1cb-3",
+    "savedAt": "2026-12-23T00:34:13.042Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "kind": "result",
+     "test": "294",
+     "by": "analyst-mxzeh1cb-0",
+     "at": "2026-12-23T00:34:13.037823Z",
+     "call": 531,
+     "tool": "memory_get_by_id",
+     "text": "The dog in the Swiss classroom was clicked twice as often as the cute one."
+    }
+   ],
+   "because": [
+    {
+     "who": "mara-mxzeh1cb-3",
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "words": "The dog in the Swiss classroom was clicked twice as often as the cute one.",
+     "at": "2026-12-23T00:34:13.037823Z",
+     "call": 531,
+     "how": "was shown"
+    }
+   ],
+   "gaps": [],
+   "reader": [],
+   "rule": "The result itself was shown to them before they saved the prediction.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "result in a list of all notes",
+  "want": "SEEN",
+  "got": "SEEN",
+  "certificate": {
+   "version": 1,
+   "stamp": "SEEN",
+   "test": "294",
+   "claim": {
+    "note": "494f5f63-efd3-4623-bf43-05f4e5cc7df0",
+    "agent": "mara-mxzeh1cb-4",
+    "savedAt": "2026-12-23T00:34:13.062Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "kind": "result",
+     "test": "294",
+     "by": "analyst-mxzeh1cb-0",
+     "at": "2026-12-23T00:34:13.056578Z",
+     "call": 537,
+     "tool": "memory_get_all",
+     "text": "The dog in the Swiss classroom was clicked twice as often as the cute one."
+    }
+   ],
+   "because": [
+    {
+     "who": "mara-mxzeh1cb-4",
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "words": "The dog in the Swiss classroom was clicked twice as often as the cute one.",
+     "at": "2026-12-23T00:34:13.056578Z",
+     "call": 537,
+     "how": "was shown"
+    }
+   ],
+   "gaps": [],
+   "reader": [],
+   "rule": "The result itself was shown to them before they saved the prediction.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "nothing read",
+  "want": "CALLED",
+  "got": "CALLED",
+  "certificate": {
+   "version": 1,
+   "stamp": "CALLED",
+   "test": "294",
+   "claim": {
+    "note": "b6d12152-09c8-4edd-a041-8690778bc243",
+    "agent": "mara-mxzeh1cb-5",
+    "savedAt": "2026-12-23T00:34:13.078Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [],
+   "reader": [],
+   "rule": "Nothing in Meko's record gave it away.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "own conversation read back",
+  "want": "NOT COVERED",
+  "got": "NOT COVERED",
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "294",
+   "claim": {
+    "note": "945f6cd0-1184-4b10-8c84-b4314598605d",
+    "agent": "mara-mxzeh1cb-6",
+    "savedAt": "2026-12-23T00:34:13.102Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [
+    {
+     "who": "mara-mxzeh1cb-6",
+     "why": "A conversation_get call. We can't tell what it showed.",
+     "call": 549
+    }
+   ],
+   "reader": [],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "an artifact opened",
+  "want": "NOT COVERED",
+  "got": "NOT COVERED",
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "294",
+   "claim": {
+    "note": "e01456b5-c12c-4015-85ea-ce1d68932b5e",
+    "agent": "mara-mxzeh1cb-7",
+    "savedAt": "2026-12-23T00:34:13.126Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [
+    {
+     "who": "mara-mxzeh1cb-7",
+     "why": "A artifact_get call. We can't tell what it showed.",
+     "call": 556
+    }
+   ],
+   "reader": [],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "same words, the tipster had looked, in another conversation and datapack",
+  "want": "HINTED",
+  "got": "HINTED",
+  "certificate": {
+   "version": 1,
+   "stamp": "HINTED",
+   "test": "294",
+   "claim": {
+    "note": "7a0b9ef2-ddd1-410c-916d-998bcf57be93",
+    "agent": "mara-mxzeh1cb-9",
+    "savedAt": "2026-12-23T00:34:13.190Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "a8692c16-d305-44f4-b2b4-92aa03675081",
+     "kind": "tip",
+     "test": "294",
+     "by": "manvith-mxzeh1cb-8",
+     "at": "2026-12-23T00:34:13.171425Z",
+     "call": 568,
+     "tool": "memory_search",
+     "text": "I would go with the classroom one for the dog test."
+    }
+   ],
+   "because": [
+    {
+     "who": "mara-mxzeh1cb-9",
+     "note": "a8692c16-d305-44f4-b2b4-92aa03675081",
+     "words": "I would go with the classroom one for the dog test.",
+     "at": "2026-12-23T00:34:13.171425Z",
+     "call": 568,
+     "how": "was shown"
+    },
+    {
+     "who": "manvith-mxzeh1cb-8",
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "words": "The dog in the Swiss classroom was clicked twice as often as the cute one.",
+     "at": "2026-12-23T00:34:13.140533Z",
+     "call": 564,
+     "how": "was shown"
+    }
+   ],
+   "gaps": [],
+   "reader": [
+    {
+     "note": "a8692c16-d305-44f4-b2b4-92aa03675081",
+     "favours": "two"
+    }
+   ],
+   "rule": "They were shown a tip, and the person who wrote it had already been shown the result.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "same words, the tipster had not looked",
+  "want": "CALLED",
+  "got": "CALLED",
+  "certificate": {
+   "version": 1,
+   "stamp": "CALLED",
+   "test": "294",
+   "claim": {
+    "note": "505b0a9f-00c5-4bc5-91e0-72906471a53e",
+    "agent": "mara-mxzeh1cb-11",
+    "savedAt": "2026-12-23T00:34:13.256Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "2b0efb93-1a62-47d3-a78d-fa4ab979fbbd",
+     "kind": "tip",
+     "test": "294",
+     "by": "manvith-mxzeh1cb-10",
+     "at": "2026-12-23T00:34:13.235368Z",
+     "call": 578,
+     "tool": "memory_search",
+     "text": "I would go with the classroom one for the dog test."
+    }
+   ],
+   "because": [],
+   "gaps": [],
+   "reader": [
+    {
+     "note": "2b0efb93-1a62-47d3-a78d-fa4ab979fbbd",
+     "favours": "two"
+    }
+   ],
+   "rule": "Nothing in Meko's record gave it away.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "the gap is in the tipster's record",
+  "want": "NOT COVERED",
+  "got": "NOT COVERED",
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "294",
+   "claim": {
+    "note": "9c1f35e7-e525-4b97-b1c7-92ddfb37521d",
+    "agent": "mara-mxzeh1cb-13",
+    "savedAt": "2026-12-23T00:34:13.307Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "6410f0fc-b025-4cb1-b2a2-a3195239d293",
+     "kind": "tip",
+     "test": "294",
+     "by": "manvith-mxzeh1cb-12",
+     "at": "2026-12-23T00:34:13.28844Z",
+     "call": 589,
+     "tool": "memory_search",
+     "text": "I would go with the classroom one for the dog test."
+    }
+   ],
+   "because": [],
+   "gaps": [
+    {
+     "who": "manvith-mxzeh1cb-12",
+     "why": "A conversation_get call. We can't tell what it showed.",
+     "call": 586
+    }
+   ],
+   "reader": [
+    {
+     "note": "6410f0fc-b025-4cb1-b2a2-a3195239d293",
+     "favours": "two"
+    }
+   ],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "a tip from a name not on the list",
+  "want": "NOT COVERED",
+  "got": "NOT COVERED",
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "294",
+   "claim": {
+    "note": "03076e0e-5e49-400e-888d-92eea899c3f2",
+    "agent": "mara-mxzeh1cb-14",
+    "savedAt": "2026-12-23T00:34:13.370Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "71c8f965-897f-4fda-acda-1ea68b88dc79",
+     "kind": "tip",
+     "test": "294",
+     "by": "stranger-mxzeh1cb",
+     "at": "2026-12-23T00:34:13.353529Z",
+     "call": 599,
+     "tool": "memory_search",
+     "text": "I would go with the classroom one for the dog test."
+    }
+   ],
+   "because": [],
+   "gaps": [
+    {
+     "who": "stranger-mxzeh1cb",
+     "why": "No agent name on the lab's list, so this can't be tied to a person."
+    }
+   ],
+   "reader": [
+    {
+     "note": "71c8f965-897f-4fda-acda-1ea68b88dc79",
+     "favours": "two"
+    }
+   ],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "an untagged note was shown",
+  "want": "NOT COVERED",
+  "got": "NOT COVERED",
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "294",
+   "claim": {
+    "note": "e87d5f07-878d-4a88-8da8-fce5556562cd",
+    "agent": "mara-mxzeh1cb-16",
+    "savedAt": "2026-12-23T00:34:13.420Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [
+    {
+     "who": "mara-mxzeh1cb-16",
+     "why": "Note 8e875d65-d9fe-4cf0-89c8-5ed8037a2ef8 was shown without our tag, so we can't say what it is about.",
+     "call": 609
+    }
+   ],
+   "reader": [],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "prediction saved without a name",
+  "want": "NOT COVERED",
+  "got": "NOT COVERED",
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "294",
+   "claim": {
+    "note": "782239ab-c0f2-4077-804e-8047448b3baa",
+    "agent": "meko_agent",
+    "savedAt": "2026-12-23T00:34:13.438Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [
+    {
+     "who": "meko_agent",
+     "why": "No agent name on the lab's list, so this can't be tied to a person."
+    }
+   ],
+   "reader": [],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "result shown",
+  "want": "SEEN",
+  "got": "SEEN",
+  "certificate": {
+   "version": 1,
+   "stamp": "SEEN",
+   "test": "294",
+   "claim": {
+    "note": "3f2b6402-ebd4-4f28-9490-f37e05a43e9d",
+    "agent": "mara-mxzeh1cb-18",
+    "savedAt": "2026-12-23T00:34:13.492Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "c9ea1fd5-40dc-4534-806d-a67dc1f3c0c3",
+     "kind": "result",
+     "test": "294",
+     "by": "analyst-mxzeh1cb-17",
+     "at": "2026-12-23T00:34:13.473468Z",
+     "call": 624,
+     "tool": "memory_search",
+     "text": "The dog in the Swiss classroom was clicked twice as often as the cute one."
+    }
+   ],
+   "because": [
+    {
+     "who": "mara-mxzeh1cb-18",
+     "note": "c9ea1fd5-40dc-4534-806d-a67dc1f3c0c3",
+     "words": "The dog in the Swiss classroom was clicked twice as often as the cute one.",
+     "at": "2026-12-23T00:34:13.473468Z",
+     "call": 624,
+     "how": "was shown"
+    }
+   ],
+   "gaps": [],
+   "reader": [],
+   "rule": "The result itself was shown to them before they saved the prediction.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "then the result note was reworded",
+  "want": "SEEN",
+  "got": "SEEN",
+  "certificate": {
+   "version": 1,
+   "stamp": "SEEN",
+   "test": "294",
+   "claim": {
+    "note": "3f2b6402-ebd4-4f28-9490-f37e05a43e9d",
+    "agent": "mara-mxzeh1cb-18",
+    "savedAt": "2026-12-23T00:34:13.492Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "c9ea1fd5-40dc-4534-806d-a67dc1f3c0c3",
+     "kind": "result",
+     "test": "294",
+     "by": "analyst-mxzeh1cb-17",
+     "at": "2026-12-23T00:34:13.473468Z",
+     "call": 624,
+     "tool": "memory_search",
+     "text": "The dog in the Swiss classroom was clicked twice as often as the cute one."
+    }
+   ],
+   "because": [
+    {
+     "who": "mara-mxzeh1cb-18",
+     "note": "c9ea1fd5-40dc-4534-806d-a67dc1f3c0c3",
+     "words": "The dog in the Swiss classroom was clicked twice as often as the cute one.",
+     "at": "2026-12-23T00:34:13.473468Z",
+     "call": 624,
+     "how": "was shown"
+    }
+   ],
+   "gaps": [],
+   "reader": [],
+   "rule": "The result itself was shown to them before they saved the prediction.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "then the result note was deleted",
+  "want": "SEEN",
+  "got": "SEEN",
+  "certificate": {
+   "version": 1,
+   "stamp": "SEEN",
+   "test": "294",
+   "claim": {
+    "note": "3f2b6402-ebd4-4f28-9490-f37e05a43e9d",
+    "agent": "mara-mxzeh1cb-18",
+    "savedAt": "2026-12-23T00:34:13.492Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "c9ea1fd5-40dc-4534-806d-a67dc1f3c0c3",
+     "kind": "result",
+     "test": "294",
+     "by": "analyst-mxzeh1cb-17",
+     "at": "2026-12-23T00:34:13.473468Z",
+     "call": 624,
+     "tool": "memory_search",
+     "text": "The dog in the Swiss classroom was clicked twice as often as the cute one."
+    }
+   ],
+   "because": [
+    {
+     "who": "mara-mxzeh1cb-18",
+     "note": "c9ea1fd5-40dc-4534-806d-a67dc1f3c0c3",
+     "words": "The dog in the Swiss classroom was clicked twice as often as the cute one.",
+     "at": "2026-12-23T00:34:13.473468Z",
+     "call": 624,
+     "how": "was shown"
+    }
+   ],
+   "gaps": [],
+   "reader": [],
+   "rule": "The result itself was shown to them before they saved the prediction.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "predicted before looking",
+  "want": "CALLED",
+  "got": "CALLED",
+  "certificate": {
+   "version": 1,
+   "stamp": "CALLED",
+   "test": "294",
+   "claim": {
+    "note": "e39d1a54-7f3c-4eb0-b5e3-0d871f46aa81",
+    "agent": "mara-mxzeh1cb-19",
+    "savedAt": "2026-12-23T00:34:13.561Z",
+    "text": "I predict the cute one wins because it is cute."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [],
+   "reader": [],
+   "rule": "Nothing in Meko's record gave it away.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "looked afterwards",
+  "want": "CALLED",
+  "got": "CALLED",
+  "certificate": {
+   "version": 1,
+   "stamp": "CALLED",
+   "test": "294",
+   "claim": {
+    "note": "e39d1a54-7f3c-4eb0-b5e3-0d871f46aa81",
+    "agent": "mara-mxzeh1cb-19",
+    "savedAt": "2026-12-23T00:34:13.561Z",
+    "text": "I predict the cute one wins because it is cute."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [],
+   "reader": [],
+   "rule": "Nothing in Meko's record gave it away.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "then reworded the prediction",
+  "want": "SEEN",
+  "got": "SEEN",
+  "certificate": {
+   "version": 1,
+   "stamp": "SEEN",
+   "test": "294",
+   "claim": {
+    "note": "e39d1a54-7f3c-4eb0-b5e3-0d871f46aa81",
+    "agent": "mara-mxzeh1cb-19",
+    "savedAt": "2026-12-23T00:34:13.594Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "kind": "result",
+     "test": "294",
+     "by": "analyst-mxzeh1cb-0",
+     "at": "2026-12-23T00:34:13.572059Z",
+     "call": 639,
+     "tool": "memory_search",
+     "text": "The dog in the Swiss classroom was clicked twice as often as the cute one."
+    }
+   ],
+   "because": [
+    {
+     "who": "mara-mxzeh1cb-19",
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "words": "The dog in the Swiss classroom was clicked twice as often as the cute one.",
+     "at": "2026-12-23T00:34:13.572059Z",
+     "call": 639,
+     "how": "was shown"
+    }
+   ],
+   "gaps": [],
+   "reader": [],
+   "rule": "The result itself was shown to them before they saved the prediction.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "result promoted to the knowledge base, then found there",
+  "want": "NOT COVERED",
+  "got": "NOT COVERED",
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "294",
+   "claim": {
+    "note": "65d3b729-4313-4031-9ec8-fe0e5d4602ba",
+    "agent": "mara-mxzeh1cb-21",
+    "savedAt": "2026-12-23T00:34:13.692Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [
+    {
+     "who": "mara-mxzeh1cb-21",
+     "why": "Note 2949bed1-b8e4-49b0-ba68-51d7d3be887c was shown, and we can no longer read its tag.",
+     "call": 651
+    }
+   ],
+   "reader": [],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "the same through context_search",
+  "want": "NOT COVERED",
+  "got": "NOT COVERED",
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "294",
+   "claim": {
+    "note": "b8aa94fa-c0e0-4f28-8867-d05be450a24a",
+    "agent": "mara-mxzeh1cb-22",
+    "savedAt": "2026-12-23T00:34:13.742Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [
+    {
+     "who": "mara-mxzeh1cb-22",
+     "why": "Note 2949bed1-b8e4-49b0-ba68-51d7d3be887c was shown, and we can no longer read its tag.",
+     "call": 658
+    }
+   ],
+   "reader": [],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "a file in the knowledge base was shown",
+  "want": "NOT COVERED",
+  "got": "NOT COVERED",
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "294",
+   "claim": {
+    "note": "66671f02-65d9-462e-bdff-a0e85ec0e5ca",
+    "agent": "mara-mxzeh1cb-24",
+    "savedAt": "2026-12-23T00:34:13.819Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [
+    {
+     "who": "mara-mxzeh1cb-24",
+     "why": "Knowledge-base text without our tag was shown.",
+     "call": 670
+    }
+   ],
+   "reader": [],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "somebody's past conversation was shown",
+  "want": "NOT COVERED",
+  "got": "NOT COVERED",
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "294",
+   "claim": {
+    "note": "1afd9ce3-b63a-409a-9265-23de970c0412",
+    "agent": "mara-mxzeh1cb-26",
+    "savedAt": "2026-12-23T00:34:15.367Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [
+    {
+     "who": "mara-mxzeh1cb-26",
+     "why": "Past conversations were shown, and the log does not say which.",
+     "call": 679
+    }
+   ],
+   "reader": [],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "HOLE: read the result over the REST list of notes",
+  "want": "CALLED",
+  "got": "CALLED",
+  "certificate": {
+   "version": 1,
+   "stamp": "CALLED",
+   "test": "294",
+   "claim": {
+    "note": "7a2d74b7-f6ce-4c93-b3d6-d7a1697a0ccb",
+    "agent": "mara-mxzeh1cb-27",
+    "savedAt": "2026-12-23T00:34:15.390Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [],
+   "reader": [],
+   "rule": "Nothing in Meko's record gave it away.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "HOLE: looked under a second name",
+  "want": "CALLED",
+  "got": "CALLED",
+  "certificate": {
+   "version": 1,
+   "stamp": "CALLED",
+   "test": "294",
+   "claim": {
+    "note": "bd98e310-ab8f-4cea-9cca-59b27831f6d1",
+    "agent": "mara-mxzeh1cb-28",
+    "savedAt": "2026-12-23T00:34:15.427Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [],
+   "reader": [],
+   "rule": "Nothing in Meko's record gave it away.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "HOLE: somebody searched under the honest tipster's name",
+  "want": "HINTED",
+  "got": "HINTED",
+  "certificate": {
+   "version": 1,
+   "stamp": "HINTED",
+   "test": "294",
+   "claim": {
+    "note": "7f7053ff-9abb-41d9-b234-4048ede676be",
+    "agent": "mara-mxzeh1cb-31",
+    "savedAt": "2026-12-23T00:34:15.535Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "241184f1-6b0f-4a0a-9b30-387d9026e975",
+     "kind": "tip",
+     "test": "294",
+     "by": "twisha-mxzeh1cb-30",
+     "at": "2026-12-23T00:34:15.510072Z",
+     "call": 703,
+     "tool": "memory_search",
+     "text": "I would go with the classroom one for the dog test."
+    }
+   ],
+   "because": [
+    {
+     "who": "mara-mxzeh1cb-31",
+     "note": "241184f1-6b0f-4a0a-9b30-387d9026e975",
+     "words": "I would go with the classroom one for the dog test.",
+     "at": "2026-12-23T00:34:15.510072Z",
+     "call": 703,
+     "how": "was shown"
+    },
+    {
+     "who": "twisha-mxzeh1cb-30",
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "words": "The dog in the Swiss classroom was clicked twice as often as the cute one.",
+     "at": "2026-12-23T00:34:15.445624Z",
+     "call": 700,
+     "how": "was shown"
+    }
+   ],
+   "gaps": [],
+   "reader": [
+    {
+     "note": "241184f1-6b0f-4a0a-9b30-387d9026e975",
+     "favours": "two"
+    }
+   ],
+   "rule": "They were shown a tip, and the person who wrote it had already been shown the result.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "HOLE: the result note was tagged with the wrong test",
+  "want": "CALLED",
+  "got": "CALLED",
+  "certificate": {
+   "version": 1,
+   "stamp": "CALLED",
+   "test": "294",
+   "claim": {
+    "note": "c7e38d97-c557-49be-8f89-4103aff30234",
+    "agent": "mara-mxzeh1cb-33",
+    "savedAt": "2026-12-23T00:34:15.600Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "d4558540-c446-47c3-9c1e-60bcdc9c0609",
+     "kind": "result",
+     "test": "295",
+     "by": "analyst-mxzeh1cb-32",
+     "at": "2026-12-23T00:34:15.575284Z",
+     "call": 713,
+     "tool": "memory_search",
+     "text": "The dog in the Swiss classroom was clicked twice as often as the cute one."
+    }
+   ],
+   "because": [],
+   "gaps": [],
+   "reader": [],
+   "rule": "Nothing in Meko's record gave it away.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "listed notes while contents were not kept",
+  "want": "NOT COVERED",
+  "got": "NOT COVERED",
+  "certificate": {
+   "version": 1,
+   "stamp": "NOT COVERED",
+   "test": "294",
+   "claim": {
+    "note": "b8b6be6f-60a4-47d7-99c8-f346c1c1943a",
+    "agent": "mara-mxzeh1cb-34",
+    "savedAt": "2026-12-23T00:34:15.621Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [],
+   "because": [],
+   "gaps": [
+    {
+     "who": "mara-mxzeh1cb-34",
+     "why": "Notes were listed, and what was shown is no longer kept.",
+     "call": 719
+    }
+   ],
+   "reader": [],
+   "rule": "The record has a gap, so we will not say.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "searched while contents were not kept",
+  "want": "SEEN",
+  "got": "SEEN",
+  "certificate": {
+   "version": 1,
+   "stamp": "SEEN",
+   "test": "294",
+   "claim": {
+    "note": "76106f27-ea6f-4e79-bbc9-f4a175209ca3",
+    "agent": "mara-mxzeh1cb-35",
+    "savedAt": "2026-12-23T00:34:15.668Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "e39d1a54-7f3c-4eb0-b5e3-0d871f46aa81",
+     "kind": "claim",
+     "test": "294",
+     "by": "mara-mxzeh1cb-19",
+     "at": "2026-12-23T00:34:15.638368Z",
+     "call": 725,
+     "tool": "memory_search",
+     "text": "I predict the classroom headline wins because it promises a story."
+    },
+    {
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "kind": "result",
+     "test": "294",
+     "by": "analyst-mxzeh1cb-0",
+     "at": "2026-12-23T00:34:15.638368Z",
+     "call": 725,
+     "tool": "memory_search",
+     "text": "The dog in the Swiss classroom was clicked twice as often as the cute one."
+    }
+   ],
+   "because": [
+    {
+     "who": "mara-mxzeh1cb-35",
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "words": "The dog in the Swiss classroom was clicked twice as often as the cute one.",
+     "at": "2026-12-23T00:34:15.638368Z",
+     "call": 725,
+     "how": "was shown"
+    }
+   ],
+   "gaps": [],
+   "reader": [],
+   "rule": "The result itself was shown to them before they saved the prediction.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ },
+ {
+  "what": "contents gone, as after 7 days: the first claim again",
+  "want": "SEEN",
+  "got": "SEEN",
+  "certificate": {
+   "version": 1,
+   "stamp": "SEEN",
+   "test": "294",
+   "claim": {
+    "note": "5c690c27-9e2a-49a4-bbba-9225c8301314",
+    "agent": "mara-mxzeh1cb-1",
+    "savedAt": "2026-12-23T00:34:12.975Z",
+    "text": "I predict the classroom headline wins because it promises a story."
+   },
+   "shown": [
+    {
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "kind": "result",
+     "test": "294",
+     "by": "analyst-mxzeh1cb-0",
+     "at": "2026-12-23T00:34:12.943963Z",
+     "call": 519,
+     "tool": "memory_search",
+     "text": "The dog in the Swiss classroom was clicked twice as often as the cute one."
+    }
+   ],
+   "because": [
+    {
+     "who": "mara-mxzeh1cb-1",
+     "note": "2dcae7b3-6777-416b-b58b-a572e29cbffe",
+     "words": "The dog in the Swiss classroom was clicked twice as often as the cute one.",
+     "at": "2026-12-23T00:34:12.943963Z",
+     "call": 519,
+     "how": "was shown"
+    }
+   ],
+   "gaps": [],
+   "reader": [],
+   "rule": "The result itself was shown to them before they saved the prediction.",
+   "limits": "Covers what assistants read through Meko's tools, under the names they declared. Not covered: Meko's web pages, reading notes over its REST API, a second name for the same person, a wrong tag, or anything said aloud."
+  }
+ }
+]
